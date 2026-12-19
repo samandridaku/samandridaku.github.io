@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Salah Log</title>
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/samandridaku-icon-192.png?v=2" />
+  <link rel="shortcut icon" href="../favicon.ico?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png?v=2" />
+  <style>
+    :root {
+      --bg: #f7f9f7;
+      --surface: #ffffff;
+      --ink: #15231e;
+      --muted: #5c6f67;
+      --accent: #15805a;
+      --border: #e4ebe6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      box-shadow: 0 8px 30px rgba(11, 74, 51, 0.05);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: #e2f3ec;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      color: #0b4a33;
+      line-height: 1.2;
+    }
+    .meta {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+      color: #0b4a33;
+    }
+    p, li { color: #243630; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .callout {
+      background: #f0f7f4;
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Salah Log · Android App</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 19, 2026 &nbsp;·&nbsp; Package: <code>com.aistudio.salahlog.k7m2xp</code></p>
+
+    <p>
+      Salah Log ("the App") is a calm, offline-first daily prayer tracker developed by samandridaku.
+      Your worship and personal reflections are private. This policy explains what data Salah Log handles,
+      how it is protected, and how you can delete it at any time.
+    </p>
+
+    <h2>1. Local-First &amp; Offline Storage</h2>
+    <p>
+      Your daily prayer logs, Jama'ah and Qada counts, optional daily notes, city and calculation preferences,
+      and reminder settings are stored directly on your device so Salah Log works completely offline—including
+      in <strong>Local Mode</strong> without creating an account.
+    </p>
+
+    <h2>2. Optional Cloud Sync (Google Sign-In)</h2>
+    <p>
+      Signing in with Google is completely optional. If you choose to sign in:
+    </p>
+    <ul>
+      <li>Google Sign-In and Firebase Authentication provide your <strong>display name</strong>, <strong>email address</strong>, and a unique <strong>Firebase User ID</strong>.</li>
+      <li>Your prayer logs, optional notes, Jama'ah/Qada counts, and preferences are synced to <strong>Firebase Cloud Firestore</strong> strictly under your private user path (<code>users/{uid}</code>) so you can keep your records across devices.</li>
+      <li>All cloud communication is encrypted in transit via HTTPS/TLS. Security rules prevent any other user from reading or writing your records.</li>
+    </ul>
+
+    <h2>3. Device Permissions</h2>
+    <ul>
+      <li><strong>Notifications (Android 13+):</strong> Used solely to display prayer time reminders that you enable.</li>
+      <li><strong>Exact Alarms:</strong> Used solely to deliver minute-accurate prayer reminders at the scheduled prayer time.</li>
+      <li><strong>Approximate Location (Optional):</strong> Requested only if you tap <em>"Use Device Location"</em> to calculate local prayer times. Coordinates are saved only in your own preferences and are never shared with third parties. You may instead choose from 80+ built-in cities without granting location access.</li>
+      <li><strong>Run at Startup:</strong> Restores your scheduled prayer reminders after a device restart, timezone change, or app update.</li>
+    </ul>
+
+    <h2>4. Home Screen Widget Security</h2>
+    <p>
+      Quick-mark buttons on the Salah Log home screen widget use an internal, app-private receiver protected by a
+      device-generated secret token so external apps cannot modify your prayer log.
+    </p>
+
+    <h2>5. Optional In-App Support (Google Play Billing)</h2>
+    <p>
+      Salah Log is completely free with every feature unlocked. If you choose to send an optional, one-time voluntary
+      contribution through the in-app <em>Support Salah Log</em> screen:
+    </p>
+    <ul>
+      <li>All payment processing is handled securely and exclusively by <strong>Google Play Billing</strong>. Salah Log never receives, accesses, or stores your credit card number, billing address, or financial details.</li>
+      <li>After Google Play confirms a voluntary contribution, the App saves only a local supporter appreciation flag on your device (never required for any feature, and cleared if you clear local data).</li>
+      <li>Purchase receipts and refund requests are governed by Google Play's policies and can be managed in your Google Play account.</li>
+    </ul>
+
+    <h2>6. No Ads, No Trackers &amp; No Data Selling</h2>
+    <p>
+      Salah Log contains <strong>no advertising SDKs</strong>, does not use third-party behavioral analytics, and never
+      sells, rents, or shares your personal information or prayer history with third parties.
+    </p>
+
+    <h2 id="data-deletion">7. Data Deletion &amp; Your Control</h2>
+    <div class="callout">
+      You can permanently delete all of your data directly inside the Salah Log app at any time:
+      <ul>
+        <li><strong>Local Mode:</strong> Open <em>Settings → Account &amp; Data → Clear Local Data</em> to permanently erase all prayer logs, notes, and settings stored on your device.</li>
+        <li><strong>Signed-In Account:</strong> Open <em>Settings → Account &amp; Data → Delete Account &amp; Data</em> to permanently delete your cloud prayer logs, cloud preferences, local cache, and Firebase sign-in account.</li>
+      </ul>
+    </div>
+
+    <h2>8. Children's Privacy</h2>
+    <p>
+      Salah Log is intended for a general audience (ages 13+) and does not knowingly collect personal information
+      from children under 13 without parental consent.
+    </p>
+
+    <h2>9. Changes &amp; Contact</h2>
+    <p>
+      If this policy is updated, the effective date at the top of this page will be revised accordingly.
+      For privacy questions or data deletion assistance, please contact the developer at <a href="mailto:samandridaku77@gmail.com">samandridaku77@gmail.com</a>.
+    </p>
+
+    <footer>
+      &copy; 2026 Salah Log · samandridaku.
+    </footer>
+  </main>
+</body>
+</html>
