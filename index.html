@@ -484,27 +484,34 @@
       id: "chaisplit",
       name: "ChaiSplit",
       category: "app",
-      version: "1.0.0",
+      version: "2.0.0",
       releaseTag: "v1.0.0",
       tagline: "Split chai, trips & group bills offline. Zero-sum math, 1-tap WhatsApp settle.",
-      description: "ChaiSplit is a calm, offline-first bill splitter for chai runs, dinners, trips, hangouts, and roommates. Add who paid for what, and ChaiSplit works out exactly who owes whom — no account, no internet, no clutter.",
+      description: "ChaiSplit is a calm, offline-first bill splitter for chai runs, dinners, trips, hangouts, and roommates, now rebuilt as a native Android Kotlin & Jetpack Compose app. Add who paid for what, and ChaiSplit works out exactly who owes whom — no account, no internet, no clutter.",
       icon: "assets/chaisplit-icon.png",
       screenshots: [
+        "assets/chaisplit-v2-01-welcome.webp",
         "assets/chaisplit-01-expenses-light.webp",
         "assets/chaisplit-02-settle-whatsapp.webp",
         "assets/chaisplit-04-dark-mode.webp"
       ],
-      apk: "chaisplit-v1.0.0.apk",
-      sizeBytes: 649028,
+      apk: "chaisplit-v2.0.0.apk",
+      sizeBytes: 14225288,
       highlights: [
         "Create groups for every trip, flat, or chai circle and switch between them from the top bar",
         "Split equally, by exact amounts, or by shares — rounding always adds up",
         "Settle tab simplifies balances into the fewest payments",
         "Share a clean settlement summary to WhatsApp with one tap",
-        "PKR by default with multi-currency support, light and dark themes, fully offline and private"
+        "PKR by default with multi-currency support, light and dark themes, fully offline and private",
+        "Fully native Kotlin & Jetpack Compose with exact minor-unit settlement math"
       ],
-      tech: ["Android", "WebView", "Offline-first", "Google Play Billing (optional tips)"],
+      tech: ["Android", "Kotlin", "Jetpack Compose", "Material 3", "Offline-first"],
       changelog: [
+        { version: "2.0.0", date: "Dec 2026", notes: [
+          "Rebuilt natively in Kotlin & Jetpack Compose with cozy Material 3 polish and light/dark themes",
+          "Kept the calm Expenses | Settle layout, Settings gear, PKR default with multi-currency, exact settlements, 1-tap WhatsApp share, and Support ChaiSplit jar",
+          "Installs as an update over ChaiSplit v1.0.0"
+        ] },
         { version: "1.0.0", date: "Dec 2026", notes: [
           "First release: groups, expenses, and minimal-transfer settlements",
           "Calm two-tab layout (Expenses | Settle) with 1-tap WhatsApp share",
