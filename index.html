@@ -188,7 +188,7 @@
   .spotlight-strip::-webkit-scrollbar { height: 6px; }
   .spotlight-strip::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 999px; }
   .phone-shot {
-    flex: 0 0 132px;
+    flex: 0 0 auto; height: 262px;
     scroll-snap-align: start;
     background: var(--phone-bezel);
     border-radius: 18px;
@@ -201,7 +201,7 @@
     text-align: left;
   }
   .phone-shot:hover { transform: translateY(-4px); box-shadow: 0 18px 32px -12px rgba(0,0,0,.5); }
-  .phone-shot img { width: 100%; aspect-ratio: 334 / 730; object-fit: cover; border-radius: 13px; background: #111; }
+  .phone-shot img { height: 100%; width: auto; aspect-ratio: 334 / 730; object-fit: cover; border-radius: 13px; background: #111; }
   .phone-shot-cap {
     position: absolute; inset: auto 8px 8px 8px;
     background: rgba(15, 17, 21, .76); color: #fff;
@@ -215,11 +215,16 @@
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
     padding: 12px 0 20px; border-bottom: 1px solid var(--line); margin-bottom: 24px; flex-wrap: wrap;
   }
-  .filters { display: inline-flex; gap: 4px; padding: 4px; background: var(--chip); border-radius: 999px; flex-wrap: wrap; }
+  .filters {
+    display: inline-flex; gap: 3px; padding: 4px; background: var(--chip); border-radius: 14px;
+    flex-wrap: nowrap; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  }
+  .filters::-webkit-scrollbar { display: none; }
   .filter {
-    border: 0; background: transparent; padding: 7px 14px; border-radius: 999px;
+    border: 0; background: transparent; padding: 7px 13px; border-radius: 10px;
     font-size: 13.5px; font-weight: 500; color: var(--muted);
-    display: inline-flex; align-items: center; gap: 6px;
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    white-space: nowrap; flex-shrink: 0;
     transition: background-color .2s, color .2s, box-shadow .2s;
   }
   .filter .pill-n {
@@ -230,7 +235,7 @@
   .filter[aria-pressed="true"] .pill-n { background: var(--chip); color: var(--ink); }
 
   .toolbar-right { display: flex; align-items: center; gap: 10px; flex: 1; justify-content: flex-end; min-width: 240px; }
-  .search-wrap { position: relative; flex: 1; max-width: 280px; }
+  .search-wrap { position: relative; flex: 1 1 auto; min-width: 0; max-width: 280px; }
   .search-wrap svg.search-ic {
     position: absolute; left: 12px; top: 50%; transform: translateY(-50%);
     width: 15px; height: 15px; color: var(--faint); pointer-events: none;
@@ -249,11 +254,14 @@
   .search-clear.show { display: grid; }
   .search-clear:hover { background: var(--chip); color: var(--ink); }
   .sort-select {
-    height: 38px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line);
+    height: 38px; padding: 0 12px; flex: 0 0 auto; border-radius: 999px; border: 1px solid var(--line);
     background: var(--card); font-size: 13.5px; color: var(--muted); cursor: pointer;
   }
   .sort-select:hover { border-color: var(--line-strong); color: var(--ink); }
-  .results-bar { display: flex; align-items: center; justify-content: space-between; margin: -12px 0 18px; font-size: 13px; color: var(--faint); }
+  .results-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: -12px 0 18px; font-size: 13px; color: var(--faint); }
+  .results-bar > span { white-space: nowrap; }
+  .results-hint { text-align: right; }
+  .count-short { display: none; }
 
   /* Grid & Cards */
   .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding-bottom: 64px; }
@@ -381,7 +389,8 @@
   /* Modal Gallery (Swipeable Phone Frames + Dots) */
   .gallery-wrap { margin-bottom: 22px; }
   .gallery-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; gap: 8px; }
-  .gallery-label { font-size: 13px; font-weight: 600; color: var(--muted); }
+  .gallery-label { font-size: 13px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+  .gallery-hint { white-space: nowrap; }
   .gallery-hint { font-size: 12px; color: var(--faint); }
   .gallery-track {
     display: flex; gap: 14px; overflow-x: auto; padding: 6px 2px 12px;
@@ -525,7 +534,7 @@
   @media (max-width: 960px) {
     .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .spotlight { grid-template-columns: 1fr; padding: 22px; }
-    .phone-shot { flex: 0 0 124px; }
+    .phone-shot { height: 240px; }
   }
   @media (max-width: 640px) {
     .wrap { padding: 0 16px; }
@@ -534,11 +543,42 @@
     .grid { grid-template-columns: 1fr; gap: 14px; }
     .toolbar { gap: 10px; }
     .toolbar-right { width: 100%; min-width: 0; }
-    .search-wrap { max-width: none; }
+    .search-wrap { max-width: none; flex: 1 1 auto; min-width: 0; }
+    .filters { display: flex; width: 100%; }
+    .filter { flex: 1 0 auto; padding: 8px 8px; font-size: 13.5px; }
+    .toolbar { padding: 10px 0 14px; margin-bottom: 16px; }
+    .results-bar { margin: -6px 0 12px; padding: 0 2px; }
+    .results-hint, .count-full { display: none; }
+    .count-short { display: inline; }
+    .spotlight { padding: 20px 18px 16px; border-radius: 22px; margin-bottom: 24px; gap: 18px; }
+    .spotlight-desc { font-size: 15px; margin-bottom: 14px; }
+    .chip-row { margin-bottom: 16px; }
+    .spotlight-actions { display: grid; grid-template-columns: 1fr; gap: 8px; }
+    .spotlight-actions .btn { width: 100%; min-height: 46px; }
+    .spotlight-strip {
+      margin: 0 -18px; padding: 4px 18px 4px; gap: 10px; scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    .spotlight-strip::-webkit-scrollbar { display: none; }
+    .phone-shot { height: 222px; border-radius: 16px; padding: 4px; }
+    .phone-shot img { border-radius: 12px; }
+    .studio-stats { width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .stat-pill { min-width: 0; padding: 9px 11px; }
+    .card { padding: 16px; gap: 12px; border-radius: 18px; }
+    .app-icon { width: 56px; height: 56px; border-radius: 14px; }
+    .card-top { gap: 12px; align-items: center; }
+    .card-foot { padding-top: 12px; gap: 8px; }
+    .card-foot .btn { min-height: 44px; padding: 10px 10px; font-size: 14px; }
     .modal { padding: 20px; border-radius: 20px; max-height: 92vh; }
     .gallery-card img { height: 270px; }
     .row2 { grid-template-columns: 1fr; }
     .lb-nav { width: 38px; height: 38px; }
+  }
+  @media (max-width: 380px) {
+    .search-input { font-size: 13px; padding-left: 32px; padding-right: 10px; }
+    .search-wrap svg.search-ic { left: 10px; }
+    .sort-select { padding: 0 8px; font-size: 13px; }
+    .toolbar-right { gap: 8px; }
   }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
@@ -574,7 +614,7 @@
       <div class="studio-stats" aria-label="Studio highlights">
         <div class="stat-pill"><strong id="statTotal">8</strong><span>Releases</span></div>
         <div class="stat-pill"><strong>Direct</strong><span>Signed APKs</span></div>
-        <div class="stat-pill"><strong>0 Ads</strong><span>Private by design</span></div>
+        <div class="stat-pill"><strong>0 Ads</strong><span>Private</span></div>
       </div>
     </section>
 
@@ -590,7 +630,7 @@
       <div class="toolbar-right">
         <div class="search-wrap">
           <svg class="search-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input class="search-input" id="searchInput" type="search" placeholder="Search apps, games, features…" aria-label="Search projects" autocomplete="off" />
+          <input class="search-input" id="searchInput" type="search" placeholder="Search apps &amp; games…" aria-label="Search projects" autocomplete="off" />
           <button class="search-clear" id="searchClear" type="button" aria-label="Clear search">
             <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
           </button>
@@ -605,7 +645,7 @@
 
     <div class="results-bar">
       <span id="count"></span>
-      <span>Tap any card for screenshots, changelog &amp; install steps</span>
+      <span class="results-hint">Tap any card for screenshots, changelog &amp; install steps</span>
     </div>
 
     <main class="grid" id="grid" aria-live="polite"></main>
@@ -772,10 +812,10 @@
     "icon": "assets/guild-hq-android-icon.png",
     "screenshots": [
       "assets/guild-hq-android-01-town.webp",
-      "assets/guild-hq-android-02-ember-theme.webp",
       "assets/guild-hq-android-03-leaderboard.webp",
       "assets/guild-hq-android-04-avatars.webp",
-      "assets/guild-hq-android-05-night.webp"
+      "assets/guild-hq-android-05-night.webp",
+      "assets/guild-hq-android-02-ember-theme.webp"
     ],
     "apk": "guild-hq-v0.5.0.apk",
     "sizeBytes": 59168656,
@@ -846,10 +886,10 @@
     "releaseOrder": 20261221,
     "screenshotCaptions": [
       "Town & Barn Square with refreshed custom RPG icons & wide camera",
-      "Ember Guild anime-inspired theme transforming the world & HUD",
       "Themed Guild Leaderboard with live ranks & guild XP",
       "Expanded anime-inspired avatar creator with hats, cloaks & glasses",
-      "Lantern-lit night cycle glowing across the village square"
+      "Lantern-lit night cycle glowing across the village square",
+      "Ember Guild anime-inspired theme transforming the world & HUD"
     ],
     "cardChips": [
       "7 Anime Themes",
@@ -1304,6 +1344,16 @@
     const shots = feat.screenshots || [];
     const caps = feat.screenshotCaptions || [];
     const chips = feat.cardChips || [];
+    // Hero strip: visually distinct screens first (town, leaderboard, avatars, night, ember theme)
+    const preferred = [
+      "assets/guild-hq-android-01-town.webp",
+      "assets/guild-hq-android-03-leaderboard.webp",
+      "assets/guild-hq-android-04-avatars.webp",
+      "assets/guild-hq-android-05-night.webp",
+      "assets/guild-hq-android-02-ember-theme.webp"
+    ];
+    const stripOrder = preferred.map((src) => shots.indexOf(src)).filter((i) => i >= 0);
+    shots.forEach((_, i) => { if (!stripOrder.includes(i)) stripOrder.push(i); });
 
     $("#spotlight").innerHTML =
       '<div class="spotlight-copy">' +
@@ -1312,7 +1362,7 @@
           '<img class="spotlight-icon" src="' + esc(feat.icon) + '" alt="' + esc(feat.name) + ' icon" width="60" height="60" />' +
           '<div>' +
             '<h2>' + esc(feat.name) + '</h2>' +
-            '<p class="spotlight-sub">Android App · ' + esc(size) + ' · Seamless upgrade</p>' +
+            '<p class="spotlight-sub">Android App · ' + esc(size) + '</p>' +
           '</div>' +
         '</div>' +
         '<p class="spotlight-desc">' + esc(feat.tagline) + ' Explore 7 anime-inspired themes, custom RPG icons, themed leaderboards, rideable horses, and live proximity voice.</p>' +
@@ -1323,12 +1373,11 @@
         '</div>' +
       '</div>' +
       '<div class="spotlight-strip" aria-label="Guild HQ v0.5.0 screenshots">' +
-        shots.map((src, i) =>
-          '<button class="phone-shot" type="button" data-spot-shot="' + i + '" aria-label="View screenshot ' + (i + 1) + ': ' + esc(caps[i] || feat.name) + '">' +
+        stripOrder.map((i) => shots[i]).map((src, k) => { const i = stripOrder[k]; return '<button class="phone-shot" type="button" data-spot-shot="' + i + '" aria-label="View screenshot ' + (i + 1) + ': ' + esc(caps[i] || feat.name) + '">' +
             '<img src="' + esc(src) + '" alt="' + esc(caps[i] || (feat.name + " screenshot " + (i + 1))) + '"' + (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + ' />' +
             (caps[i] ? '<span class="phone-shot-cap">' + esc(caps[i]) + '</span>' : '') +
-          '</button>'
-        ).join("") +
+          '</button>';
+        }).join("") +
       '</div>';
 
     $("#spotlightExplore").addEventListener("click", () => openDetail(feat.id));
@@ -1376,7 +1425,9 @@
       projects.sort((a, b) => (a.sortOrder || 50) - (b.sortOrder || 50));
     }
 
-    $("#count").textContent = "Showing " + projects.length + " of " + all.length + (all.length === 1 ? " release" : " releases");
+    const relWord = all.length === 1 ? "release" : "releases";
+    $("#count").innerHTML = '<span class="count-full">Showing ' + projects.length + " of " + all.length + " " + relWord + '</span>' +
+      '<span class="count-short">' + projects.length + " " + (projects.length === 1 ? "release" : "releases") + "</span>";
     const grid = $("#grid");
 
     if (!projects.length) {
@@ -1594,7 +1645,7 @@
       ? '<div class="gallery-wrap">' +
           '<div class="gallery-head">' +
             '<span class="gallery-label">Screenshots (' + shots.length + ')</span>' +
-            '<span class="gallery-hint">Tap any screenshot to view fullscreen</span>' +
+            '<span class="gallery-hint">Tap to view fullscreen</span>' +
           '</div>' +
           '<div class="gallery-track" id="galleryTrack">' +
             shots.map((s, i) =>
