@@ -3,20 +3,24 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>samandridaku — Android Apps & Games</title>
-<meta name="description" content="Independent Android apps & games — offline-first, private, and built with care." />
+<title>samandridaku — Independent Android Apps &amp; Games</title>
+<meta name="description" content="Independent Android apps &amp; games by samandridaku — offline-first, private, and crafted with care." />
 <meta name="theme-color" content="#FAF9F6" />
-<link rel="icon" type="image/png" sizes="512x512" href="assets/samandridaku-icon.png?v=2" />
-<link rel="icon" type="image/png" sizes="192x192" href="assets/samandridaku-icon-192.png?v=2" />
-<link rel="shortcut icon" href="favicon.ico?v=2" />
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2" />
-<meta property="og:title" content="samandridaku — Android Apps & Games" />
-<meta property="og:description" content="Independent Android apps & games — offline-first, private, and built with care." />
-<meta property="og:image" content="https://samandridaku.github.io/assets/og-preview.png?v=2" />
+<link rel="icon" type="image/png" sizes="512x512" href="assets/samandridaku-icon.png?v=3" />
+<link rel="icon" type="image/png" sizes="192x192" href="assets/samandridaku-icon-192.png?v=3" />
+<link rel="shortcut icon" href="favicon.ico?v=3" />
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://samandridaku.github.io/" />
+<meta property="og:site_name" content="samandridaku" />
+<meta property="og:title" content="samandridaku — Independent Android Apps &amp; Games" />
+<meta property="og:description" content="Independent Android apps &amp; games by samandridaku — offline-first, private, and crafted with care." />
+<meta property="og:image" content="https://samandridaku.github.io/assets/og-preview.png?v=3" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="https://samandridaku.github.io/assets/og-preview.png?v=2" />
+<meta name="twitter:title" content="samandridaku — Independent Android Apps &amp; Games" />
+<meta name="twitter:description" content="Independent Android apps &amp; games by samandridaku — offline-first, private, and crafted with care." />
+<meta name="twitter:image" content="https://samandridaku.github.io/assets/og-preview.png?v=3" />
 <script>
-  // Apply saved theme before paint to avoid a flash.
   (function () {
     try {
       var t = localStorage.getItem("samandridaku-theme");
@@ -31,35 +35,53 @@
   :root {
     color-scheme: light;
     --bg: #FAF9F6;
+    --bg-translucent: rgba(250, 249, 246, .84);
     --card: #FFFFFF;
+    --card-elevated: #FFFFFF;
     --ink: #18181B;
     --muted: #6B6B73;
     --faint: #9A9AA3;
     --line: #E7E5E0;
     --line-strong: #D6D3CD;
     --chip: #F1EFEA;
+    --chip-hover: #E7E4DC;
     --accent: #18181B;
     --accent-ink: #FFFFFF;
+    --green: #16A34A;
+    --green-soft: #DCFCE7;
+    --green-ink: #166534;
+    --spotlight-grad: linear-gradient(135deg, #FFFFFF 0%, #F7F4EC 100%);
+    --phone-bezel: #18181B;
     --shadow: 0 1px 2px rgba(24,24,27,.04), 0 8px 24px -16px rgba(24,24,27,.12);
-    --shadow-lg: 0 24px 60px -20px rgba(24,24,27,.28);
-    --overlay: rgba(24,24,27,.42);
-    --radius: 18px;
+    --shadow-hover: 0 4px 12px rgba(24,24,27,.06), 0 18px 36px -20px rgba(24,24,27,.18);
+    --shadow-lg: 0 28px 70px -20px rgba(24,24,27,.30);
+    --overlay: rgba(24,24,27,.48);
+    --radius: 20px;
   }
   [data-theme="dark"] {
     color-scheme: dark;
     --bg: #0F1115;
+    --bg-translucent: rgba(15, 17, 21, .84);
     --card: #181B22;
+    --card-elevated: #1E222B;
     --ink: #F4F4F5;
     --muted: #A1A1AA;
     --faint: #71717A;
     --line: #262A33;
     --line-strong: #343945;
     --chip: #21252E;
+    --chip-hover: #2B303B;
     --accent: #F4F4F5;
     --accent-ink: #0F1115;
-    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px -16px rgba(0,0,0,.6);
-    --shadow-lg: 0 24px 60px -20px rgba(0,0,0,.7);
-    --overlay: rgba(0,0,0,.62);
+    --green: #22C55E;
+    --green-soft: rgba(34, 197, 94, .14);
+    --green-ink: #86EFAC;
+    --spotlight-grad: linear-gradient(135deg, #1B1F28 0%, #151820 100%);
+    --phone-bezel: #090A0D;
+    --shadow: 0 1px 2px rgba(0,0,0,.30), 0 8px 24px -16px rgba(0,0,0,.60);
+    --shadow-hover: 0 6px 16px rgba(0,0,0,.40), 0 18px 38px -18px rgba(0,0,0,.75);
+    --shadow-lg: 0 28px 70px -20px rgba(0,0,0,.78);
+    --overlay: rgba(0,0,0,.68);
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
@@ -73,301 +95,523 @@
     transition: background-color .25s ease, color .25s ease;
     -webkit-font-smoothing: antialiased;
   }
-  button { font: inherit; color: inherit; cursor: pointer; }
+  body.locked { overflow: hidden; }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  button { cursor: pointer; }
   a { color: inherit; }
   img { display: block; max-width: 100%; }
-  .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 6px; }
+  .wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 8px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
 
-  /* Top bar */
-  .topbar { display: flex; align-items: center; justify-content: space-between; padding: 22px 0 0; }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; letter-spacing: -.01em; font-size: 17px; text-decoration: none; }
-  .brand-mark { width: 28px; height: 28px; border-radius: 9px; object-fit: cover; display: block; flex: none; }
-  .top-actions { display: flex; gap: 8px; }
+  /* Sticky Top Bar */
+  .topbar-outer {
+    position: sticky; top: 0; z-index: 40;
+    background: var(--bg-translucent);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid transparent;
+    transition: border-color .2s ease, background-color .25s ease;
+  }
+  .topbar-outer.scrolled { border-bottom-color: var(--line); }
+  .topbar { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; gap: 12px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -.015em; font-size: 17px; text-decoration: none; }
+  .brand-mark { width: 30px; height: 30px; border-radius: 9px; object-fit: cover; flex: none; border: 1px solid var(--line); }
+  .top-actions { display: flex; align-items: center; gap: 8px; }
   .icon-btn {
-    height: 38px; min-width: 38px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line);
-    background: var(--card); display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted);
-    transition: border-color .2s, color .2s, background-color .2s;
+    height: 38px; min-width: 38px; padding: 0 13px; border-radius: 999px; border: 1px solid var(--line);
+    background: var(--card); display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    font-size: 13.5px; font-weight: 500; color: var(--muted);
+    transition: border-color .2s, color .2s, background-color .2s, transform .15s;
   }
   .icon-btn:hover { border-color: var(--line-strong); color: var(--ink); }
-  .icon-btn svg { width: 17px; height: 17px; }
+  .icon-btn:active { transform: scale(.97); }
+  .icon-btn svg { width: 16px; height: 16px; flex: none; }
   [data-theme="light"] .only-dark, [data-theme="dark"] .only-light { display: none; }
 
   /* Hero */
-  .hero { padding: 72px 0 40px; max-width: 680px; }
-  .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); border: 1px solid var(--line); background: var(--card); padding: 5px 12px; border-radius: 999px; }
-  .dot { width: 7px; height: 7px; border-radius: 50%; background: #22A06B; }
-  h1 { font-size: clamp(40px, 7vw, 64px); line-height: 1.02; letter-spacing: -.035em; margin: 20px 0 16px; font-weight: 700; }
-  .bio { font-size: clamp(17px, 2.2vw, 20px); color: var(--muted); margin: 0; max-width: 560px; }
-
-  /* Toolbar */
-  .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 0 22px; border-bottom: 1px solid var(--line); margin-bottom: 28px; flex-wrap: wrap; }
-  .filters { display: inline-flex; gap: 4px; padding: 4px; background: var(--chip); border-radius: 999px; }
-  .filter { border: 0; background: transparent; padding: 7px 16px; border-radius: 999px; font-size: 14px; color: var(--muted); transition: background-color .2s, color .2s; }
-  .filter[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08); font-weight: 600; }
-  .count { font-size: 13px; color: var(--faint); }
-
-  /* Grid */
-  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding-bottom: 64px; }
-  .card {
-    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px;
-    display: flex; flex-direction: column; gap: 16px; text-align: left; box-shadow: var(--shadow);
-    transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease, background-color .25s;
-    width: 100%;
+  .hero { padding: 48px 0 32px; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  .hero-copy { max-width: 640px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500;
+    color: var(--muted); border: 1px solid var(--line); background: var(--card);
+    padding: 5px 13px; border-radius: 999px; box-shadow: 0 1px 2px rgba(0,0,0,.03);
   }
-  .card:hover { transform: translateY(-2px); border-color: var(--line-strong); }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px var(--green-soft); }
+  h1 { font-size: clamp(38px, 6.2vw, 58px); line-height: 1.03; letter-spacing: -.035em; margin: 16px 0 12px; font-weight: 750; }
+  .bio { font-size: clamp(16.5px, 2vw, 19px); color: var(--muted); margin: 0; max-width: 540px; }
+  .studio-stats { display: flex; gap: 10px; flex-wrap: wrap; }
+  .stat-pill {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 10px 14px; min-width: 104px;
+  }
+  .stat-pill strong { display: block; font-size: 18px; font-weight: 700; letter-spacing: -.02em; line-height: 1.15; }
+  .stat-pill span { font-size: 12px; color: var(--muted); }
+
+  /* Flagship Spotlight */
+  .spotlight {
+    background: var(--spotlight-grad);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 28px;
+    margin-bottom: 36px;
+    box-shadow: var(--shadow);
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+    gap: 28px;
+    align-items: center;
+    overflow: hidden;
+  }
+  .spotlight-badge {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-size: 12.5px; font-weight: 600; color: var(--green-ink); background: var(--green-soft);
+    padding: 4px 11px; border-radius: 999px; margin-bottom: 14px;
+  }
+  .spotlight-head { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
+  .spotlight-icon {
+    width: 60px; height: 60px; border-radius: 16px; object-fit: cover; flex: none;
+    border: 1px solid var(--line); box-shadow: 0 6px 18px -6px rgba(0,0,0,.22);
+  }
+  .spotlight h2 { margin: 0; font-size: clamp(24px, 3vw, 30px); letter-spacing: -.025em; font-weight: 700; line-height: 1.12; }
+  .spotlight-sub { margin: 3px 0 0; font-size: 13.5px; color: var(--muted); }
+  .spotlight-desc { margin: 0 0 16px; color: var(--muted); font-size: 15.5px; line-height: 1.55; }
+  .chip-row { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 20px; }
+  .chip {
+    font-size: 12.5px; font-weight: 500; color: var(--ink); background: var(--chip);
+    border: 1px solid var(--line); border-radius: 999px; padding: 4px 11px; white-space: nowrap;
+  }
+  .spotlight-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .spotlight-strip {
+    display: flex; gap: 12px; overflow-x: auto; padding: 6px 2px 10px;
+    scroll-snap-type: x mandatory; scrollbar-width: thin;
+  }
+  .spotlight-strip::-webkit-scrollbar { height: 6px; }
+  .spotlight-strip::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 999px; }
+  .phone-shot {
+    flex: 0 0 132px;
+    scroll-snap-align: start;
+    background: var(--phone-bezel);
+    border-radius: 18px;
+    padding: 5px;
+    border: 1px solid rgba(255,255,255,.12);
+    box-shadow: 0 12px 26px -12px rgba(0,0,0,.42);
+    cursor: pointer;
+    position: relative;
+    transition: transform .2s ease, box-shadow .2s ease;
+    text-align: left;
+  }
+  .phone-shot:hover { transform: translateY(-4px); box-shadow: 0 18px 32px -12px rgba(0,0,0,.5); }
+  .phone-shot img { width: 100%; aspect-ratio: 334 / 730; object-fit: cover; border-radius: 13px; background: #111; }
+  .phone-shot-cap {
+    position: absolute; inset: auto 8px 8px 8px;
+    background: rgba(15, 17, 21, .76); color: #fff;
+    font-size: 10.5px; line-height: 1.25; padding: 4px 7px; border-radius: 8px;
+    backdrop-filter: blur(6px); opacity: 0; transition: opacity .2s;
+  }
+  .phone-shot:hover .phone-shot-cap, .phone-shot:focus-visible .phone-shot-cap { opacity: 1; }
+
+  /* Discovery Toolbar */
+  .toolbar {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 12px 0 20px; border-bottom: 1px solid var(--line); margin-bottom: 24px; flex-wrap: wrap;
+  }
+  .filters { display: inline-flex; gap: 4px; padding: 4px; background: var(--chip); border-radius: 999px; flex-wrap: wrap; }
+  .filter {
+    border: 0; background: transparent; padding: 7px 14px; border-radius: 999px;
+    font-size: 13.5px; font-weight: 500; color: var(--muted);
+    display: inline-flex; align-items: center; gap: 6px;
+    transition: background-color .2s, color .2s, box-shadow .2s;
+  }
+  .filter .pill-n {
+    font-size: 11.5px; padding: 1px 6px; border-radius: 999px;
+    background: rgba(128,128,140,.14); color: var(--muted); font-weight: 600;
+  }
+  .filter[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.1); font-weight: 600; }
+  .filter[aria-pressed="true"] .pill-n { background: var(--chip); color: var(--ink); }
+
+  .toolbar-right { display: flex; align-items: center; gap: 10px; flex: 1; justify-content: flex-end; min-width: 240px; }
+  .search-wrap { position: relative; flex: 1; max-width: 280px; }
+  .search-wrap svg.search-ic {
+    position: absolute; left: 12px; top: 50%; transform: translateY(-50%);
+    width: 15px; height: 15px; color: var(--faint); pointer-events: none;
+  }
+  .search-input {
+    width: 100%; height: 38px; padding: 0 32px 0 36px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--card); font-size: 14px;
+    transition: border-color .2s, box-shadow .2s;
+  }
+  .search-input:focus { outline: none; border-color: var(--line-strong); box-shadow: 0 0 0 3px rgba(128,128,140,.12); }
+  .search-clear {
+    position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+    width: 26px; height: 26px; border-radius: 999px; border: 0; background: transparent;
+    color: var(--muted); display: none; place-items: center;
+  }
+  .search-clear.show { display: grid; }
+  .search-clear:hover { background: var(--chip); color: var(--ink); }
+  .sort-select {
+    height: 38px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line);
+    background: var(--card); font-size: 13.5px; color: var(--muted); cursor: pointer;
+  }
+  .sort-select:hover { border-color: var(--line-strong); color: var(--ink); }
+  .results-bar { display: flex; align-items: center; justify-content: space-between; margin: -12px 0 18px; font-size: 13px; color: var(--faint); }
+
+  /* Grid & Cards */
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding-bottom: 64px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px;
+    display: flex; flex-direction: column; gap: 14px; text-align: left; box-shadow: var(--shadow);
+    transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease, background-color .25s;
+    width: 100%; position: relative;
+  }
+  .card:hover { transform: translateY(-3px); border-color: var(--line-strong); box-shadow: var(--shadow-hover); }
   .card-top { display: flex; align-items: flex-start; gap: 14px; }
-  .app-icon { width: 64px; height: 64px; border-radius: 16px; object-fit: cover; border: 1px solid var(--line); flex: none; background: var(--chip); }
-  .app-icon.fallback { display: grid; place-items: center; font-size: 26px; font-weight: 700; color: var(--muted); }
-  .card-title { margin: 2px 0 2px; font-size: 19px; letter-spacing: -.015em; font-weight: 650; }
-  .card-tags { display: flex; gap: 6px; flex-wrap: wrap; }
-  .tag { font-size: 12px; color: var(--muted); background: var(--chip); border-radius: 999px; padding: 2px 9px; white-space: nowrap; }
+  .app-icon {
+    width: 60px; height: 60px; border-radius: 15px; object-fit: cover;
+    border: 1px solid var(--line); flex: none; background: var(--chip);
+    box-shadow: 0 4px 12px -6px rgba(0,0,0,.18);
+    transition: transform .2s ease;
+  }
+  .card:hover .app-icon { transform: scale(1.03); }
+  .app-icon.fallback { display: grid; place-items: center; font-size: 24px; font-weight: 700; color: var(--muted); }
+  .card-head-meta { min-width: 0; flex: 1; }
+  .card-title { margin: 0 0 5px; font-size: 18px; letter-spacing: -.015em; font-weight: 680; line-height: 1.2; }
+  .card-tags { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+  .tag { font-size: 11.5px; font-weight: 500; color: var(--muted); background: var(--chip); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
   .tag.game { color: #9D174D; background: #FCE7F0; }
   [data-theme="dark"] .tag.game { color: #F9A8D4; background: #3A1F2C; }
   .tag.web { color: #1D4ED8; background: #E3ECFD; }
   [data-theme="dark"] .tag.web { color: #93C5FD; background: #16264A; }
-  .tagline { margin: 0; color: var(--muted); font-size: 15px; flex: 1; }
-  .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 14px; border-top: 1px solid var(--line); }
-  .meta { font-size: 13px; color: var(--faint); }
-  .btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 12px; padding: 9px 14px;
-    font-size: 14px; font-weight: 600; border: 1px solid transparent; text-decoration: none; white-space: nowrap;
-    transition: opacity .2s, background-color .2s, border-color .2s;
+  .tag.latest { color: var(--green-ink); background: var(--green-soft); font-weight: 600; }
+  .tagline { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.5; flex: 1; }
+  .card-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .mini-chip {
+    font-size: 11.5px; color: var(--muted); background: var(--bg);
+    border: 1px solid var(--line); border-radius: 8px; padding: 3px 8px; white-space: nowrap;
   }
-  .btn svg { width: 16px; height: 16px; }
+  .card-foot {
+    display: flex; align-items: center; gap: 8px; padding-top: 14px;
+    border-top: 1px solid var(--line); margin-top: auto;
+  }
+  .card-foot .btn { flex: 1; padding: 9px 11px; font-size: 13.5px; }
+
+  /* Gated Card (Velvet Spin) */
+  .card.gated { background: var(--card); border-style: dashed; }
+  .gated-preview {
+    height: 76px; border-radius: 13px;
+    background: linear-gradient(135deg, #271524 0%, #3E1A32 55%, #1E1320 100%);
+    display: flex; align-items: center; justify-content: space-between; padding: 12px 14px;
+    color: #FCE7F3;
+  }
+  .gated-badge { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; }
+  .gated-badge svg, .gated-lock svg, .gated-tag svg { width: 14px; height: 14px; }
+  .gated-lock {
+    width: 34px; height: 34px; border-radius: 10px; background: rgba(255,255,255,.12);
+    display: grid; place-items: center;
+  }
+  .gated-tag { display: inline-flex; align-items: center; gap: 4px; color: #9D174D; background: #FCE7F0; }
+  [data-theme="dark"] .gated-tag { color: #F9A8D4; background: #3A1F2C; }
+  .btn-unlock { background: #831843; color: #FFF1F2; }
+  .btn-unlock:hover { opacity: .9; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px; border-radius: 12px; padding: 10px 15px;
+    font-size: 14px; font-weight: 600; border: 1px solid transparent; text-decoration: none; white-space: nowrap;
+    transition: opacity .2s, background-color .2s, border-color .2s, transform .15s;
+  }
+  .btn:active { transform: scale(.98); }
+  .btn svg { width: 15px; height: 15px; flex: none; }
   .btn-primary { background: var(--accent); color: var(--accent-ink); }
   .btn-primary:hover { opacity: .88; }
   .btn-ghost { background: transparent; border-color: var(--line); color: var(--ink); }
   .btn-ghost:hover { border-color: var(--line-strong); background: var(--chip); }
-  .btn-lg { padding: 13px 20px; font-size: 15px; border-radius: 14px; }
-  .empty { grid-column: 1 / -1; text-align: center; color: var(--muted); padding: 48px 0; }
+  .btn-lg { padding: 12px 18px; font-size: 14.5px; border-radius: 13px; }
+
+  .empty {
+    grid-column: 1 / -1; text-align: center; color: var(--muted); padding: 56px 20px;
+    background: var(--card); border: 1px dashed var(--line); border-radius: var(--radius);
+  }
+  .empty p { margin: 0 0 14px; font-size: 15px; }
 
   /* Footer */
-  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
-  footer a { text-decoration: none; border-bottom: 1px solid var(--line-strong); }
-  footer a:hover { color: var(--ink); }
-  .sep { color: var(--faint); margin: 0 6px; }
+  footer {
+    border-top: 1px solid var(--line); padding: 28px 0 44px; color: var(--muted); font-size: 14px;
+    display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap;
+  }
+  footer a { text-decoration: none; border-bottom: 1px solid var(--line-strong); padding-bottom: 1px; }
+  footer a:hover { color: var(--ink); border-bottom-color: var(--ink); }
+  .sep { color: var(--faint); margin: 0 7px; }
 
-  /* Modal */
+  /* Overlays & Modals */
   .overlay {
-    position: fixed; inset: 0; background: var(--overlay); display: none; align-items: center; justify-content: center;
-    padding: 24px; z-index: 50; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+    position: fixed; inset: 0; z-index: 100; background: var(--overlay);
+    backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+    display: grid; place-items: center; padding: 20px;
+    opacity: 0; pointer-events: none; transition: opacity .2s ease;
   }
-  .overlay.open { display: flex; animation: fade .18s ease; }
-  @keyframes fade { from { opacity: 0 } to { opacity: 1 } }
-  @keyframes rise { from { transform: translateY(12px); opacity: .6 } to { transform: none; opacity: 1 } }
+  .overlay.open { opacity: 1; pointer-events: auto; }
   .modal {
-    background: var(--card); border: 1px solid var(--line); border-radius: 22px; width: 100%; max-width: 860px;
-    max-height: calc(100dvh - 48px); overflow: auto; box-shadow: var(--shadow-lg); animation: rise .22s ease; position: relative;
+    background: var(--card); border: 1px solid var(--line); border-radius: 24px;
+    width: 100%; max-width: 780px; max-height: 90vh; overflow-y: auto;
+    padding: 28px; position: relative; box-shadow: var(--shadow-lg);
+    transform: translateY(10px) scale(.99); transition: transform .22s ease;
   }
+  .overlay.open .modal { transform: translateY(0) scale(1); }
   .modal.narrow { max-width: 520px; }
   .close {
-    position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line);
-    background: var(--card); display: grid; place-items: center; z-index: 2; color: var(--muted);
+    position: absolute; top: 18px; right: 18px; width: 36px; height: 36px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--card); color: var(--muted);
+    display: grid; place-items: center; z-index: 5; transition: background-color .2s, color .2s;
   }
-  .close:hover { color: var(--ink); border-color: var(--line-strong); }
-  .close svg { width: 16px; height: 16px; }
-  .detail { display: grid; grid-template-columns: 300px 1fr; }
-  .gallery { background: var(--bg); padding: 28px 20px; border-right: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; align-items: center; }
-  .gallery-main { width: 100%; max-width: 240px; border-radius: 18px; border: 1px solid var(--line); box-shadow: var(--shadow); aspect-ratio: 9 / 16; object-fit: cover; background: var(--chip); }
-  .thumbs { display: flex; gap: 8px; justify-content: center; }
-  .thumb { padding: 0; border: 2px solid transparent; border-radius: 10px; background: none; overflow: hidden; width: 52px; opacity: .65; transition: opacity .2s, border-color .2s; }
-  .thumb img { width: 100%; aspect-ratio: 9/16; object-fit: cover; }
-  .thumb[aria-pressed="true"] { border-color: var(--ink); opacity: 1; }
-  .thumb:hover { opacity: 1; }
-  .no-shots { color: var(--faint); font-size: 14px; padding: 40px 0; text-align: center; }
-  .detail-body { padding: 32px 32px 28px; }
-  .detail-head { display: flex; gap: 14px; align-items: center; padding-right: 40px; }
-  .detail-head .app-icon { width: 56px; height: 56px; border-radius: 14px; }
-  .detail-head h2 { margin: 0; font-size: 26px; letter-spacing: -.02em; }
-  .detail-desc { color: var(--muted); margin: 18px 0 0; }
-  .section-title { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--faint); margin: 24px 0 10px; font-weight: 650; }
-  .highlights { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
-  .highlights li { position: relative; padding-left: 22px; font-size: 15px; }
-  .highlights li::before { content: ""; position: absolute; left: 4px; top: 9px; width: 6px; height: 6px; border-radius: 50%; background: var(--ink); opacity: .55; }
-  .changelog { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; display: grid; gap: 10px; }
-  .log-entry { display: grid; grid-template-columns: 78px 1fr; gap: 10px; font-size: 14px; }
-  .log-ver { font-weight: 650; }
-  .log-date { display: block; color: var(--faint); font-size: 12px; font-weight: 400; }
-  .log-notes { margin: 0; padding-left: 18px; color: var(--muted); }
-  .tech { display: flex; flex-wrap: wrap; gap: 6px; }
-  .dl-row { display: flex; align-items: center; gap: 14px; margin-top: 28px; flex-wrap: wrap; }
-  .sideload { margin: 12px 0 0; font-size: 13px; color: var(--faint); }
-  .mature { margin: 14px 0 0; font-size: 13px; color: var(--muted); border: 1px dashed var(--line-strong); border-radius: 12px; padding: 8px 12px; display: inline-block; }
+  .close:hover { background: var(--chip); color: var(--ink); }
+  .close svg { width: 17px; height: 17px; }
 
-  /* Form */
-  .form { padding: 30px 30px 26px; }
-  .form h2 { margin: 0 0 4px; font-size: 22px; letter-spacing: -.02em; }
-  .form .sub { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
-  .field { display: grid; gap: 6px; margin-bottom: 14px; }
-  .field label { font-size: 13px; color: var(--muted); font-weight: 550; }
-  .field input, .field select, .field textarea {
-    width: 100%; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 11px; padding: 10px 12px; font: inherit; font-size: 15px;
+  /* Detail Modal */
+  .detail-head { display: flex; align-items: flex-start; gap: 16px; padding-right: 42px; margin-bottom: 18px; }
+  .detail-icon { width: 68px; height: 68px; border-radius: 17px; object-fit: cover; border: 1px solid var(--line); flex: none; background: var(--chip); }
+  .detail-title { margin: 0 0 6px; font-size: clamp(22px, 3vw, 27px); letter-spacing: -.025em; font-weight: 720; line-height: 1.15; }
+  .detail-cta-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    padding: 14px 16px; border-radius: 16px; background: var(--bg); border: 1px solid var(--line);
+    margin-bottom: 22px;
   }
-  .field textarea { resize: vertical; min-height: 70px; }
-  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .form-actions { display: flex; justify-content: space-between; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
-  .form-actions .right { display: flex; gap: 8px; margin-left: auto; }
-  .hint { font-size: 12px; color: var(--faint); margin: -6px 0 14px; }
+  .detail-cta-meta { font-size: 13.5px; color: var(--muted); }
+  .detail-cta-meta strong { color: var(--ink); }
 
+  /* Modal Gallery (Swipeable Phone Frames + Dots) */
+  .gallery-wrap { margin-bottom: 22px; }
+  .gallery-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; gap: 8px; }
+  .gallery-label { font-size: 13px; font-weight: 600; color: var(--muted); }
+  .gallery-hint { font-size: 12px; color: var(--faint); }
+  .gallery-track {
+    display: flex; gap: 14px; overflow-x: auto; padding: 6px 2px 12px;
+    scroll-snap-type: x mandatory; scrollbar-width: thin;
+  }
+  .gallery-track::-webkit-scrollbar { height: 6px; }
+  .gallery-track::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 999px; }
+  .gallery-card {
+    flex: 0 0 auto; scroll-snap-align: center;
+    background: var(--phone-bezel); padding: 6px; border-radius: 20px;
+    border: 1px solid rgba(255,255,255,.12);
+    box-shadow: 0 12px 28px -14px rgba(0,0,0,.45);
+    cursor: zoom-in; position: relative; transition: transform .2s;
+  }
+  .gallery-card:hover { transform: translateY(-2px); }
+  .gallery-card img { height: 320px; width: auto; max-width: 100%; border-radius: 14px; object-fit: contain; background: #111; }
+  .gallery-card.landscape img { height: 260px; }
+  .gallery-dots { display: flex; justify-content: center; gap: 6px; margin-top: 8px; }
+  .g-dot {
+    width: 7px; height: 7px; border-radius: 999px; border: 0; padding: 0;
+    background: var(--line-strong); transition: width .2s, background-color .2s;
+  }
+  .g-dot.active { width: 20px; background: var(--ink); }
+  .gallery-caption { text-align: center; font-size: 13px; color: var(--muted); margin: 8px 0 0; min-height: 20px; }
 
-  /* Dev-exclusive (gated) card */
-  .card.gated { border-color: var(--line-strong); cursor: pointer; }
-  .gated-preview {
-    position: relative; height: 132px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line);
-    background:
-      radial-gradient(120% 90% at 20% 15%, rgba(190, 60, 110, .55), transparent 60%),
-      radial-gradient(110% 90% at 85% 80%, rgba(120, 40, 150, .5), transparent 60%),
-      radial-gradient(80% 70% at 60% 40%, rgba(230, 170, 90, .35), transparent 65%),
-      linear-gradient(135deg, #2A0F22, #120A1A 60%, #1E0B1C);
-    display: grid; place-items: center;
+  /* Modal Tabs */
+  .tabs {
+    display: flex; gap: 4px; padding: 4px; background: var(--chip); border-radius: 13px;
+    margin-bottom: 18px; overflow-x: auto;
   }
-  .gated-preview::before {
-    content: ""; position: absolute; inset: -20px;
-    background: inherit; filter: blur(14px); transform: scale(1.1);
+  .tab-btn {
+    flex: 1; border: 0; background: transparent; padding: 9px 14px; border-radius: 10px;
+    font-size: 13.5px; font-weight: 600; color: var(--muted); white-space: nowrap;
+    transition: background-color .2s, color .2s, box-shadow .2s;
   }
-  .gated-preview::after {
-    content: ""; position: absolute; inset: 0;
-    background: rgba(255,255,255,.06);
-    backdrop-filter: blur(6px) saturate(1.1); -webkit-backdrop-filter: blur(6px) saturate(1.1);
-  }
-  [data-theme="light"] .gated-preview::after { background: rgba(255,255,255,.14); }
-  .gated-lock {
-    position: relative; z-index: 1; width: 58px; height: 58px; border-radius: 50%;
-    display: grid; place-items: center; color: #F6E7C1;
-    background: rgba(18, 8, 20, .62); border: 1px solid rgba(246, 231, 193, .38);
-    box-shadow: 0 8px 24px -8px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.12);
-  }
-  .gated-lock svg { width: 26px; height: 26px; }
-  .gated-badge {
-    position: absolute; z-index: 1; top: 10px; left: 10px; display: inline-flex; align-items: center; gap: 6px;
-    font-size: 12px; font-weight: 600; letter-spacing: .01em; padding: 4px 10px; border-radius: 999px;
-    color: #F6E7C1; background: rgba(18, 8, 20, .66); border: 1px solid rgba(246, 231, 193, .32);
-  }
-  .gated-badge svg, .lock-ico { width: 13px; height: 13px; }
-  .tag.gated-tag { color: #8A5A00; background: #FBF0D6; display: inline-flex; align-items: center; gap: 5px; }
-  [data-theme="dark"] .tag.gated-tag { color: #F6D48A; background: #3A2E14; }
-  .btn-unlock { background: linear-gradient(135deg, #3B1430, #5A1E48); color: #FBEFD2; border-color: rgba(246, 231, 193, .25); }
-  [data-theme="dark"] .btn-unlock { background: linear-gradient(135deg, #6B2454, #8A2F68); color: #FFF6E0; }
-  .btn-unlock:hover { opacity: .9; }
+  .tab-btn[aria-selected="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
 
-  /* Subscribe modal */
-  .sub-modal { padding: 36px 32px 28px; text-align: center; }
+  .detail-desc { margin: 0 0 18px; color: var(--ink); font-size: 15px; line-height: 1.65; }
+  .section-h { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--faint); font-weight: 700; }
+  .highlights { list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 8px; }
+  .highlights li {
+    position: relative; padding-left: 22px; font-size: 14.5px; color: var(--muted); line-height: 1.5;
+  }
+  .highlights li::before {
+    content: ""; position: absolute; left: 0; top: 8px; width: 8px; height: 8px;
+    border-radius: 50%; background: var(--green);
+  }
+  .tech-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .changelog-item { padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); margin-bottom: 12px; }
+  .changelog-item:last-child { margin-bottom: 0; }
+  .changelog-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; gap: 8px; }
+  .changelog-head strong { font-size: 14.5px; }
+  .changelog-head span { font-size: 12.5px; color: var(--faint); }
+  .changelog-notes { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; display: grid; gap: 5px; }
+
+  /* Install Guide */
+  .install-steps { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 10px; counter-reset: step; }
+  .install-steps li {
+    counter-increment: step; display: flex; gap: 12px; align-items: flex-start;
+    padding: 13px 15px; border-radius: 14px; border: 1px solid var(--line); background: var(--bg);
+    font-size: 14px; color: var(--muted); line-height: 1.5;
+  }
+  .install-steps li::before {
+    content: counter(step); width: 26px; height: 26px; border-radius: 999px; flex: none;
+    background: var(--accent); color: var(--accent-ink); font-size: 13px; font-weight: 700;
+    display: grid; place-items: center; margin-top: 1px;
+  }
+  .install-steps strong { color: var(--ink); }
+  .install-note {
+    font-size: 13px; color: var(--muted); padding: 11px 14px; border-radius: 12px;
+    background: var(--chip); margin: 0;
+  }
+
+  /* Fullscreen Lightbox */
+  .lightbox {
+    position: fixed; inset: 0; z-index: 200; background: rgba(9, 10, 14, .92);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 20px; opacity: 0; pointer-events: none; transition: opacity .2s ease;
+  }
+  .lightbox.open { opacity: 1; pointer-events: auto; }
+  .lb-top {
+    position: absolute; top: 16px; left: 20px; right: 20px;
+    display: flex; align-items: center; justify-content: space-between; color: #E4E4E7;
+  }
+  .lb-counter { font-size: 13.5px; font-weight: 600; background: rgba(255,255,255,.1); padding: 5px 12px; border-radius: 999px; }
+  .lb-close {
+    width: 40px; height: 40px; border-radius: 999px; border: 1px solid rgba(255,255,255,.18);
+    background: rgba(255,255,255,.08); color: #fff; display: grid; place-items: center;
+  }
+  .lb-close:hover { background: rgba(255,255,255,.18); }
+  .lb-stage {
+    position: relative; display: flex; align-items: center; justify-content: center;
+    width: 100%; max-width: 960px; flex: 1; min-height: 0; margin: 44px 0 12px;
+  }
+  .lb-img {
+    max-height: 78vh; max-width: 100%; border-radius: 16px;
+    box-shadow: 0 24px 64px rgba(0,0,0,.7); object-fit: contain;
+  }
+  .lb-nav {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(255,255,255,.2);
+    background: rgba(24,24,27,.75); color: #fff; display: grid; place-items: center;
+    transition: background-color .2s;
+  }
+  .lb-nav:hover { background: rgba(255,255,255,.22); }
+  .lb-prev { left: 8px; }
+  .lb-next { right: 8px; }
+  .lb-caption { color: #D4D4D8; font-size: 14px; text-align: center; max-width: 640px; margin: 0; min-height: 22px; }
+
+  /* Sub & Log Form Modals */
+  .sub-modal { text-align: center; padding: 12px 6px 4px; }
   .sub-emblem {
-    width: 72px; height: 72px; margin: 4px auto 16px; border-radius: 22px; display: grid; place-items: center; color: #F6E7C1;
-    background: linear-gradient(135deg, #2A0F22, #5A1E48 60%, #3B1430); border: 1px solid rgba(246, 231, 193, .3);
-    box-shadow: var(--shadow);
+    width: 54px; height: 54px; border-radius: 16px; margin: 0 auto 14px;
+    background: #FCE7F0; color: #9D174D; display: grid; place-items: center;
   }
-  .sub-emblem svg { width: 32px; height: 32px; }
-  .sub-kicker { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; color: var(--faint); font-weight: 650; margin: 0 0 6px; }
-  .sub-modal h2 { margin: 0 0 10px; font-size: 26px; letter-spacing: -.02em; }
-  .sub-body { margin: 0 auto; color: var(--muted); max-width: 420px; }
-  .sub-price { display: inline-flex; align-items: baseline; gap: 4px; margin: 18px 0 4px; }
-  .sub-price strong { font-size: 34px; letter-spacing: -.03em; }
-  .sub-price span { color: var(--muted); font-size: 15px; }
-  .sub-features { list-style: none; margin: 16px 0 22px; padding: 14px 16px; text-align: left; display: grid; gap: 9px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); }
-  .sub-features li { position: relative; padding-left: 26px; font-size: 15px; }
-  .sub-features li::before { content: "\2713"; position: absolute; left: 4px; top: 0; font-weight: 700; color: #22A06B; }
-  .sub-modal .btn-lg { width: 100%; }
-  .sub-note { margin: 12px 0 0; font-size: 13px; color: var(--faint); }
-  @media (max-width: 600px) { .sub-modal { padding: 34px 20px 24px; } }
+  [data-theme="dark"] .sub-emblem { background: #3A1F2C; color: #F9A8D4; }
+  .sub-kicker { font-size: 13px; font-weight: 600; color: var(--muted); margin: 0 0 6px; }
+  .sub-modal h2 { margin: 0 0 10px; font-size: 24px; letter-spacing: -.02em; }
+  .sub-body { margin: 0 0 22px; color: var(--muted); font-size: 15px; }
+  .sub-actions { display: flex; flex-direction: column; gap: 10px; }
 
-  body.locked { overflow: hidden; }
-
-  @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
-  @media (max-width: 720px) {
-    .detail { grid-template-columns: 1fr; }
-    .gallery { border-right: 0; border-bottom: 1px solid var(--line); flex-direction: row; justify-content: center; align-items: flex-start; padding: 56px 16px 18px; }
-    .gallery-main { max-width: 190px; }
-    .thumbs { flex-direction: column; }
-    .detail-body { padding: 24px 20px 24px; }
+  .form h2 { margin: 0 0 6px; font-size: 22px; letter-spacing: -.02em; }
+  .form .sub { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
+  .field { margin-bottom: 13px; }
+  .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: var(--ink); }
+  .field input, .field select, .field textarea {
+    width: 100%; border: 1px solid var(--line); background: var(--bg); border-radius: 11px;
+    padding: 9px 12px; font-size: 14px;
   }
-  @media (max-width: 600px) {
+  .field textarea { min-height: 76px; resize: vertical; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .hint { font-size: 12.5px; color: var(--muted); margin: -4px 0 14px; }
+  .hint code { background: var(--chip); padding: 1px 5px; border-radius: 5px; font-size: 12px; }
+  .form-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+  .form-actions .right { display: flex; gap: 8px; }
+
+  /* Responsive */
+  @media (max-width: 960px) {
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .spotlight { grid-template-columns: 1fr; padding: 22px; }
+    .phone-shot { flex: 0 0 124px; }
+  }
+  @media (max-width: 640px) {
     .wrap { padding: 0 16px; }
-    .hero { padding: 48px 0 30px; }
-    .grid { grid-template-columns: 1fr; gap: 14px; }
+    .hero { padding: 30px 0 22px; gap: 16px; }
     .log-label { display: none; }
-    .overlay { padding: 0; align-items: flex-end; }
-    .modal { max-width: 100%; max-height: 94dvh; border-radius: 22px 22px 0 0; border-bottom: 0; }
+    .grid { grid-template-columns: 1fr; gap: 14px; }
+    .toolbar { gap: 10px; }
+    .toolbar-right { width: 100%; min-width: 0; }
+    .search-wrap { max-width: none; }
+    .modal { padding: 20px; border-radius: 20px; max-height: 92vh; }
+    .gallery-card img { height: 270px; }
     .row2 { grid-template-columns: 1fr; }
-    .form { padding: 26px 20px 22px; }
+    .lb-nav { width: 38px; height: 38px; }
   }
-
-  /* ---- Mobile tap & press polish ---- */
-  html { -webkit-tap-highlight-color: transparent; }
-  button, a, [role="button"], [role="tab"], [tabindex], label, summary, .card, .filter, .filter-btn,
-  .icon-btn, .btn, .close, .thumb, .brand {
-    -webkit-tap-highlight-color: transparent;
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
   }
-  button, a, [role="button"], [role="tab"], .card, .filter, .filter-btn, .icon-btn, .btn, .close, .thumb, .brand {
-    touch-action: manipulation;
-    -webkit-user-select: none; user-select: none;
-    -webkit-touch-callout: none;
-  }
-  :focus:not(:focus-visible) { outline: none; }
-  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-
-  .btn, .icon-btn, .filter, .filter-btn, .close, .thumb { transition: transform 120ms ease, background-color 180ms ease, color 180ms ease, border-color 180ms ease, opacity 120ms ease, box-shadow 180ms ease; }
-  .btn:active, .icon-btn:active, .filter:active, .filter-btn:active, .close:active { transform: scale(0.97); }
-  .btn:active { opacity: .9; }
-  .thumb:active { transform: scale(0.95); }
-  .card { transition: transform 140ms ease, background-color 180ms ease, color 180ms ease, border-color 180ms ease, box-shadow 180ms ease; }
-  .card:active { transform: scale(0.985); box-shadow: none; }
-  .card .btn:active { transform: scale(0.97); }
-  .filter[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.10), inset 0 0 0 1px var(--line); font-weight: 600; }
-
-  /* ---- Synchronized theme switching (every themed surface moves together) ---- */
-  body, .brand, .icon-btn, .eyebrow, .bio, .toolbar, .filters, .filter, .count, .card, .app-icon,
-  .card-title, .tag, .tagline, .card-foot, .meta, .btn, .empty, footer, footer a, .sep, .overlay, .modal,
-  .close, .gallery, .gallery-main, .no-shots, .detail-desc, .section-title, .log-notes, .changelog,
-  .mature, .sideload, .form .sub, .field label, .field input, .field select, .field textarea, .hint,
-  .gated-preview, .sub-body, .sub-kicker, .sub-features, .sub-price span, .sub-note, code {
-    transition-property: background-color, color, border-color, box-shadow, fill, stroke;
-    transition-duration: 180ms;
-    transition-timing-function: ease;
-  }
-  .card { transition-property: transform, background-color, color, border-color, box-shadow; transition-duration: 140ms, 180ms, 180ms, 180ms, 180ms; }
-  .btn, .icon-btn, .filter, .close, .thumb { transition-property: transform, background-color, color, border-color, opacity, box-shadow; transition-duration: 120ms, 180ms, 180ms, 180ms, 120ms, 180ms; }
-
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <a class="brand" href="#"><img class="brand-mark" src="assets/samandridaku-icon-192.png" alt="" width="28" height="28" /> samandridaku</a>
-      <div class="top-actions">
-        <button class="icon-btn" id="logBtn" type="button" aria-haspopup="dialog">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
-          <span class="log-label">Log New Build</span>
-        </button>
-        <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to dark mode" title="Toggle theme">
-          <svg class="only-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-          <svg class="only-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-        </button>
-      </div>
-    </header>
+  <div class="topbar-outer" id="topbarOuter">
+    <div class="wrap">
+      <header class="topbar">
+        <a class="brand" href="#"><img class="brand-mark" src="assets/samandridaku-icon-192.png" alt="" width="30" height="30" /> samandridaku</a>
+        <div class="top-actions">
+          <button class="icon-btn" id="logBtn" type="button" aria-haspopup="dialog" title="Log a local build">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            <span class="log-label">Log Build</span>
+          </button>
+          <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to dark mode" title="Toggle theme">
+            <svg class="only-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            <svg class="only-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          </button>
+        </div>
+      </header>
+    </div>
+  </div>
 
+  <div class="wrap">
     <section class="hero">
-      <span class="eyebrow"><span class="dot"></span> Android apps &amp; games</span>
-      <h1>samandridaku</h1>
-      <p class="bio">Independent Android apps &amp; games — offline-first, private, and built with care.</p>
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span> Indie Studio · Android Apps &amp; Games</span>
+        <h1>samandridaku</h1>
+        <p class="bio">Independent Android apps &amp; games — offline-first, private, and built with care. Direct signed APKs with zero ads.</p>
+      </div>
+      <div class="studio-stats" aria-label="Studio highlights">
+        <div class="stat-pill"><strong id="statTotal">8</strong><span>Releases</span></div>
+        <div class="stat-pill"><strong>Direct</strong><span>Signed APKs</span></div>
+        <div class="stat-pill"><strong>0 Ads</strong><span>Private by design</span></div>
+      </div>
     </section>
 
-    <div class="toolbar">
+    <section class="spotlight" id="spotlight" aria-label="Featured release"></section>
+
+    <div class="toolbar" id="catalog">
       <div class="filters" role="group" aria-label="Filter projects">
-        <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
-        <button class="filter" type="button" data-filter="app" aria-pressed="false">Apps</button>
-        <button class="filter" type="button" data-filter="game" aria-pressed="false">Games</button>
-        <button class="filter" type="button" data-filter="web" aria-pressed="false">Web Apps</button>
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">All <span class="pill-n" data-count="all">0</span></button>
+        <button class="filter" type="button" data-filter="app" aria-pressed="false">Apps <span class="pill-n" data-count="app">0</span></button>
+        <button class="filter" type="button" data-filter="game" aria-pressed="false">Games <span class="pill-n" data-count="game">0</span></button>
+        <button class="filter" type="button" data-filter="web" aria-pressed="false">Web Apps <span class="pill-n" data-count="web">0</span></button>
       </div>
-      <span class="count" id="count"></span>
+      <div class="toolbar-right">
+        <div class="search-wrap">
+          <svg class="search-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input class="search-input" id="searchInput" type="search" placeholder="Search apps, games, features…" aria-label="Search projects" autocomplete="off" />
+          <button class="search-clear" id="searchClear" type="button" aria-label="Clear search">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <select class="sort-select" id="sortSelect" aria-label="Sort projects">
+          <option value="featured">Featured</option>
+          <option value="newest">Newest</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="results-bar">
+      <span id="count"></span>
+      <span>Tap any card for screenshots, changelog &amp; install steps</span>
     </div>
 
     <main class="grid" id="grid" aria-live="polite"></main>
 
     <footer>
-      <span>&copy; 2026 samandridaku</span>
+      <span>&copy; 2026 samandridaku — Indie App &amp; Game Studio</span>
       <span>Privacy Policies: <a href="privacy/salah-log.html">Salah Log</a><span class="sep">·</span><a href="privacy/chaisplit.html">ChaiSplit</a><span class="sep">·</span><a href="privacy/guild-hq.html">Guild HQ</a></span>
     </footer>
   </div>
@@ -375,6 +619,26 @@
   <!-- Detail modal -->
   <div class="overlay" id="detailOverlay" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
     <div class="modal" id="detailModal"></div>
+  </div>
+
+  <!-- Fullscreen Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <div class="lb-top">
+      <span class="lb-counter" id="lbCounter">1 / 1</span>
+      <button class="lb-close" id="lbClose" type="button" aria-label="Close fullscreen preview">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="lb-stage">
+      <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous screenshot">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <img class="lb-img" id="lbImg" src="" alt="" />
+      <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next screenshot">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+    </div>
+    <p class="lb-caption" id="lbCaption"></p>
   </div>
 
   <!-- Dev subscription modal -->
@@ -442,82 +706,106 @@
   </div>
 
 <script>
-  /* =====================================================================
-     CONFIG — GITHUB_REPO is set to samandridaku/samandridaku.github.io and every
-     "Download APK" button updates automatically.
-     ===================================================================== */
   const GITHUB_REPO = "samandridaku/samandridaku.github.io";
-  const DEV_SUBSCRIBE_URL = ""; // Paste Patreon, Ko-fi, Buy Me a Coffee, Gumroad, or Stripe $8/mo link here
+  const DEV_SUBSCRIBE_URL = "";
   const DEV_SUBSCRIBE_EMAIL = "mailto:samandridaku77@gmail.com?subject=Dev%20Subscription%20(%248%2Fmo)%20%E2%80%94%20Velvet%20Spin";
 
   const DEFAULT_PROJECTS = [
-    {
-      id: "guild-hq",
-      name: "Guild HQ",
-      category: "web",
-      version: "1.0.0",
-      webUrl: "./guild-hq/",
-      tagline: "A cozy medieval pixel-art virtual office where your team walks, talks, and meets.",
-      description: "Guild HQ is a cozy medieval pixel-art virtual office by samandridaku. Stroll through the Town & Barn Square, gather by the hearth in the Guild Tavern, and meet up in the Council War Room. Teammates chat and talk when they stand close, share their screens in one click, and ring the guild bell to start a meeting. Free for teams of up to 10 people.",
-      icon: "assets/guild-hq-icon.png",
-      screenshots: [
-        "assets/guild-hq-01-town.webp"
-      ],
-      highlights: [
-        "Walk around a richly detailed pixel-art town square, tavern, and council room with your teammates",
-        "Proximity voice chat: hear the people standing near your avatar, just like being in the same room",
-        "One-click screen sharing with a presentation view and fullscreen mode",
-        "Ring the Meeting Bell for instant huddles or schedule meetings and warp straight to the room",
-        "Proximity, Room, and Guild chat channels keep conversations in the right place",
-        "Free for teams up to 10 members, with Guild Pro and Kingdom Enterprise plans for bigger guilds",
-        "Works right in your browser on desktop and phone, with touch joystick controls"
-      ],
-      tech: ["Web App", "Browser", "Multiplayer", "Voice & Screen Share"],
-      changelog: [
-        { version: "1.0.0", date: "Dec 2026", notes: [
+  {
+    "id": "guild-hq",
+    "name": "Guild HQ",
+    "category": "web",
+    "version": "1.0.0",
+    "webUrl": "./guild-hq/",
+    "tagline": "A cozy medieval pixel-art virtual office where your team walks, talks, and meets.",
+    "description": "Guild HQ is a cozy medieval pixel-art virtual office by samandridaku. Stroll through the Town & Barn Square, gather by the hearth in the Guild Tavern, and meet up in the Council War Room. Teammates chat and talk when they stand close, share their screens in one click, and ring the guild bell to start a meeting. Free for teams of up to 10 people.",
+    "icon": "assets/guild-hq-icon.png",
+    "screenshots": [
+      "assets/guild-hq-01-town.webp"
+    ],
+    "highlights": [
+      "Walk around a richly detailed pixel-art town square, tavern, and council room with your teammates",
+      "Proximity voice chat: hear the people standing near your avatar, just like being in the same room",
+      "One-click screen sharing with a presentation view and fullscreen mode",
+      "Ring the Meeting Bell for instant huddles or schedule meetings and warp straight to the room",
+      "Proximity, Room, and Guild chat channels keep conversations in the right place",
+      "Free for teams up to 10 members, with Guild Pro and Kingdom Enterprise plans for bigger guilds",
+      "Works right in your browser on desktop and phone, with touch joystick controls"
+    ],
+    "tech": [
+      "Web App",
+      "Browser",
+      "Multiplayer",
+      "Voice & Screen Share"
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "Dec 2026",
+        "notes": [
           "First web release: Town & Barn Square, Guild Tavern, and Council War Room",
           "Live teammate presence, proximity voice, screen sharing, meetings, and guild chat",
           "Free plan for up to 10 team members with easy upgrade options",
           "Phone-friendly layout with a collapsible chat and touch joystick"
-        ] }
-      ]
-    },
-    {
-      id: "guild-hq-android",
-      name: "Guild HQ",
-      category: "app",
-      version: "0.5.0",
-      releaseTag: "v1.0.0",
-      tagline: "Where work meets adventure — a cozy medieval pixel-art virtual office for remote teams.",
-      description: "Guild HQ is where work meets adventure: a cozy medieval pixel-art virtual office for remote teams by samandridaku. Stroll through the Town & Barn Square, gather by the hearth in the lively Guild Tavern, and meet up in the Council War Room. Talk naturally with live proximity voice when you walk close to teammates, share your screen in a tap, and keep everyone in sync with real-time team chat. Claim your own room and give your desk a custom theme, ride a horse across the village, check the Notice Board for quests and meetings, and make the guild yours with 7 anime-inspired themes and a fully customizable avatar. Create your own guild and invite teammates with a code, right from your phone.",
-      icon: "assets/guild-hq-android-icon.png",
-      screenshots: [
-        "assets/guild-hq-android-01-welcome.webp",
-        "assets/guild-hq-android-02-town.webp",
-        "assets/guild-hq-android-03-tavern.webp",
-        "assets/guild-hq-android-04-roster.webp",
-        "assets/guild-hq-android-05-chat.webp"
-      ],
-      apk: "guild-hq-v0.5.0.apk",
-      sizeBytes: 59168656,
-      highlights: [
-        "Explore a richly detailed 3/4 medieval pixel-art town square, Guild Tavern, and Council War Room, with a zoomed-out camera that shows more of the world",
-        "Claim your own room, pick a custom desk theme, and hang a status plaque so teammates know what you are working on",
-        "Ride a horse around the village, wave with medieval emotes, and find your way with the parchment mini-map",
-        "Check the interactive Notice Board for guild quests and task assignments, scheduled meetings, and announcements",
-        "Switch between 7 anime-inspired themes that restyle the whole app, with custom theme sounds and a themed Guild Leaderboard",
-        "Design your adventurer with expanded customizable avatars, including new hairstyles, headbands, hats, cloaks, collars, and glasses",
-        "Live proximity voice: hear the people standing near your avatar, just like being in the same room",
-        "Share your screen with teammates in one tap during huddles and presentations",
-        "Real-time team chat across Proximity, Room, Guild, and Direct Message channels",
-        "See guildmates move around the world live, with a roster showing who is available, in a meeting, or in focus mode",
-        "Ring the Guild Bell for instant huddles, or schedule meetings and jump straight to the room",
-        "Create a guild and invite your team with a simple invite code, or try the Demo Guild first",
-        "Relax with an optional ambient soundscape and watch the world shift through day, twilight, and lantern-lit night"
-      ],
-      tech: ["Android", "Multiplayer", "Proximity Voice", "Screen Share", "Real-time Chat"],
-      changelog: [
-        { version: "0.5.0", date: "Dec 2026", notes: [
+        ]
+      }
+    ],
+    "sortOrder": 2,
+    "releaseOrder": 20261218,
+    "screenshotCaptions": [
+      "Medieval Town & Barn Square running right in the browser"
+    ],
+    "cardChips": [
+      "Browser Multiplayer",
+      "Screen Share",
+      "Touch Joystick"
+    ]
+  },
+  {
+    "id": "guild-hq-android",
+    "name": "Guild HQ",
+    "category": "app",
+    "version": "0.5.0",
+    "releaseTag": "v1.0.0",
+    "tagline": "Where work meets adventure — a cozy medieval pixel-art virtual office for remote teams.",
+    "description": "Guild HQ is where work meets adventure: a cozy medieval pixel-art virtual office for remote teams by samandridaku. Stroll through the Town & Barn Square, gather by the hearth in the lively Guild Tavern, and meet up in the Council War Room. Talk naturally with live proximity voice when you walk close to teammates, share your screen in a tap, and keep everyone in sync with real-time team chat. Claim your own room and give your desk a custom theme, ride a horse across the village, check the Notice Board for quests and meetings, and make the guild yours with 7 anime-inspired themes and a fully customizable avatar. Create your own guild and invite teammates with a code, right from your phone.",
+    "icon": "assets/guild-hq-android-icon.png",
+    "screenshots": [
+      "assets/guild-hq-android-01-town.webp",
+      "assets/guild-hq-android-02-ember-theme.webp",
+      "assets/guild-hq-android-03-leaderboard.webp",
+      "assets/guild-hq-android-04-avatars.webp",
+      "assets/guild-hq-android-05-night.webp"
+    ],
+    "apk": "guild-hq-v0.5.0.apk",
+    "sizeBytes": 59168656,
+    "highlights": [
+      "Explore a richly detailed 3/4 medieval pixel-art town square, Guild Tavern, and Council War Room, with a zoomed-out camera that shows more of the world",
+      "Claim your own room, pick a custom desk theme, and hang a status plaque so teammates know what you are working on",
+      "Ride a horse around the village, wave with medieval emotes, and find your way with the parchment mini-map",
+      "Check the interactive Notice Board for guild quests and task assignments, scheduled meetings, and announcements",
+      "Switch between 7 anime-inspired themes that restyle the whole app, with custom theme sounds and a themed Guild Leaderboard",
+      "Design your adventurer with expanded customizable avatars, including new hairstyles, headbands, hats, cloaks, collars, and glasses",
+      "Live proximity voice: hear the people standing near your avatar, just like being in the same room",
+      "Share your screen with teammates in one tap during huddles and presentations",
+      "Real-time team chat across Proximity, Room, Guild, and Direct Message channels",
+      "See guildmates move around the world live, with a roster showing who is available, in a meeting, or in focus mode",
+      "Ring the Guild Bell for instant huddles, or schedule meetings and jump straight to the room",
+      "Create a guild and invite your team with a simple invite code, or try the Demo Guild first",
+      "Relax with an optional ambient soundscape and watch the world shift through day, twilight, and lantern-lit night"
+    ],
+    "tech": [
+      "Android",
+      "Multiplayer",
+      "Proximity Voice",
+      "Screen Share",
+      "Real-time Chat"
+    ],
+    "changelog": [
+      {
+        "version": "0.5.0",
+        "date": "Dec 2026",
+        "notes": [
           "A richer 3/4 medieval pixel-art town and tavern, plus a zoomed-out camera to see more of the world",
           "Claim your own room and office, choose a custom desk theme, and add a personal status plaque",
           "Rideable horses, medieval emotes, and a parchment mini-map for quick travel around the guild",
@@ -527,8 +815,12 @@
           "7 anime-inspired themes that restyle the app, icons, sounds, task board, and leaderboard",
           "New Guild Leaderboard that celebrates your guildmates' progress",
           "Expanded customizable avatars with new hairstyles and themed accessories"
-        ] },
-        { version: "0.4.0", date: "Dec 2026", notes: [
+        ]
+      },
+      {
+        "version": "0.4.0",
+        "date": "Dec 2026",
+        "notes": [
           "Guilds you create now start with just you and the teammates who join, with no preview characters",
           "Signing up now clearly tells you to confirm your email before signing in",
           "Creating or joining a guild asks you to sign in first instead of quietly opening an offline preview",
@@ -536,223 +828,376 @@
           "Screen sharing shows the shared screen live inside the meeting for everyone",
           "The Plans page now marks only your guild's actual plan as Current",
           "Stronger protection for your account and saved sign-in"
-        ] },
-        { version: "0.3.0", date: "Dec 2026", notes: [
+        ]
+      },
+      {
+        "version": "0.3.0",
+        "date": "Dec 2026",
+        "notes": [
           "Live multiplayer: see your guildmates' avatars move around the world in real time",
           "Proximity voice now gets louder or quieter based on how close teammates are standing",
           "Guild chat syncs live across Proximity, Room, Guild, and Direct Message channels",
           "Bluetooth headsets work with voice on newer Android versions after a one-time permission prompt"
-        ] }
-      ]
-    },
-    {
-      id: "salah-log",
-      name: "Salah Log",
-      category: "app",
-      version: "1.0.0",
-      releaseTag: "v1.0.0",
-      tagline: "Calm daily prayer tracker with accurate times, Qada log, and Daily Ayah.",
-      description: "Salah Log is a serene, offline-first Islamic prayer tracker that helps you build calm, lasting consistency with your 5 daily prayers — without clutter, noise, or ads.",
-      icon: "assets/salah-log-icon.png",
-      screenshots: [
-        "assets/salah-log-01-today-prayers.webp",
-        "assets/salah-log-02-daily-ayah.webp",
-        "assets/salah-log-03-share-card-translations.webp"
-      ],
-      apk: "salah-log-v1.0.0.apk",
-      sizeBytes: 6410210,
-      highlights: [
-        "Log Fajr, Dhuhr, Asr, Maghrib, and Isha in one tap — On Time, Jama'ah, Late, or Qada Due",
-        "Offline prayer times for 80+ cities, major calculation methods, Hijri date, and reminders",
-        "Qada makeup counter, monthly prayer calendar, and 365-day consistency heatmap",
-        "Floating Daily Ayah with Arabic, English, Urdu, concise Tafseer, and shareable image cards",
-        "100% offline Local Mode plus optional Google Sign-In sync — zero ads, no trackers"
-      ],
-      tech: ["Android", "Kotlin", "Offline-first", "Firebase (optional)"],
-      changelog: [
-        { version: "1.0.0", date: "Dec 2026", notes: [
+        ]
+      }
+    ],
+    "featured": true,
+    "sortOrder": 1,
+    "releaseOrder": 20261221,
+    "screenshotCaptions": [
+      "Town & Barn Square with refreshed custom RPG icons & wide camera",
+      "Ember Guild anime-inspired theme transforming the world & HUD",
+      "Themed Guild Leaderboard with live ranks & guild XP",
+      "Expanded anime-inspired avatar creator with hats, cloaks & glasses",
+      "Lantern-lit night cycle glowing across the village square"
+    ],
+    "cardChips": [
+      "7 Anime Themes",
+      "Proximity Voice",
+      "Custom Avatars"
+    ]
+  },
+  {
+    "id": "salah-log",
+    "name": "Salah Log",
+    "category": "app",
+    "version": "1.0.0",
+    "releaseTag": "v1.0.0",
+    "tagline": "Calm daily prayer tracker with accurate times, Qada log, and Daily Ayah.",
+    "description": "Salah Log is a serene, offline-first Islamic prayer tracker that helps you build calm, lasting consistency with your 5 daily prayers — without clutter, noise, or ads.",
+    "icon": "assets/salah-log-icon.png",
+    "screenshots": [
+      "assets/salah-log-01-today-prayers.webp",
+      "assets/salah-log-02-daily-ayah.webp",
+      "assets/salah-log-03-share-card-translations.webp"
+    ],
+    "apk": "salah-log-v1.0.0.apk",
+    "sizeBytes": 6410210,
+    "highlights": [
+      "Log Fajr, Dhuhr, Asr, Maghrib, and Isha in one tap — On Time, Jama'ah, Late, or Qada Due",
+      "Offline prayer times for 80+ cities, major calculation methods, Hijri date, and reminders",
+      "Qada makeup counter, monthly prayer calendar, and 365-day consistency heatmap",
+      "Floating Daily Ayah with Arabic, English, Urdu, concise Tafseer, and shareable image cards",
+      "100% offline Local Mode plus optional Google Sign-In sync — zero ads, no trackers"
+    ],
+    "tech": [
+      "Android",
+      "Kotlin",
+      "Offline-first",
+      "Firebase (optional)"
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "Dec 2026",
+        "notes": [
           "First release: 5 daily prayer tracking with On Time, Jama'ah, Late, and Qada Due",
           "Offline prayer times, Hijri calendar, reminders, and home screen widget",
           "Daily Ayah with translations, Tafseer, and dynamic share cards"
-        ] }
-      ]
-    },
-    {
-      id: "chaisplit",
-      name: "ChaiSplit",
-      category: "app",
-      version: "2.0.0",
-      releaseTag: "v1.0.0",
-      tagline: "Split chai, trips & group bills offline. Zero-sum math, 1-tap WhatsApp settle.",
-      description: "ChaiSplit is a calm, offline-first bill splitter for chai runs, dinners, trips, hangouts, and roommates. Add who paid for what, and ChaiSplit works out exactly who owes whom — no account, no internet, no clutter.",
-      icon: "assets/chaisplit-icon.png",
-      screenshots: [
-        "assets/chaisplit-v2-01-welcome.webp",
-        "assets/chaisplit-01-expenses-light.webp",
-        "assets/chaisplit-02-settle-whatsapp.webp",
-        "assets/chaisplit-04-dark-mode.webp"
-      ],
-      apk: "chaisplit-v2.0.0.apk",
-      sizeBytes: 14225288,
-      highlights: [
-        "Create groups for every trip, flat, or chai circle and switch between them from the top bar",
-        "Split equally, by exact amounts, or by shares — rounding always adds up",
-        "Settle tab simplifies balances into the fewest payments",
-        "Share a clean settlement summary to WhatsApp with one tap",
-        "PKR by default with multi-currency support, light and dark themes, fully offline and private",
-        "Exact minor-unit settlement math with instant WhatsApp summary sharing"
-      ],
-      tech: ["Android", "Kotlin", "Jetpack Compose", "Material 3", "Offline-first"],
-      changelog: [
-        { version: "2.0.0", date: "Dec 2026", notes: [
+        ]
+      }
+    ],
+    "sortOrder": 3,
+    "releaseOrder": 20261215,
+    "screenshotCaptions": [
+      "Today's prayers with clean progress tracking",
+      "Daily Ayah reflection & reading view",
+      "Shareable Ayah cards with translations"
+    ],
+    "cardChips": [
+      "Offline-first",
+      "Daily Ayah",
+      "Private & Ad-Free"
+    ]
+  },
+  {
+    "id": "chaisplit",
+    "name": "ChaiSplit",
+    "category": "app",
+    "version": "2.0.0",
+    "releaseTag": "v1.0.0",
+    "tagline": "Split chai, trips & group bills offline. Zero-sum math, 1-tap WhatsApp settle.",
+    "description": "ChaiSplit is a calm, offline-first bill splitter for chai runs, dinners, trips, hangouts, and roommates. Add who paid for what, and ChaiSplit works out exactly who owes whom — no account, no internet, no clutter.",
+    "icon": "assets/chaisplit-icon.png",
+    "screenshots": [
+      "assets/chaisplit-v2-01-welcome.webp",
+      "assets/chaisplit-01-expenses-light.webp",
+      "assets/chaisplit-02-settle-whatsapp.webp",
+      "assets/chaisplit-04-dark-mode.webp"
+    ],
+    "apk": "chaisplit-v2.0.0.apk",
+    "sizeBytes": 14225288,
+    "highlights": [
+      "Create groups for every trip, flat, or chai circle and switch between them from the top bar",
+      "Split equally, by exact amounts, or by shares — rounding always adds up",
+      "Settle tab simplifies balances into the fewest payments",
+      "Share a clean settlement summary to WhatsApp with one tap",
+      "PKR by default with multi-currency support, light and dark themes, fully offline and private",
+      "Exact minor-unit settlement math with instant WhatsApp summary sharing"
+    ],
+    "tech": [
+      "Android",
+      "Kotlin",
+      "Jetpack Compose",
+      "Material 3",
+      "Offline-first"
+    ],
+    "changelog": [
+      {
+        "version": "2.0.0",
+        "date": "Dec 2026",
+        "notes": [
           "Ground-up redesign with cozy Material 3 polish, light/dark themes, and smoother offline performance",
           "Kept the calm Expenses | Settle layout, Settings gear, PKR default with multi-currency, exact settlements, 1-tap WhatsApp share, and Support ChaiSplit jar",
           "Installs as an update over ChaiSplit v1.0.0"
-        ] },
-        { version: "1.0.0", date: "Dec 2026", notes: [
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "date": "Dec 2026",
+        "notes": [
           "First release: groups, expenses, and minimal-transfer settlements",
           "Calm two-tab layout (Expenses | Settle) with 1-tap WhatsApp share",
           "Android 15 edge-to-edge status bar fix and optional Support ChaiSplit jar"
-        ] }
-      ]
-    },
-    {
-      id: "velvet-spin",
-      name: "Velvet Spin",
-      category: "game",
-      version: "1.0.0",
-      mature: true,
-      gated: true,
-      priceLabel: "$8/mo",
-      tagline: "Subscribe to samandridaku as a dev for $8/mo to unlock this game.",
-      description: "",
-      icon: "",
-      screenshots: [],
-      apk: null,
-      highlights: [],
-      tech: [],
-      changelog: []
-    },
-    {
-      id: "cluegrid",
-      name: "ClueGrid",
-      category: "game",
-      version: "2.0.2",
-      releaseTag: "v1.0.0",
-      tagline: "Daily 60-second detective logic deduction puzzle.",
-      description: "ClueGrid is a daily 60-second detective logic deduction puzzle. Solve guaranteed unique-solution 3×3 and 4×4 logic grids in a warm tactile puzzle-box UI, build your streak on a 35-day heatmap, and share spoiler-free emoji results — fully offline.",
-      icon: "assets/cluegrid-icon.png",
-      screenshots: [
-        "assets/cluegrid-v2-01-daily-grid.webp"
-      ],
-      apk: "cluegrid-v2.0.2.apk",
-      sizeBytes: 13303488,
-      highlights: [
-        "Warm, tactile puzzle-box UI with crisp animations and responsive touch controls",
-        "60 verified puzzles across Easy 3×3, Daily 4×4, and Master 4×4 tiers, each with exactly one unique solution",
-        "A fresh Daily puzzle every day, plus a Practice archive of all 60 puzzles",
-        "Cycle, ✕ Mark, and ✓ Confirm modes, Smart Auto-X, Undo, Check mistakes, and Smart Hints",
-        "35-day streak heatmap with current streak, best streak, and fastest time",
-        "Spoiler-free emoji share, light and cozy dark themes, fully offline"
-      ],
-      tech: ["Android", "Kotlin", "Jetpack Compose", "Material 3", "Offline-first"],
-      changelog: [
-        { version: "2.0.2", date: "Dec 2026", notes: [
+        ]
+      }
+    ],
+    "sortOrder": 4,
+    "releaseOrder": 20261214,
+    "screenshotCaptions": [
+      "Clean welcome & quick group setup",
+      "Expense tracking in crisp light mode",
+      "One-tap settle up & WhatsApp summary",
+      "Comfortable dark mode for late-night splits"
+    ],
+    "cardChips": [
+      "Group Splits",
+      "WhatsApp Summary",
+      "Offline-first"
+    ]
+  },
+  {
+    "id": "velvet-spin",
+    "name": "Velvet Spin",
+    "category": "game",
+    "version": "1.0.0",
+    "mature": true,
+    "gated": true,
+    "priceLabel": "$8/mo",
+    "tagline": "Subscribe to samandridaku as a dev for $8/mo to unlock this game.",
+    "description": "",
+    "icon": "",
+    "screenshots": [],
+    "apk": null,
+    "highlights": [],
+    "tech": [],
+    "changelog": [],
+    "sortOrder": 8,
+    "releaseOrder": 20261210,
+    "cardChips": [
+      "Dev Exclusive",
+      "18+"
+    ]
+  },
+  {
+    "id": "cluegrid",
+    "name": "ClueGrid",
+    "category": "game",
+    "version": "2.0.2",
+    "releaseTag": "v1.0.0",
+    "tagline": "Daily 60-second detective logic deduction puzzle.",
+    "description": "ClueGrid is a daily 60-second detective logic deduction puzzle. Solve guaranteed unique-solution 3×3 and 4×4 logic grids in a warm tactile puzzle-box UI, build your streak on a 35-day heatmap, and share spoiler-free emoji results — fully offline.",
+    "icon": "assets/cluegrid-icon.png",
+    "screenshots": [
+      "assets/cluegrid-v2-01-daily-grid.webp"
+    ],
+    "apk": "cluegrid-v2.0.2.apk",
+    "sizeBytes": 13303488,
+    "highlights": [
+      "Warm, tactile puzzle-box UI with crisp animations and responsive touch controls",
+      "60 verified puzzles across Easy 3×3, Daily 4×4, and Master 4×4 tiers, each with exactly one unique solution",
+      "A fresh Daily puzzle every day, plus a Practice archive of all 60 puzzles",
+      "Cycle, ✕ Mark, and ✓ Confirm modes, Smart Auto-X, Undo, Check mistakes, and Smart Hints",
+      "35-day streak heatmap with current streak, best streak, and fastest time",
+      "Spoiler-free emoji share, light and cozy dark themes, fully offline"
+    ],
+    "tech": [
+      "Android",
+      "Kotlin",
+      "Jetpack Compose",
+      "Material 3",
+      "Offline-first"
+    ],
+    "changelog": [
+      {
+        "version": "2.0.2",
+        "date": "Dec 2026",
+        "notes": [
           "Fixed clue logic mismatches in Spice Cabinet & Alchemist's Rack, improved Smart Hint accuracy, and clarified spatial ordering clues across 17 puzzles"
-        ] },
-        { version: "2.0.1", date: "Dec 2026", notes: [
+        ]
+      },
+      {
+        "version": "2.0.1",
+        "date": "Dec 2026",
+        "notes": [
           "Fixed top bar pill overlap, status bar icon contrast, centered grid row labels & toolbar buttons, and Settings scrollability"
-        ] },
-        { version: "2.0.0", date: "Dec 2026", notes: [
+        ]
+      },
+      {
+        "version": "2.0.0",
+        "date": "Dec 2026",
+        "notes": [
           "Ground-up redesign with the warm puzzle-box UI, 60 unique-solution puzzles, and faster offline play",
           "60 verified unique-solution puzzles, Daily puzzle, Practice archive, and 35-day streak heatmap",
           "Installs as an update over ClueGrid v1.0.0"
-        ] },
-        { version: "1.0.0", date: "Dec 2026", notes: [
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "date": "Dec 2026",
+        "notes": [
           "Initial offline Android build with Daily 4×4, Practice 3×3/4×4, streak heatmap, and emoji share"
-        ] }
-      ]
-    },
-    {
-      id: "pulse-84",
-      name: "Pulse 84",
-      category: "game",
-      version: "1.1.0",
-      releaseTag: "v1.0.0",
-      tagline: "72 cozy micro-games in one offline arcade anthology.",
-      description: "Pulse 84 is a cozy, illustrated offline arcade anthology by samandridaku with 72 unique playable micro-games across 7 skill-tree regions. Every game, badge, and button uses a chunky 2D sticker style, and each game has its own Level 1–10 progression.",
-      icon: "assets/pulse-84-icon.png",
-      screenshots: [
-        "assets/pulse-84-01-games-catalogue.webp",
-        "assets/pulse-84-02-level-select.webp"
-      ],
-      apk: "pulse-84-v1.1.0.apk",
-      sizeBytes: 14245568,
-      highlights: [
-        "72 distinct playable micro-games — reflex, physics, memory, logic, puzzles, and tabletop — with zero placeholders",
-        "Illustrated World Tree skill map across 7 regions, plus a searchable 72-game catalogue",
-        "Each game has its own Level 1–10 selector, and clearing levels unlocks connected games on the tree",
-        "LAYERLAB-inspired 2D sticker UI: thick ink outlines, cel shading, and glossy sticker badges",
-        "Daily Cup challenges, star ratings, coins, streaks, and a player profile",
-        "100% offline with instant launch, zero ads, and smooth tactile controls"
-      ],
-      tech: ["Android", "Kotlin", "Jetpack Compose", "Material 3", "Offline-first"],
-      changelog: [
-        { version: "1.1.0", date: "Dec 2026", notes: [
+        ]
+      }
+    ],
+    "sortOrder": 5,
+    "releaseOrder": 20261216,
+    "screenshotCaptions": [
+      "Daily logic grid puzzle board"
+    ],
+    "cardChips": [
+      "Daily Puzzles",
+      "Practice Mode",
+      "Streaks & Stats"
+    ]
+  },
+  {
+    "id": "pulse-84",
+    "name": "Pulse 84",
+    "category": "game",
+    "version": "1.1.0",
+    "releaseTag": "v1.0.0",
+    "tagline": "72 cozy micro-games in one offline arcade anthology.",
+    "description": "Pulse 84 is a cozy, illustrated offline arcade anthology by samandridaku with 72 unique playable micro-games across 7 skill-tree regions. Every game, badge, and button uses a chunky 2D sticker style, and each game has its own Level 1–10 progression.",
+    "icon": "assets/pulse-84-icon.png",
+    "screenshots": [
+      "assets/pulse-84-01-games-catalogue.webp",
+      "assets/pulse-84-02-level-select.webp"
+    ],
+    "apk": "pulse-84-v1.1.0.apk",
+    "sizeBytes": 14245568,
+    "highlights": [
+      "72 distinct playable micro-games — reflex, physics, memory, logic, puzzles, and tabletop — with zero placeholders",
+      "Illustrated World Tree skill map across 7 regions, plus a searchable 72-game catalogue",
+      "Each game has its own Level 1–10 selector, and clearing levels unlocks connected games on the tree",
+      "LAYERLAB-inspired 2D sticker UI: thick ink outlines, cel shading, and glossy sticker badges",
+      "Daily Cup challenges, star ratings, coins, streaks, and a player profile",
+      "100% offline with instant launch, zero ads, and smooth tactile controls"
+    ],
+    "tech": [
+      "Android",
+      "Kotlin",
+      "Jetpack Compose",
+      "Material 3",
+      "Offline-first"
+    ],
+    "changelog": [
+      {
+        "version": "1.1.0",
+        "date": "Dec 2026",
+        "notes": [
           "Fixed gameplay bugs across the arcade: games whose moving objects froze on screen now animate smoothly, Balloon Pump Pop no longer gets stuck after a pop, Tangram Shadow Fit pieces drag freely, Pond Reel Tension waits for your first touch, and Paint Pour Fill overflow now ends the round cleanly",
           "Easier first levels: Perfect Circle now asks for 55% on Level 1, scores circles drawn off-center fairly, and shows a light guide circle on Levels 1–3, with gentler Level 1 goals across other tricky games",
           "Faster unlocks: 21 games are open from the start, clearing any level unlocks connected games, new games open automatically as you earn stars, and any locked game can be unlocked for 30 coins",
           "Win streak now grows with every cleared level, and this installs as an update over Pulse 84 v1.0.0"
-        ] },
-        { version: "1.0.0", date: "Dec 2026", notes: [
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "date": "Dec 2026",
+        "notes": [
           "Initial release with all 72 playable micro-games and the cozy 2D sticker UI"
-        ] }
-      ]
-    },
-    {
-      id: "kurogane-casefiles",
-      name: "Kurogane Casefiles",
-      category: "game",
-      version: "1.0.0",
-      releaseTag: "v1.0.0",
-      tagline: "Case Closed: Deduction Mysteries — locked-room murder mystery visual novel.",
-      description: "Kurogane Casefiles (Case Closed: Deduction Mysteries) is a 3-case locked-room murder mystery visual novel playable 100% offline. Inspect rain-soaked crime scenes with a UV lens, expose suspect contradictions under cross-examination, crack interactive logic puzzles, and link clues with crimson thread before naming the killer.",
-      icon: "assets/kurogane-casefiles-icon.png",
-      screenshots: [
-        "assets/kurogane-casefiles-01-title.webp",
-        "assets/kurogane-casefiles-02-scene.webp",
-        "assets/kurogane-casefiles-03-crossexam.webp"
-      ],
-      apk: "kurogane-casefiles-v1.0.0.apk",
-      sizeBytes: 13647216,
-      highlights: [
-        "Three complete locked-room cases: The Moonlight Piano Sonata, The Thirteen-Bell Clocktower, and The Crimson Camellia Gallery",
-        "Interactive crime scenes with clickable hotspots, room switching, and a UV Lens to reveal hidden forensic traces",
-        "Suspect questioning and Ace-style cross-examinations where you press statements and present contradicting evidence",
-        "Interactive Crimson-Thread Deduction Board and three bespoke logic puzzles (Piano Cipher, Clocktower Gears, Gallery Safe)",
-        "100% offline with bundled artwork, procedural rain ambience & audio, rank scoring (S–C), and local progress saves"
-      ],
-      tech: ["Android", "React", "TypeScript", "Vite", "Offline-first"],
-      changelog: [
-        { version: "1.0.0", date: "Dec 2026", notes: [
+        ]
+      }
+    ],
+    "sortOrder": 6,
+    "releaseOrder": 20261213,
+    "screenshotCaptions": [
+      "Arcade anthology game catalogue",
+      "Per-game level select & progression"
+    ],
+    "cardChips": [
+      "Retro Arcade",
+      "Multiple Games",
+      "Offline Play"
+    ]
+  },
+  {
+    "id": "kurogane-casefiles",
+    "name": "Kurogane Casefiles",
+    "category": "game",
+    "version": "1.0.0",
+    "releaseTag": "v1.0.0",
+    "tagline": "Case Closed: Deduction Mysteries — locked-room murder mystery visual novel.",
+    "description": "Kurogane Casefiles (Case Closed: Deduction Mysteries) is a 3-case locked-room murder mystery visual novel playable 100% offline. Inspect rain-soaked crime scenes with a UV lens, expose suspect contradictions under cross-examination, crack interactive logic puzzles, and link clues with crimson thread before naming the killer.",
+    "icon": "assets/kurogane-casefiles-icon.png",
+    "screenshots": [
+      "assets/kurogane-casefiles-01-title.webp",
+      "assets/kurogane-casefiles-02-scene.webp",
+      "assets/kurogane-casefiles-03-crossexam.webp"
+    ],
+    "apk": "kurogane-casefiles-v1.0.0.apk",
+    "sizeBytes": 13647216,
+    "highlights": [
+      "Three complete locked-room cases: The Moonlight Piano Sonata, The Thirteen-Bell Clocktower, and The Crimson Camellia Gallery",
+      "Interactive crime scenes with clickable hotspots, room switching, and a UV Lens to reveal hidden forensic traces",
+      "Suspect questioning and Ace-style cross-examinations where you press statements and present contradicting evidence",
+      "Interactive Crimson-Thread Deduction Board and three bespoke logic puzzles (Piano Cipher, Clocktower Gears, Gallery Safe)",
+      "100% offline with bundled artwork, procedural rain ambience & audio, rank scoring (S–C), and local progress saves"
+    ],
+    "tech": [
+      "Android",
+      "React",
+      "TypeScript",
+      "Vite",
+      "Offline-first"
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "Dec 2026",
+        "notes": [
           "Initial offline Android release featuring all 3 full locked-room mystery cases",
           "Mobile-tuned Deduction Board layout, responsive logic puzzle modals, and Android 15 edge-to-edge display support"
-        ] }
-      ]
-    }
-  ];
+        ]
+      }
+    ],
+    "sortOrder": 7,
+    "releaseOrder": 20261212,
+    "screenshotCaptions": [
+      "Kurogane Casefiles title & case selection",
+      "Interactive crime scene investigation",
+      "Courtroom cross-examination & evidence"
+    ],
+    "cardChips": [
+      "3 Mystery Cases",
+      "UV Forensics",
+      "Deduction Board"
+    ]
+  }
+];
 
   const STORE_KEY = "samandridaku-builds-v1";
   const THEME_KEY = "samandridaku-theme";
 
-  /* ---------- helpers ---------- */
   const $ = (s, r = document) => r.querySelector(s);
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const slug = (s) => String(s).toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
   function formatSize(p) {
     if (p.sizeBytes) {
       const mb = p.sizeBytes / (1024 * 1024);
-      return mb >= 1 ? mb.toFixed(2) + " MB" : Math.round(p.sizeBytes / 1024) + " KB";
+      return mb >= 10 ? mb.toFixed(1) + " MB" : (mb >= 1 ? mb.toFixed(2) + " MB" : Math.round(p.sizeBytes / 1024) + " KB");
     }
     return p.size || "";
   }
@@ -762,64 +1207,195 @@
     const tag = p.releaseTag || ("v" + String(p.version || "1.0.0").replace(/^v/i, ""));
     return "https://github.com/" + GITHUB_REPO + "/releases/download/" + encodeURIComponent(tag) + "/" + encodeURIComponent(p.apk);
   }
-  const OPEN_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
-  const catLabel = (p) => (p.category === "game" ? "Game" : p.category === "web" ? "Web App" : "App");
-  const catClass = (p) => (p.category === "game" ? " game" : p.category === "web" ? " web" : "");
-  const LOCK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1.2" fill="currentColor"/></svg>';
-  const DL_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>';
+  function catClass(p) {
+    if (p.category === "game") return " game";
+    if (p.category === "web") return " web";
+    return "";
+  }
+  function catLabel(p) {
+    if (p.category === "game") return "Game";
+    if (p.category === "web") return "Web App";
+    return "App";
+  }
+  function iconHtml(p, cls) {
+    if (p.icon) return '<img class="' + cls + '" src="' + esc(p.icon) + '" alt="' + esc(p.name) + ' icon" loading="lazy" />';
+    return '<div class="' + cls + ' fallback" aria-hidden="true">' + esc((p.name || "?").charAt(0).toUpperCase()) + '</div>';
+  }
+
+  const DL_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>';
+  const OPEN_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>';
+  const LOCK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>';
+  const EYE_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>';
 
   /* ---------- state ---------- */
   let logged = [];
-  try { logged = JSON.parse(localStorage.getItem(STORE_KEY) || "[]"); if (!Array.isArray(logged)) logged = []; } catch (e) { logged = []; }
+  try {
+    const raw = localStorage.getItem(STORE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) logged = parsed;
+    }
+  } catch (e) {}
+
   let filter = "all";
+  let searchQuery = "";
+  let sortBy = "featured";
 
   function allProjects() {
-    // Logged builds with the same name as an existing project add a changelog entry / new version.
-    const list = DEFAULT_PROJECTS.map((p) => ({ ...p, changelog: [...(p.changelog || [])] }));
-    for (const b of logged) {
-      const existing = list.find((p) => p.id === b.id || slug(p.name) === slug(b.name));
-      if (existing) {
-        existing.changelog.unshift({ version: b.version, date: b.date, notes: b.notes && b.notes.length ? b.notes : ["New build"] });
-        existing.version = b.version;
-        if (b.apk && !existing.gated) { existing.apk = b.apk; existing.releaseTag = "v" + String(b.version).replace(/^v/i, ""); existing.sizeBytes = 0; existing.size = b.size || ""; }
-        if (b.tagline) existing.tagline = b.tagline;
-        if (b.description) existing.description = b.description;
+    const map = new Map(DEFAULT_PROJECTS.map((p) => [p.id, structuredClone(p)]));
+    for (const item of logged) {
+      if (map.has(item.id)) {
+        const cur = map.get(item.id);
+        cur.version = item.version || cur.version;
+        if (item.tagline) cur.tagline = item.tagline;
+        if (item.description) cur.description = item.description;
+        if (item.apk) cur.apk = item.apk;
+        if (item.size) { cur.size = item.size; cur.sizeBytes = 0; }
+        if (item.icon) cur.icon = item.icon;
+        if (item.notes && item.notes.length) {
+          cur.changelog = [{ version: cur.version, date: item.date || "New", notes: item.notes }, ...(cur.changelog || [])];
+        }
       } else {
-        list.push({
-          ...b,
+        map.set(item.id, {
+          id: item.id,
+          name: item.name,
+          category: item.category === "game" ? "game" : "app",
+          version: item.version,
+          tagline: item.tagline,
+          description: item.description,
+          apk: item.apk,
+          size: item.size,
+          icon: item.icon,
           screenshots: [],
-          changelog: [{ version: b.version, date: b.date, notes: b.notes && b.notes.length ? b.notes : ["First logged build"] }]
+          highlights: [],
+          tech: [],
+          sortOrder: 99,
+          releaseOrder: 20261222,
+          changelog: item.notes && item.notes.length ? [{ version: item.version, date: item.date || "New", notes: item.notes }] : []
         });
       }
     }
-    return list;
+    return Array.from(map.values());
   }
 
-  /* ---------- theme ---------- */
-  const themeBtn = $("#themeBtn");
-  function applyTheme(t) {
+  /* ---------- theme & scroll ---------- */
+  function setTheme(t) {
     document.documentElement.setAttribute("data-theme", t);
-    themeBtn.setAttribute("aria-label", t === "dark" ? "Switch to light mode" : "Switch to dark mode");
-    const meta = $('meta[name="theme-color"]');
+    const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute("content", t === "dark" ? "#0F1115" : "#FAF9F6");
+    $("#themeBtn").setAttribute("aria-label", t === "dark" ? "Switch to light mode" : "Switch to dark mode");
+    try { localStorage.setItem(THEME_KEY, t); } catch (e) {}
   }
-  applyTheme(document.documentElement.getAttribute("data-theme") || "light");
-  themeBtn.addEventListener("click", () => {
-    const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    applyTheme(next);
-    try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+  $("#themeBtn").addEventListener("click", () => {
+    const cur = document.documentElement.getAttribute("data-theme");
+    setTheme(cur === "dark" ? "light" : "dark");
   });
+  window.addEventListener("scroll", () => {
+    $("#topbarOuter").classList.toggle("scrolled", window.scrollY > 8);
+  }, { passive: true });
 
-  /* ---------- cards ---------- */
-  function iconHtml(p, cls) {
-    if (p.icon) return '<img class="' + cls + '" src="' + esc(p.icon) + '" alt="' + esc(p.name) + ' icon" loading="lazy" />';
-    return '<div class="' + cls + ' fallback" aria-hidden="true">' + esc((p.name || "?").charAt(0).toUpperCase()) + "</div>";
+  /* ---------- spotlight ---------- */
+  function renderSpotlight() {
+    const list = allProjects();
+    const feat = list.find((p) => p.id === "guild-hq-android") || list[0];
+    if (!feat) return;
+    const url = apkUrl(feat);
+    const size = formatSize(feat);
+    const shots = feat.screenshots || [];
+    const caps = feat.screenshotCaptions || [];
+    const chips = feat.cardChips || [];
+
+    $("#spotlight").innerHTML =
+      '<div class="spotlight-copy">' +
+        '<span class="spotlight-badge"><span class="dot" aria-hidden="true"></span>Latest Release · v' + esc(feat.version) + '</span>' +
+        '<div class="spotlight-head">' +
+          '<img class="spotlight-icon" src="' + esc(feat.icon) + '" alt="' + esc(feat.name) + ' icon" width="60" height="60" />' +
+          '<div>' +
+            '<h2>' + esc(feat.name) + '</h2>' +
+            '<p class="spotlight-sub">Android App · ' + esc(size) + ' · Seamless upgrade</p>' +
+          '</div>' +
+        '</div>' +
+        '<p class="spotlight-desc">' + esc(feat.tagline) + ' Explore 7 anime-inspired themes, custom RPG icons, themed leaderboards, rideable horses, and live proximity voice.</p>' +
+        '<div class="chip-row">' + chips.map((c) => '<span class="chip">' + esc(c) + '</span>').join("") + '</div>' +
+        '<div class="spotlight-actions">' +
+          (url ? '<a class="btn btn-primary btn-lg" href="' + esc(url) + '" download>' + DL_ICON + 'Download APK (' + esc(size) + ')</a>' : "") +
+          '<button class="btn btn-ghost btn-lg" type="button" id="spotlightExplore">' + EYE_ICON + 'Explore Features</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="spotlight-strip" aria-label="Guild HQ v0.5.0 screenshots">' +
+        shots.map((src, i) =>
+          '<button class="phone-shot" type="button" data-spot-shot="' + i + '" aria-label="View screenshot ' + (i + 1) + ': ' + esc(caps[i] || feat.name) + '">' +
+            '<img src="' + esc(src) + '" alt="' + esc(caps[i] || (feat.name + " screenshot " + (i + 1))) + '"' + (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + ' />' +
+            (caps[i] ? '<span class="phone-shot-cap">' + esc(caps[i]) + '</span>' : '') +
+          '</button>'
+        ).join("") +
+      '</div>';
+
+    $("#spotlightExplore").addEventListener("click", () => openDetail(feat.id));
+    $("#spotlight").querySelectorAll("[data-spot-shot]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        openLightbox(shots, caps, Number(btn.dataset.spotShot), feat.name);
+      });
+    });
   }
+
+  /* ---------- grid render ---------- */
+  function matchesSearch(p, q) {
+    if (!q) return true;
+    const hay = [
+      p.name, p.tagline, p.description, catLabel(p),
+      ...(p.cardChips || []),
+      ...(p.highlights || [])
+    ].join(" ").toLowerCase();
+    return hay.includes(q);
+  }
+
   function render() {
-    const projects = allProjects().filter((p) => filter === "all" || p.category === filter);
+    const all = allProjects();
+    $("#statTotal").textContent = String(all.length);
+
+    // Update filter pill counts
+    const counts = {
+      all: all.length,
+      app: all.filter((p) => p.category === "app").length,
+      game: all.filter((p) => p.category === "game").length,
+      web: all.filter((p) => p.category === "web").length
+    };
+    document.querySelectorAll("[data-count]").forEach((el) => {
+      el.textContent = String(counts[el.dataset.count] ?? 0);
+    });
+
+    const q = searchQuery.trim().toLowerCase();
+    let projects = all.filter((p) => (filter === "all" || p.category === filter) && matchesSearch(p, q));
+
+    if (sortBy === "newest") {
+      projects.sort((a, b) => (b.releaseOrder || 0) - (a.releaseOrder || 0));
+    } else if (sortBy === "name") {
+      projects.sort((a, b) => a.name.localeCompare(b.name));
+    } else {
+      projects.sort((a, b) => (a.sortOrder || 50) - (b.sortOrder || 50));
+    }
+
+    $("#count").textContent = "Showing " + projects.length + " of " + all.length + (all.length === 1 ? " release" : " releases");
     const grid = $("#grid");
-    $("#count").textContent = projects.length + (projects.length === 1 ? " project" : " projects");
-    if (!projects.length) { grid.innerHTML = '<p class="empty">Nothing here yet.</p>'; return; }
+
+    if (!projects.length) {
+      grid.innerHTML =
+        '<div class="empty">' +
+          '<p>No apps or games matched "' + esc(searchQuery) + '".</p>' +
+          '<button class="btn btn-ghost" type="button" id="clearFiltersBtn">Reset filters</button>' +
+        '</div>';
+      $("#clearFiltersBtn").addEventListener("click", () => {
+        filter = "all";
+        searchQuery = "";
+        $("#searchInput").value = "";
+        $("#searchClear").classList.remove("show");
+        document.querySelectorAll(".filter").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === "all")));
+        render();
+      });
+      return;
+    }
+
     grid.innerHTML = projects.map((p) => {
       if (p.gated) {
         const price = esc(p.priceLabel || "$8/mo");
@@ -828,43 +1404,46 @@
             '<span class="gated-badge">' + LOCK_ICON + 'Dev Exclusive · ' + price + '</span>' +
             '<span class="gated-lock">' + LOCK_ICON + '</span>' +
           '</div>' +
-          '<div class="card-top"><div><h2 class="card-title">' + esc(p.name) + '</h2><div class="card-tags">' +
-            '<span class="tag' + (p.category === "game" ? " game" : "") + '">' + (p.category === "game" ? "Game" : "App") + (p.mature ? " · 18+" : "") + '</span>' +
+          '<div class="card-top"><div class="card-head-meta"><h3 class="card-title">' + esc(p.name) + '</h3><div class="card-tags">' +
+            '<span class="tag' + catClass(p) + '">' + catLabel(p) + (p.mature ? " · 18+" : "") + '</span>' +
             '<span class="tag gated-tag">' + LOCK_ICON + 'Locked</span>' +
           '</div></div></div>' +
           '<p class="tagline">' + esc(p.tagline || "") + '</p>' +
-          '<div class="card-foot"><span class="meta">Dev subscription</span>' +
+          '<div class="card-foot">' +
             '<button class="btn btn-unlock" type="button" data-unlock>' + LOCK_ICON + 'Unlock · ' + price + '</button>' +
           '</div></article>';
       }
-      if (p.category === "web" && p.webUrl) {
-        return '<article class="card" data-id="' + esc(p.id) + '" tabindex="0" role="button" aria-label="View details for ' + esc(p.name) + '">' +
-          '<div class="card-top">' + iconHtml(p, "app-icon") +
-            '<div><h2 class="card-title">' + esc(p.name) + '</h2><div class="card-tags">' +
-              '<span class="tag' + catClass(p) + '">' + catLabel(p) + '</span>' +
-              '<span class="tag">v' + esc(String(p.version).replace(/^v/i, "")) + '</span>' +
-            '</div></div></div>' +
-          '<p class="tagline">' + esc(p.tagline || "") + '</p>' +
-          '<div class="card-foot"><span class="meta">Web App · runs in your browser</span>' +
-            '<a class="btn btn-primary" href="' + esc(p.webUrl) + '" target="_blank" rel="noopener" data-web>' + OPEN_ICON + 'Take a look</a>' +
-          '</div></article>';
-      }
+
+      const chips = (p.cardChips || []).slice(0, 3);
+      const isWeb = p.category === "web" && p.webUrl;
       const url = apkUrl(p);
       const size = formatSize(p);
+      const ver = String(p.version || "1.0.0").replace(/^v/i, "");
+
       return '<article class="card" data-id="' + esc(p.id) + '" tabindex="0" role="button" aria-label="View details for ' + esc(p.name) + '">' +
         '<div class="card-top">' + iconHtml(p, "app-icon") +
-          '<div><h2 class="card-title">' + esc(p.name) + '</h2><div class="card-tags">' +
-            '<span class="tag' + catClass(p) + '">' + catLabel(p) + (p.mature ? " · 18+" : "") + '</span>' +
-            '<span class="tag">v' + esc(String(p.version).replace(/^v/i, "")) + '</span>' +
-          '</div></div></div>' +
+          '<div class="card-head-meta">' +
+            '<h3 class="card-title">' + esc(p.name) + '</h3>' +
+            '<div class="card-tags">' +
+              '<span class="tag' + catClass(p) + '">' + catLabel(p) + (p.mature ? " · 18+" : "") + '</span>' +
+              '<span class="tag' + (p.featured ? ' latest' : '') + '">v' + esc(ver) + '</span>' +
+              (size ? '<span class="tag">' + esc(size) + '</span>' : '') +
+            '</div>' +
+          '</div>' +
+        '</div>' +
         '<p class="tagline">' + esc(p.tagline || "") + '</p>' +
-        '<div class="card-foot"><span class="meta">' + (size ? "APK · " + esc(size) : "Android APK") + '</span>' +
-          (url ? '<a class="btn btn-ghost" href="' + esc(url) + '" data-dl download>' + DL_ICON + 'Download APK</a>'
-               : '<span class="btn btn-ghost" data-open>Details</span>') +
-        '</div></article>';
+        (chips.length ? '<div class="card-chips">' + chips.map((c) => '<span class="mini-chip">' + esc(c) + '</span>').join("") + '</div>' : '') +
+        '<div class="card-foot">' +
+          (isWeb
+            ? '<a class="btn btn-primary" href="' + esc(p.webUrl) + '" target="_blank" rel="noopener" data-web>' + OPEN_ICON + 'Open Web App</a>'
+            : (url ? '<a class="btn btn-primary" href="' + esc(url) + '" data-dl download>' + DL_ICON + 'Download APK</a>' : '')) +
+          '<button class="btn btn-ghost" type="button" data-open>' + EYE_ICON + 'Preview &amp; Notes</button>' +
+        '</div>' +
+      '</article>';
     }).join("");
   }
 
+  /* ---------- discovery listeners ---------- */
   document.querySelectorAll(".filter").forEach((btn) => {
     btn.addEventListener("click", () => {
       filter = btn.dataset.filter;
@@ -873,10 +1452,28 @@
     });
   });
 
+  const searchInput = $("#searchInput");
+  const searchClear = $("#searchClear");
+  searchInput.addEventListener("input", () => {
+    searchQuery = searchInput.value;
+    searchClear.classList.toggle("show", searchQuery.length > 0);
+    render();
+  });
+  searchClear.addEventListener("click", () => {
+    searchQuery = "";
+    searchInput.value = "";
+    searchClear.classList.remove("show");
+    searchInput.focus();
+    render();
+  });
+  $("#sortSelect").addEventListener("change", (e) => {
+    sortBy = e.target.value;
+    render();
+  });
+
   const grid = $("#grid");
   grid.addEventListener("click", (e) => {
-    if (e.target.closest("[data-dl]")) return; // let the download link work
-    if (e.target.closest("[data-web]")) return; // let the web app link open
+    if (e.target.closest("[data-dl]") || e.target.closest("[data-web]")) return;
     const card = e.target.closest(".card");
     if (!card) return;
     if (card.hasAttribute("data-gated")) { openSubscribe(card.dataset.id); return; }
@@ -889,7 +1486,7 @@
     }
   });
 
-  /* ---------- modals ---------- */
+  /* ---------- overlays & lightbox ---------- */
   let lastFocus = null;
   function openOverlay(ov) {
     lastFocus = document.activeElement;
@@ -900,23 +1497,233 @@
   }
   function closeOverlay(ov) {
     ov.classList.remove("open");
-    if (!document.querySelector(".overlay.open")) document.body.classList.remove("locked");
+    if (!document.querySelector(".overlay.open") && !$("#lightbox").classList.contains("open")) {
+      document.body.classList.remove("locked");
+    }
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
   document.querySelectorAll(".overlay").forEach((ov) => {
-    ov.addEventListener("click", (e) => { if (e.target === ov || e.target.closest("[data-close]")) closeOverlay(ov); });
+    ov.addEventListener("click", (e) => {
+      if (e.target === ov || e.target.closest("[data-close]")) closeOverlay(ov);
+    });
   });
+
+  /* Lightbox state */
+  const lb = $("#lightbox");
+  let lbShots = [];
+  let lbCaps = [];
+  let lbIndex = 0;
+  let lbTitle = "";
+  let lbReturnFocus = null;
+
+  function updateLightbox() {
+    if (!lbShots.length) return;
+    $("#lbImg").src = lbShots[lbIndex];
+    $("#lbImg").alt = lbCaps[lbIndex] || (lbTitle + " screenshot " + (lbIndex + 1));
+    $("#lbCounter").textContent = (lbIndex + 1) + " / " + lbShots.length;
+    $("#lbCaption").textContent = lbCaps[lbIndex] || "";
+    const showNav = lbShots.length > 1;
+    $("#lbPrev").style.display = showNav ? "grid" : "none";
+    $("#lbNext").style.display = showNav ? "grid" : "none";
+  }
+  function openLightbox(shots, caps, index, title) {
+    if (!shots || !shots.length) return;
+    lbReturnFocus = document.activeElement;
+    lbShots = shots;
+    lbCaps = caps || [];
+    lbIndex = Math.max(0, Math.min(index || 0, shots.length - 1));
+    lbTitle = title || "Preview";
+    updateLightbox();
+    lb.classList.add("open");
+    document.body.classList.add("locked");
+    $("#lbClose").focus();
+  }
+  function closeLightbox() {
+    lb.classList.remove("open");
+    if (!document.querySelector(".overlay.open")) document.body.classList.remove("locked");
+    if (lbReturnFocus && lbReturnFocus.focus) lbReturnFocus.focus();
+  }
+  $("#lbClose").addEventListener("click", closeLightbox);
+  $("#lbPrev").addEventListener("click", () => {
+    lbIndex = (lbIndex - 1 + lbShots.length) % lbShots.length;
+    updateLightbox();
+  });
+  $("#lbNext").addEventListener("click", () => {
+    lbIndex = (lbIndex + 1) % lbShots.length;
+    updateLightbox();
+  });
+  lb.addEventListener("click", (e) => {
+    if (e.target === lb || e.target.classList.contains("lb-stage")) closeLightbox();
+  });
+
+  // Touch swipe inside lightbox
+  let lbTouchX = 0;
+  lb.addEventListener("touchstart", (e) => { lbTouchX = e.changedTouches[0].clientX; }, { passive: true });
+  lb.addEventListener("touchend", (e) => {
+    if (lbShots.length < 2) return;
+    const dx = e.changedTouches[0].clientX - lbTouchX;
+    if (Math.abs(dx) > 45) {
+      lbIndex = dx < 0 ? (lbIndex + 1) % lbShots.length : (lbIndex - 1 + lbShots.length) % lbShots.length;
+      updateLightbox();
+    }
+  }, { passive: true });
+
   document.addEventListener("keydown", (e) => {
+    if (lb.classList.contains("open")) {
+      if (e.key === "Escape") { closeLightbox(); return; }
+      if (e.key === "ArrowLeft" && lbShots.length > 1) { lbIndex = (lbIndex - 1 + lbShots.length) % lbShots.length; updateLightbox(); return; }
+      if (e.key === "ArrowRight" && lbShots.length > 1) { lbIndex = (lbIndex + 1) % lbShots.length; updateLightbox(); return; }
+      return;
+    }
     if (e.key === "Escape") document.querySelectorAll(".overlay.open").forEach(closeOverlay);
   });
 
+  /* ---------- detail modal ---------- */
   const detailOverlay = $("#detailOverlay");
+  function openDetail(id) {
+    const p = allProjects().find((x) => x.id === id);
+    if (!p) return;
+    const url = apkUrl(p);
+    const size = formatSize(p);
+    const isWeb = p.category === "web" && p.webUrl;
+    const shots = p.screenshots || [];
+    const caps = p.screenshotCaptions || [];
+    const ver = String(p.version || "1.0.0").replace(/^v/i, "");
+
+    const galleryHtml = shots.length
+      ? '<div class="gallery-wrap">' +
+          '<div class="gallery-head">' +
+            '<span class="gallery-label">Screenshots (' + shots.length + ')</span>' +
+            '<span class="gallery-hint">Tap any screenshot to view fullscreen</span>' +
+          '</div>' +
+          '<div class="gallery-track" id="galleryTrack">' +
+            shots.map((s, i) =>
+              '<button class="gallery-card' + (isWeb ? ' landscape' : '') + '" type="button" data-shot-i="' + i + '" aria-label="Open screenshot ' + (i + 1) + ' fullscreen">' +
+                '<img src="' + esc(s) + '" alt="' + esc(caps[i] || (p.name + " screenshot " + (i + 1))) + '" loading="lazy" />' +
+              '</button>'
+            ).join("") +
+          '</div>' +
+          (shots.length > 1
+            ? '<div class="gallery-dots" id="galleryDots">' +
+                shots.map((_, i) => '<button class="g-dot' + (i === 0 ? ' active' : '') + '" type="button" data-dot-i="' + i + '" aria-label="Jump to screenshot ' + (i + 1) + '"></button>').join("") +
+              '</div>'
+            : '') +
+          '<p class="gallery-caption" id="galleryCaption">' + esc(caps[0] || "") + '</p>' +
+        '</div>'
+      : "";
+
+    const changelogHtml = (p.changelog && p.changelog.length)
+      ? p.changelog.map((c) =>
+          '<div class="changelog-item">' +
+            '<div class="changelog-head"><strong>v' + esc(String(c.version).replace(/^v/i, "")) + '</strong><span>' + esc(c.date || "") + '</span></div>' +
+            '<ul class="changelog-notes">' + (c.notes || []).map((n) => '<li>' + esc(n) + '</li>').join("") + '</ul>' +
+          '</div>'
+        ).join("")
+      : '<p class="tagline">No release notes logged yet.</p>';
+
+    const installHtml =
+      '<ol class="install-steps">' +
+        '<li><div><strong>Download the APK</strong> — Tap <strong>Download APK</strong> above to save the signed package to your Android phone.</div></li>' +
+        '<li><div><strong>Open the file</strong> — Tap the finished download in your browser notification or your phone’s <strong>Downloads</strong> app.</div></li>' +
+        '<li><div><strong>Allow browser installs (one time)</strong> — If Android prompts you, tap <strong>Settings → Allow from this source</strong> and return.</div></li>' +
+        '<li><div><strong>Install or upgrade</strong> — Tap <strong>Install</strong>. Newer versions upgrade cleanly right over earlier builds without losing your local progress.</div></li>' +
+      '</ol>' +
+      '<p class="install-note">Every samandridaku APK is built and signed directly by samandridaku with zero third-party ad trackers.</p>';
+
+    $("#detailModal").innerHTML =
+      '<button class="close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>' +
+      '<div class="detail-head">' +
+        iconHtml(p, "detail-icon") +
+        '<div>' +
+          '<h2 class="detail-title" id="detailTitle">' + esc(p.name) + '</h2>' +
+          '<div class="card-tags">' +
+            '<span class="tag' + catClass(p) + '">' + catLabel(p) + (p.mature ? " · 18+" : "") + '</span>' +
+            '<span class="tag">v' + esc(ver) + '</span>' +
+            (size ? '<span class="tag">' + esc(size) + '</span>' : '') +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="detail-cta-bar">' +
+        '<div class="detail-cta-meta">' +
+          (isWeb ? '<strong>Runs in your browser</strong> · Desktop &amp; mobile' : '<strong>Direct Android APK</strong>' + (size ? ' · ' + esc(size) : '')) +
+        '</div>' +
+        (isWeb
+          ? '<a class="btn btn-primary" href="' + esc(p.webUrl) + '" target="_blank" rel="noopener">' + OPEN_ICON + 'Open Web App</a>'
+          : (url ? '<a class="btn btn-primary" href="' + esc(url) + '" download>' + DL_ICON + 'Download APK</a>' : '')) +
+      '</div>' +
+      galleryHtml +
+      '<div class="tabs" role="tablist" aria-label="Project sections">' +
+        '<button class="tab-btn" type="button" role="tab" aria-selected="true" data-tab="overview">Overview</button>' +
+        '<button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="changelog">What’s New</button>' +
+        (!isWeb ? '<button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="install">How to Install</button>' : '') +
+      '</div>' +
+      '<div class="tab-panel active" data-panel="overview" role="tabpanel">' +
+        (p.description ? '<p class="detail-desc">' + esc(p.description) + '</p>' : '<p class="detail-desc">' + esc(p.tagline || "") + '</p>') +
+        (p.highlights && p.highlights.length
+          ? '<h3 class="section-h">Highlights</h3><ul class="highlights">' + p.highlights.map((h) => '<li>' + esc(h) + '</li>').join("") + '</ul>'
+          : '') +
+        (p.tech && p.tech.length
+          ? '<div class="tech-row">' + p.tech.map((t) => '<span class="tag">' + esc(t) + '</span>').join("") + '</div>'
+          : '') +
+      '</div>' +
+      '<div class="tab-panel" data-panel="changelog" role="tabpanel">' + changelogHtml + '</div>' +
+      (!isWeb ? '<div class="tab-panel" data-panel="install" role="tabpanel">' + installHtml + '</div>' : '');
+
+    // Wire tabs
+    const modal = $("#detailModal");
+    modal.querySelectorAll(".tab-btn").forEach((tb) => {
+      tb.addEventListener("click", () => {
+        const key = tb.dataset.tab;
+        modal.querySelectorAll(".tab-btn").forEach((b) => b.setAttribute("aria-selected", String(b === tb)));
+        modal.querySelectorAll(".tab-panel").forEach((pl) => pl.classList.toggle("active", pl.dataset.panel === key));
+      });
+    });
+
+    // Wire gallery lightbox + scroll-synced dots
+    if (shots.length) {
+      const track = $("#galleryTrack");
+      const dots = Array.from(modal.querySelectorAll(".g-dot"));
+      const cards = Array.from(modal.querySelectorAll(".gallery-card"));
+      const capEl = $("#galleryCaption");
+
+      cards.forEach((c) => {
+        c.addEventListener("click", () => {
+          openLightbox(shots, caps, Number(c.dataset.shotI), p.name);
+        });
+      });
+
+      dots.forEach((d) => {
+        d.addEventListener("click", () => {
+          const i = Number(d.dataset.dotI);
+          cards[i].scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+        });
+      });
+
+      if (dots.length) {
+        track.addEventListener("scroll", () => {
+          const center = track.scrollLeft + track.clientWidth / 2;
+          let best = 0, bestDist = Infinity;
+          cards.forEach((c, i) => {
+            const dist = Math.abs((c.offsetLeft + c.offsetWidth / 2) - center);
+            if (dist < bestDist) { bestDist = dist; best = i; }
+          });
+          dots.forEach((d, i) => d.classList.toggle("active", i === best));
+          if (capEl) capEl.textContent = caps[best] || "";
+        }, { passive: true });
+      }
+    }
+
+    $("#detailModal").scrollTop = 0;
+    openOverlay(detailOverlay);
+  }
+
+  /* ---------- subscribe modal ---------- */
   const subOverlay = $("#subOverlay");
   function openSubscribe(id) {
     const p = allProjects().find((x) => x.id === id);
     if (!p) return;
     const price = esc(p.priceLabel || "$8/mo");
-    const hasLink = typeof DEV_SUBSCRIBE_URL === "string" && /^https?:\/\//i.test(DEV_SUBSCRIBE_URL.trim());
+    const hasLink = typeof DEV_SUBSCRIBE_URL === "string" && /^https?:///i.test(DEV_SUBSCRIBE_URL.trim());
     const href = hasLink ? DEV_SUBSCRIBE_URL.trim() : DEV_SUBSCRIBE_EMAIL;
     const attrs = hasLink ? ' target="_blank" rel="noopener noreferrer"' : "";
     $("#subModal").innerHTML =
@@ -926,66 +1733,13 @@
         '<p class="sub-kicker">Subscribe as a Dev — ' + price + '</p>' +
         '<h2 id="subTitle">Unlock ' + esc(p.name) + '</h2>' +
         '<p class="sub-body">Subscribe to samandridaku as a dev for ' + price + ' to see and download ' + esc(p.name) + ', plus support future independent apps &amp; games.</p>' +
-        '<div class="sub-price"><strong>' + price.replace("\/mo", "") + '</strong><span>/ month</span></div>' +
-        '<ul class="sub-features">' +
-          '<li>Direct access to ' + esc(p.name) + ' APK &amp; updates</li>' +
-          '<li>Early builds &amp; dev exclusives</li>' +
-          '<li>Cancel anytime</li>' +
-        '</ul>' +
-        '<a class="btn btn-unlock btn-lg" id="subCta" href="' + esc(href) + '"' + attrs + '>' + LOCK_ICON + 'Subscribe for ' + price + '</a>' +
-        (hasLink ? '<p class="sub-note">Secure checkout opens in a new tab.</p>'
-                 : '<p class="sub-note">Direct checkout link coming soon — tap to request ' + price + ' dev access via email.</p>') +
+        '<div class="sub-actions">' +
+          '<a class="btn btn-primary btn-lg" href="' + esc(href) + '"' + attrs + '>Subscribe as a Dev · ' + price + '</a>' +
+          '<button class="btn btn-ghost" type="button" data-close>Maybe later</button>' +
+        '</div>' +
       '</div>';
     openOverlay(subOverlay);
   }
-
-  function openDetail(id) {
-    const p = allProjects().find((x) => x.id === id);
-    if (!p) return;
-    if (p.gated) { openSubscribe(id); return; }
-    const shots = p.screenshots || [];
-    const url = apkUrl(p);
-    const size = formatSize(p);
-    const gallery = shots.length
-      ? '<img class="gallery-main" id="galleryMain" src="' + esc(shots[0]) + '" alt="' + esc(p.name) + ' screenshot 1" />' +
-        '<div class="thumbs">' + shots.map((s, i) => '<button class="thumb" type="button" data-shot="' + esc(s) + '" data-i="' + i + '" aria-pressed="' + (i === 0) + '" aria-label="Screenshot ' + (i + 1) + '"><img src="' + esc(s) + '" alt="" loading="lazy" /></button>').join("") + "</div>"
-      : '<div class="no-shots">No screenshots yet</div>';
-    const highlights = (p.highlights && p.highlights.length) ? '<h3 class="section-title">Highlights</h3><ul class="highlights">' + p.highlights.map((h) => "<li>" + esc(h) + "</li>").join("") + "</ul>" : "";
-    const tech = (p.tech && p.tech.length) ? '<h3 class="section-title">Tech</h3><div class="tech">' + p.tech.map((t) => '<span class="tag">' + esc(t) + "</span>").join("") + "</div>" : "";
-    const log = (p.changelog && p.changelog.length) ? '<h3 class="section-title">Changelog / Dev Log</h3><div class="changelog">' + p.changelog.map((c) =>
-      '<div class="log-entry"><div class="log-ver">v' + esc(String(c.version).replace(/^v/i, "")) + (c.date ? '<span class="log-date">' + esc(c.date) + "</span>" : "") + '</div><ul class="log-notes">' + (c.notes || []).map((n) => "<li>" + esc(n) + "</li>").join("") + "</ul></div>").join("") + "</div>" : "";
-
-    $("#detailModal").innerHTML =
-      '<button class="close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>' +
-      '<div class="detail"><div class="gallery">' + gallery + '</div><div class="detail-body">' +
-        '<div class="detail-head">' + iconHtml(p, "app-icon") + '<div><h2 id="detailTitle">' + esc(p.name) + '</h2><div class="card-tags">' +
-          '<span class="tag' + catClass(p) + '">' + catLabel(p) + (p.mature ? " · 18+" : "") + '</span>' +
-          '<span class="tag">v' + esc(String(p.version).replace(/^v/i, "")) + '</span>' + (size && !p.webUrl ? '<span class="tag">' + esc(size) + "</span>" : "") +
-        '</div></div></div>' +
-        (p.mature ? '<div class="mature">For consenting adults 18+ only.</div>' : "") +
-        '<p class="detail-desc">' + esc(p.description || p.tagline || "") + "</p>" +
-        highlights + tech + log +
-        (p.webUrl
-          ? '<div class="dl-row"><a class="btn btn-primary btn-lg" href="' + esc(p.webUrl) + '" target="_blank" rel="noopener">' + OPEN_ICON + "Take a look</a></div>" +
-            '<p class="sideload">Opens in a new browser tab — nothing to install.</p>'
-          : '<div class="dl-row">' + (url
-          ? '<a class="btn btn-primary btn-lg" href="' + esc(url) + '" download>' + DL_ICON + "Download APK" + (size ? " · " + esc(size) : "") + "</a>"
-          : '<span class="meta">APK download coming soon.</span>') + "</div>" +
-            '<p class="sideload">On Android, allow <em>Install unknown apps</em> if prompted.</p>') +
-      "</div></div>";
-    openOverlay(detailOverlay);
-    $("#detailModal").scrollTop = 0;
-  }
-  $("#detailModal").addEventListener("click", (e) => {
-    const t = e.target.closest("[data-shot]");
-    if (!t) return;
-    const keepScroll = $("#detailModal").scrollTop;
-    const main = $("#galleryMain");
-    main.src = t.dataset.shot;
-    main.alt = main.alt.replace(/\d+$/, String(Number(t.dataset.i) + 1));
-    $("#detailModal").querySelectorAll(".thumb").forEach((b) => b.setAttribute("aria-pressed", String(b === t)));
-    $("#detailModal").scrollTop = keepScroll;
-  });
 
   /* ---------- log new build ---------- */
   const logOverlay = $("#logOverlay");
@@ -1016,15 +1770,18 @@
     try { localStorage.setItem(STORE_KEY, JSON.stringify(logged)); } catch (err) {}
     logForm.reset();
     closeOverlay(logOverlay);
+    renderSpotlight();
     render();
   });
   $("#resetBtn").addEventListener("click", () => {
     if (!logged.length) return;
     logged = [];
     try { localStorage.removeItem(STORE_KEY); } catch (e) {}
+    renderSpotlight();
     render();
   });
 
+  renderSpotlight();
   render();
 </script>
 </body>
