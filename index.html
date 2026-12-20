@@ -533,31 +533,63 @@
       id: "cluegrid",
       name: "ClueGrid",
       category: "game",
-      version: "1.0.0",
+      version: "2.0.0",
       releaseTag: "v1.0.0",
-      tagline: "Daily 60-second detective logic deduction puzzle, playable offline.",
-      description: "Daily 60-second detective logic deduction puzzle with guaranteed unique-solution 3×3 & 4×4 grids, 35-day streak heatmap, emoji share, and offline play.",
+      tagline: "Daily 60-second detective logic deduction puzzle, now fully native Kotlin.",
+      description: "ClueGrid is a daily 60-second detective logic deduction puzzle, rebuilt from the ground up as a native Android Kotlin & Jetpack Compose app. Solve guaranteed unique-solution 3×3 and 4×4 logic grids in a warm tactile puzzle-box UI, build your streak on a 35-day heatmap, and share spoiler-free emoji results — fully offline.",
       icon: "assets/cluegrid-icon.png",
       screenshots: [
-        "assets/cluegrid-01-daily-4x4.webp",
-        "assets/cluegrid-02-practice.webp",
-        "assets/cluegrid-03-win-share.webp",
-        "assets/cluegrid-04-streak-stats.webp"
+        "assets/cluegrid-v2-01-daily-grid.webp"
       ],
-      apk: "cluegrid-v1.0.0.apk",
-      sizeBytes: 618948,
+      apk: "cluegrid-v2.0.0.apk",
+      sizeBytes: 13303488,
       highlights: [
-        "A fresh Daily 4×4 logic grid every day, designed to be solved in about a minute",
-        "Practice mode with Easy 3×3 and Standard 4×4 grids, each with a guaranteed unique solution",
-        "Undo, Hint, and Reset, plus tap-to-cross-off clues while you deduce",
+        "Fully native Kotlin & Jetpack Compose rebuild with a warm, tactile puzzle-box UI",
+        "60 verified puzzles across Easy 3×3, Daily 4×4, and Master 4×4 tiers, each with exactly one unique solution",
+        "A fresh Daily puzzle every day, plus a Practice archive of all 60 puzzles",
+        "Cycle, ✕ Mark, and ✓ Confirm modes, Smart Auto-X, Undo, Check mistakes, and Smart Hints",
         "35-day streak heatmap with current streak, best streak, and fastest time",
-        "Spoiler-free emoji share pattern and WhatsApp sharing",
-        "Works fully offline; stats stay on your device"
+        "Spoiler-free emoji share, light and cozy dark themes, fully offline"
       ],
-      tech: ["Android", "React", "TypeScript", "Vite", "Offline-first"],
+      tech: ["Android", "Kotlin", "Jetpack Compose", "Material 3", "Offline-first"],
       changelog: [
+        { version: "2.0.0", date: "Dec 2026", notes: [
+          "Rebuilt natively in Kotlin & Jetpack Compose with the warm puzzle-box UI",
+          "60 verified unique-solution puzzles, Daily puzzle, Practice archive, and 35-day streak heatmap",
+          "Installs as an update over ClueGrid v1.0.0"
+        ] },
         { version: "1.0.0", date: "Dec 2026", notes: [
           "Initial offline Android build with Daily 4×4, Practice 3×3/4×4, streak heatmap, and emoji share"
+        ] }
+      ]
+    },
+    {
+      id: "pulse-84",
+      name: "Pulse 84",
+      category: "game",
+      version: "1.0.0",
+      releaseTag: "v1.0.0",
+      tagline: "72 cozy micro-games in one native Kotlin arcade anthology.",
+      description: "Pulse 84 is a cozy, illustrated offline arcade anthology by samandridaku with 72 unique playable micro-games across 7 skill-tree regions. Every game, badge, and button uses a chunky 2D sticker style, and each game has its own Level 1–10 progression.",
+      icon: "assets/pulse-84-icon.png",
+      screenshots: [
+        "assets/pulse-84-01-games-catalogue.webp",
+        "assets/pulse-84-02-level-select.webp"
+      ],
+      apk: "pulse-84-v1.0.0.apk",
+      sizeBytes: 14245568,
+      highlights: [
+        "72 distinct playable micro-games — reflex, physics, memory, logic, puzzles, and tabletop — with zero placeholders",
+        "Illustrated World Tree skill map across 7 regions, plus a searchable 72-game catalogue",
+        "Each game has its own Level 1–10 selector, and clearing levels unlocks connected games on the tree",
+        "LAYERLAB-inspired 2D sticker UI: thick ink outlines, cel shading, and glossy sticker badges",
+        "Daily Cup challenges, star ratings, coins, streaks, and a player profile",
+        "Native Kotlin & Jetpack Compose, fully offline"
+      ],
+      tech: ["Android", "Kotlin", "Jetpack Compose", "Material 3", "Offline-first"],
+      changelog: [
+        { version: "1.0.0", date: "Dec 2026", notes: [
+          "First native Kotlin release with all 72 playable games and the 2D sticker UI overhaul"
         ] }
       ]
     },
