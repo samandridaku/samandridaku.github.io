@@ -577,7 +577,7 @@
       id: "pulse-84",
       name: "Pulse 84",
       category: "game",
-      version: "1.0.0",
+      version: "1.1.0",
       releaseTag: "v1.0.0",
       tagline: "72 cozy micro-games in one offline arcade anthology.",
       description: "Pulse 84 is a cozy, illustrated offline arcade anthology by samandridaku with 72 unique playable micro-games across 7 skill-tree regions. Every game, badge, and button uses a chunky 2D sticker style, and each game has its own Level 1–10 progression.",
@@ -586,7 +586,7 @@
         "assets/pulse-84-01-games-catalogue.webp",
         "assets/pulse-84-02-level-select.webp"
       ],
-      apk: "pulse-84-v1.0.0.apk",
+      apk: "pulse-84-v1.1.0.apk",
       sizeBytes: 14245568,
       highlights: [
         "72 distinct playable micro-games — reflex, physics, memory, logic, puzzles, and tabletop — with zero placeholders",
@@ -598,6 +598,12 @@
       ],
       tech: ["Android", "Kotlin", "Jetpack Compose", "Material 3", "Offline-first"],
       changelog: [
+        { version: "1.1.0", date: "Dec 2026", notes: [
+          "Fixed gameplay bugs across the arcade: games whose moving objects froze on screen now animate smoothly, Balloon Pump Pop no longer gets stuck after a pop, Tangram Shadow Fit pieces drag freely, Pond Reel Tension waits for your first touch, and Paint Pour Fill overflow now ends the round cleanly",
+          "Easier first levels: Perfect Circle now asks for 55% on Level 1, scores circles drawn off-center fairly, and shows a light guide circle on Levels 1–3, with gentler Level 1 goals across other tricky games",
+          "Faster unlocks: 21 games are open from the start, clearing any level unlocks connected games, new games open automatically as you earn stars, and any locked game can be unlocked for 30 coins",
+          "Win streak now grows with every cleared level, and this installs as an update over Pulse 84 v1.0.0"
+        ] },
         { version: "1.0.0", date: "Dec 2026", notes: [
           "Initial release with all 72 playable micro-games and the cozy 2D sticker UI"
         ] }
