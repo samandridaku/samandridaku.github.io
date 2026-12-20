@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Email Confirmed — Guild HQ | samandridaku</title>
+  <meta name="theme-color" content="#0F1F1A" />
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root {
+      --forest-base: #0F1F1A;
+      --forest-deep: #091410;
+      --forest-raised: #172C24;
+      --forest-border: #2C4A3E;
+      --wood-dark: #2A1B12;
+      --wood-mid: #3D271A;
+      --amber: #E59A3C;
+      --amber-bright: #F4B963;
+      --parchment: #F3EAD8;
+      --muted: #B8C4BC;
+      --moss: #6FBF73;
+      --crimson: #D66A5A;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      background:
+        radial-gradient(circle at 50% 22%, rgba(229, 154, 60, 0.16), transparent 52%),
+        linear-gradient(180deg, var(--forest-base) 0%, var(--forest-deep) 100%);
+      color: var(--parchment);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      line-height: 1.55;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 460px;
+      background: linear-gradient(180deg, var(--forest-raised) 0%, #12241D 100%);
+      border: 2px solid var(--forest-border);
+      border-radius: 20px;
+      padding: 32px 26px 28px;
+      text-align: center;
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.55),
+        inset 0 1px 0 rgba(244, 185, 99, 0.14);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: linear-gradient(90deg, transparent, var(--amber), var(--amber-bright), var(--amber), transparent);
+    }
+
+    .lantern-badge {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 18px;
+      border-radius: 18px;
+      background: radial-gradient(circle at 50% 45%, rgba(244, 185, 99, 0.28), var(--wood-dark) 75%);
+      border: 2px solid var(--amber);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 28px rgba(229, 154, 60, 0.28);
+    }
+
+    .lantern-badge.is-error {
+      border-color: var(--crimson);
+      background: radial-gradient(circle at 50% 45%, rgba(214, 106, 90, 0.26), var(--wood-dark) 75%);
+      box-shadow: 0 0 28px rgba(214, 106, 90, 0.22);
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: rgba(111, 191, 115, 0.14);
+      color: var(--moss);
+      border: 1px solid rgba(111, 191, 115, 0.35);
+      margin-bottom: 14px;
+    }
+
+    .pill.is-error {
+      background: rgba(214, 106, 90, 0.14);
+      color: var(--crimson);
+      border-color: rgba(214, 106, 90, 0.38);
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--parchment);
+      margin-bottom: 10px;
+      letter-spacing: 0.01em;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 52px;
+      padding: 13px 20px;
+      border-radius: 14px;
+      background: linear-gradient(180deg, var(--amber-bright) 0%, var(--amber) 100%);
+      color: var(--wood-dark);
+      font-size: 16px;
+      font-weight: 800;
+      text-decoration: none;
+      border: 1px solid #F9D28F;
+      box-shadow: 0 8px 22px rgba(229, 154, 60, 0.3);
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+
+    .cta:hover { filter: brightness(1.05); transform: translateY(-1px); }
+    .cta:active { transform: translateY(0); }
+
+    .fallback {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(42, 27, 18, 0.65);
+      border: 1px solid rgba(229, 154, 60, 0.25);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .fallback strong { color: var(--parchment); }
+
+    .brand {
+      margin-top: 22px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      color: rgba(184, 196, 188, 0.72);
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <div id="badge" class="lantern-badge" aria-hidden="true">
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none">
+        <path d="M9 3h6l1 3H8l1-3Z" fill="#E59A3C"/>
+        <rect x="7" y="6" width="10" height="12" rx="2" fill="#3D271A" stroke="#F4B963" stroke-width="1.6"/>
+        <circle cx="12" cy="12" r="3" fill="#F4B963"/>
+        <path d="M6 18h12v2a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1v-2Z" fill="#E59A3C"/>
+      </svg>
+    </div>
+
+    <div id="status-pill" class="pill">Email Verified</div>
+    <h1 id="headline">Email Confirmed — Welcome, Fellow Adventurer!</h1>
+    <p id="subtitle" class="subtitle">
+      Your Guild HQ tavern scroll has been sealed. Head back into the app to join an existing guild, create your own, or explore the demo.
+    </p>
+
+    <a id="open-app-btn" class="cta" href="guildhq://auth/confirmed?verified=1">
+      Open Guild HQ
+    </a>
+
+    <div id="fallback-note" class="fallback">
+      <strong>Button didn't open the app?</strong> Return to the Guild HQ app on your phone and sign in with your verified email.
+    </div>
+
+    <div class="brand">samandridaku</div>
+  </main>
+
+  <script>
+    (function () {
+      var hashParams = new URLSearchParams((window.location.hash || "").replace(/^#/, ""));
+      var queryParams = new URLSearchParams(window.location.search || "");
+      var err = hashParams.get("error") || queryParams.get("error");
+      var errDesc = hashParams.get("error_description") || queryParams.get("error_description");
+      var type = hashParams.get("type") || queryParams.get("type") || "signup";
+
+      var badge = document.getElementById("badge");
+      var pill = document.getElementById("status-pill");
+      var headline = document.getElementById("headline");
+      var subtitle = document.getElementById("subtitle");
+      var btn = document.getElementById("open-app-btn");
+      var fallback = document.getElementById("fallback-note");
+
+      if (err) {
+        badge.classList.add("is-error");
+        pill.classList.add("is-error");
+        pill.textContent = "Verification Issue";
+        headline.textContent = "This confirmation link has expired";
+        subtitle.textContent = errDesc
+          ? decodeURIComponent(errDesc.replace(/\+/g, " "))
+          : "Please open Guild HQ and request a fresh confirmation email or sign in if you already confirmed.";
+        btn.href = "guildhq://auth/confirmed?verified=0";
+        fallback.innerHTML = "<strong>Need help?</strong> Return to the Guild HQ app and sign in or create your account again.";
+      } else {
+        var deepLink = "guildhq://auth/confirmed?verified=1&type=" + encodeURIComponent(type);
+        btn.href = deepLink;
+      }
+    })();
+  </script>
+</body>
+</html>
