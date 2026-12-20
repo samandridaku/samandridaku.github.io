@@ -805,7 +805,7 @@
     "id": "guild-hq-android",
     "name": "Guild HQ",
     "category": "app",
-    "version": "0.5.0",
+    "version": "0.5.1",
     "releaseTag": "v1.0.0",
     "tagline": "Where work meets adventure — a cozy medieval pixel-art virtual office for remote teams.",
     "description": "Guild HQ is where work meets adventure: a cozy medieval pixel-art virtual office for remote teams by samandridaku. Stroll through the Town & Barn Square, gather by the hearth in the lively Guild Tavern, and meet up in the Council War Room. Talk naturally with live proximity voice when you walk close to teammates, share your screen in a tap, and keep everyone in sync with real-time team chat. Claim your own room and give your desk a custom theme, ride a horse across the village, check the Notice Board for quests and meetings, and make the guild yours with 7 anime-inspired themes and a fully customizable avatar. Create your own guild and invite teammates with a code, right from your phone.",
@@ -817,8 +817,8 @@
       "assets/guild-hq-android-05-night.webp",
       "assets/guild-hq-android-02-ember-theme.webp"
     ],
-    "apk": "guild-hq-v0.5.0.apk",
-    "sizeBytes": 59168656,
+    "apk": "guild-hq-v0.5.1.apk",
+    "sizeBytes": 59222103,
     "highlights": [
       "Explore a richly detailed 3/4 medieval pixel-art town square, Guild Tavern, and Council War Room, with a zoomed-out camera that shows more of the world",
       "Claim your own room, pick a custom desk theme, and hang a status plaque so teammates know what you are working on",
@@ -842,6 +842,16 @@
       "Real-time Chat"
     ],
     "changelog": [
+      {
+        "version": "0.5.1",
+        "date": "2026-12-21",
+        "notes": [
+          "Outdoor proximity voice unmuting works smoothly across Town Square with automatic reconnect and clear voice status alerts",
+          "Sharper full-HD screen sharing with an optional Include Screen Audio toggle during meetings",
+          "New floating house & desk tooltip with a cozy desk interior preview that automatically hides when you pan the camera around",
+          "Fixed Walk to Room Door navigation across maps and refreshed the microphone icon to a crisp studio capsule design"
+        ]
+      },
       {
         "version": "0.5.0",
         "date": "Dec 2026",
@@ -1372,7 +1382,7 @@
           '<button class="btn btn-ghost btn-lg" type="button" id="spotlightExplore">' + EYE_ICON + 'Explore Features</button>' +
         '</div>' +
       '</div>' +
-      '<div class="spotlight-strip" aria-label="Guild HQ v0.5.0 screenshots">' +
+      '<div class="spotlight-strip" aria-label="Guild HQ v0.5.1 screenshots">' +
         stripOrder.map((i) => shots[i]).map((src, k) => { const i = stripOrder[k]; return '<button class="phone-shot" type="button" data-spot-shot="' + i + '" aria-label="View screenshot ' + (i + 1) + ': ' + esc(caps[i] || feat.name) + '">' +
             '<img src="' + esc(src) + '" alt="' + esc(caps[i] || (feat.name + " screenshot " + (i + 1))) + '"' + (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + ' />' +
             (caps[i] ? '<span class="phone-shot-cap">' + esc(caps[i]) + '</span>' : '') +
