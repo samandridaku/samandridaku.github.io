@@ -124,6 +124,8 @@
   .tag { font-size: 12px; color: var(--muted); background: var(--chip); border-radius: 999px; padding: 2px 9px; white-space: nowrap; }
   .tag.game { color: #9D174D; background: #FCE7F0; }
   [data-theme="dark"] .tag.game { color: #F9A8D4; background: #3A1F2C; }
+  .tag.web { color: #1D4ED8; background: #E3ECFD; }
+  [data-theme="dark"] .tag.web { color: #93C5FD; background: #16264A; }
   .tagline { margin: 0; color: var(--muted); font-size: 15px; flex: 1; }
   .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 14px; border-top: 1px solid var(--line); }
   .meta { font-size: 13px; color: var(--faint); }
@@ -357,6 +359,7 @@
         <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
         <button class="filter" type="button" data-filter="app" aria-pressed="false">Apps</button>
         <button class="filter" type="button" data-filter="game" aria-pressed="false">Games</button>
+        <button class="filter" type="button" data-filter="web" aria-pressed="false">Web Apps</button>
       </div>
       <span class="count" id="count"></span>
     </div>
@@ -448,6 +451,37 @@
   const DEV_SUBSCRIBE_EMAIL = "mailto:samandridaku77@gmail.com?subject=Dev%20Subscription%20(%248%2Fmo)%20%E2%80%94%20Velvet%20Spin";
 
   const DEFAULT_PROJECTS = [
+    {
+      id: "guild-hq",
+      name: "Guild HQ",
+      category: "web",
+      version: "1.0.0",
+      webUrl: "./guild-hq/",
+      tagline: "A cozy medieval pixel-art virtual office where your team walks, talks, and meets.",
+      description: "Guild HQ is a cozy medieval pixel-art virtual office by samandridaku. Stroll through the Town & Barn Square, gather by the hearth in the Guild Tavern, and meet up in the Council War Room. Teammates chat and talk when they stand close, share their screens in one click, and ring the guild bell to start a meeting. Free for teams of up to 10 people.",
+      icon: "assets/guild-hq-icon.png",
+      screenshots: [
+        "assets/guild-hq-01-town.webp"
+      ],
+      highlights: [
+        "Walk around a richly detailed pixel-art town square, tavern, and council room with your teammates",
+        "Proximity voice chat: hear the people standing near your avatar, just like being in the same room",
+        "One-click screen sharing with a presentation view and fullscreen mode",
+        "Ring the Meeting Bell for instant huddles or schedule meetings and warp straight to the room",
+        "Proximity, Room, and Guild chat channels keep conversations in the right place",
+        "Free for teams up to 10 members, with Guild Pro and Kingdom Enterprise plans for bigger guilds",
+        "Works right in your browser on desktop and phone, with touch joystick controls"
+      ],
+      tech: ["Web App", "Browser", "Multiplayer", "Voice & Screen Share"],
+      changelog: [
+        { version: "1.0.0", date: "Dec 2026", notes: [
+          "First web release: Town & Barn Square, Guild Tavern, and Council War Room",
+          "Live teammate presence, proximity voice, screen sharing, meetings, and guild chat",
+          "Free plan for up to 10 team members with easy upgrade options",
+          "Phone-friendly layout with a collapsible chat and touch joystick"
+        ] }
+      ]
+    },
     {
       id: "salah-log",
       name: "Salah Log",
@@ -665,6 +699,9 @@
     const tag = p.releaseTag || ("v" + String(p.version || "1.0.0").replace(/^v/i, ""));
     return "https://github.com/" + GITHUB_REPO + "/releases/download/" + encodeURIComponent(tag) + "/" + encodeURIComponent(p.apk);
   }
+  const OPEN_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
+  const catLabel = (p) => (p.category === "game" ? "Game" : p.category === "web" ? "Web App" : "App");
+  const catClass = (p) => (p.category === "game" ? " game" : p.category === "web" ? " web" : "");
   const LOCK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1.2" fill="currentColor"/></svg>';
   const DL_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>';
 
@@ -737,12 +774,24 @@
             '<button class="btn btn-unlock" type="button" data-unlock>' + LOCK_ICON + 'Unlock · ' + price + '</button>' +
           '</div></article>';
       }
+      if (p.category === "web" && p.webUrl) {
+        return '<article class="card" data-id="' + esc(p.id) + '" tabindex="0" role="button" aria-label="View details for ' + esc(p.name) + '">' +
+          '<div class="card-top">' + iconHtml(p, "app-icon") +
+            '<div><h2 class="card-title">' + esc(p.name) + '</h2><div class="card-tags">' +
+              '<span class="tag' + catClass(p) + '">' + catLabel(p) + '</span>' +
+              '<span class="tag">v' + esc(String(p.version).replace(/^v/i, "")) + '</span>' +
+            '</div></div></div>' +
+          '<p class="tagline">' + esc(p.tagline || "") + '</p>' +
+          '<div class="card-foot"><span class="meta">Web App · runs in your browser</span>' +
+            '<a class="btn btn-primary" href="' + esc(p.webUrl) + '" target="_blank" rel="noopener" data-web>' + OPEN_ICON + 'Take a look</a>' +
+          '</div></article>';
+      }
       const url = apkUrl(p);
       const size = formatSize(p);
       return '<article class="card" data-id="' + esc(p.id) + '" tabindex="0" role="button" aria-label="View details for ' + esc(p.name) + '">' +
         '<div class="card-top">' + iconHtml(p, "app-icon") +
           '<div><h2 class="card-title">' + esc(p.name) + '</h2><div class="card-tags">' +
-            '<span class="tag' + (p.category === "game" ? " game" : "") + '">' + (p.category === "game" ? "Game" : "App") + (p.mature ? " · 18+" : "") + '</span>' +
+            '<span class="tag' + catClass(p) + '">' + catLabel(p) + (p.mature ? " · 18+" : "") + '</span>' +
             '<span class="tag">v' + esc(String(p.version).replace(/^v/i, "")) + '</span>' +
           '</div></div></div>' +
         '<p class="tagline">' + esc(p.tagline || "") + '</p>' +
@@ -764,6 +813,7 @@
   const grid = $("#grid");
   grid.addEventListener("click", (e) => {
     if (e.target.closest("[data-dl]")) return; // let the download link work
+    if (e.target.closest("[data-web]")) return; // let the web app link open
     const card = e.target.closest(".card");
     if (!card) return;
     if (card.hasAttribute("data-gated")) { openSubscribe(card.dataset.id); return; }
@@ -846,16 +896,19 @@
       '<button class="close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>' +
       '<div class="detail"><div class="gallery">' + gallery + '</div><div class="detail-body">' +
         '<div class="detail-head">' + iconHtml(p, "app-icon") + '<div><h2 id="detailTitle">' + esc(p.name) + '</h2><div class="card-tags">' +
-          '<span class="tag' + (p.category === "game" ? " game" : "") + '">' + (p.category === "game" ? "Game" : "App") + (p.mature ? " · 18+" : "") + '</span>' +
-          '<span class="tag">v' + esc(String(p.version).replace(/^v/i, "")) + '</span>' + (size ? '<span class="tag">' + esc(size) + "</span>" : "") +
+          '<span class="tag' + catClass(p) + '">' + catLabel(p) + (p.mature ? " · 18+" : "") + '</span>' +
+          '<span class="tag">v' + esc(String(p.version).replace(/^v/i, "")) + '</span>' + (size && !p.webUrl ? '<span class="tag">' + esc(size) + "</span>" : "") +
         '</div></div></div>' +
         (p.mature ? '<div class="mature">For consenting adults 18+ only.</div>' : "") +
         '<p class="detail-desc">' + esc(p.description || p.tagline || "") + "</p>" +
         highlights + tech + log +
-        '<div class="dl-row">' + (url
+        (p.webUrl
+          ? '<div class="dl-row"><a class="btn btn-primary btn-lg" href="' + esc(p.webUrl) + '" target="_blank" rel="noopener">' + OPEN_ICON + "Take a look</a></div>" +
+            '<p class="sideload">Opens in a new browser tab — nothing to install.</p>'
+          : '<div class="dl-row">' + (url
           ? '<a class="btn btn-primary btn-lg" href="' + esc(url) + '" download>' + DL_ICON + "Download APK" + (size ? " · " + esc(size) : "") + "</a>"
           : '<span class="meta">APK download coming soon.</span>') + "</div>" +
-        '<p class="sideload">On Android, allow <em>Install unknown apps</em> if prompted.</p>' +
+            '<p class="sideload">On Android, allow <em>Install unknown apps</em> if prompted.</p>') +
       "</div></div>";
     openOverlay(detailOverlay);
     $("#detailModal").scrollTop = 0;
