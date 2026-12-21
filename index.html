@@ -805,10 +805,10 @@
     "id": "guild-hq-android",
     "name": "Guild HQ",
     "category": "app",
-    "version": "0.5.2",
+    "version": "0.5.3",
     "releaseTag": "v1.0.0",
     "tagline": "Where work meets adventure — a cozy medieval pixel-art virtual office for remote teams.",
-    "description": "Guild HQ is where work meets adventure: a cozy medieval pixel-art virtual office for remote teams by samandridaku. Stroll through the Town & Barn Square, gather by the hearth in the lively Guild Tavern, and meet up in the Council War Room. Talk naturally with live proximity voice when you walk close to teammates, share your screen in a tap, and keep everyone in sync with real-time team chat. Claim your own room and give your desk a custom theme, ride a horse across the village, check the Notice Board for quests and meetings, and make the guild yours with 7 anime-inspired themes that transform the buildings, world lighting, and app look, plus a cast of storybook characters to play as. Create your own guild and invite teammates with a code, right from your phone.",
+    "description": "Guild HQ is where work meets adventure: a cozy medieval pixel-art virtual office for remote teams by samandridaku. Stroll through the Town & Barn Square, gather by the hearth in the lively Guild Tavern, and meet up in the Council War Room. Talk naturally with live proximity voice when you walk close to teammates, share your screen in a tap, and keep everyone in sync with real-time team chat. Claim your own room or a cosy single desk in the tavern and give your desk a custom theme, pull up a chair with guildmates around the tavern's round tables, step through the door of any of 10 charming cottages and landmarks into its cosy interior, ride a horse across the village, check the Notice Board for quests and meetings, and make the guild yours with 7 anime-inspired themes that transform the buildings, world lighting, and app look, plus a cast of storybook characters to play as. Create your own guild and invite teammates with a code, right from your phone.",
     "icon": "assets/guild-hq-android-icon.png",
     "screenshots": [
       "assets/guild-hq-android-01-town.webp",
@@ -817,11 +817,15 @@
       "assets/guild-hq-android-05-night.webp",
       "assets/guild-hq-android-02-ember-theme.webp"
     ],
-    "apk": "guild-hq-v0.5.2.apk",
-    "sizeBytes": 60351622,
+    "apk": "guild-hq-v0.5.3.apk",
+    "sizeBytes": 60864023,
     "highlights": [
       "Wander a handcrafted 16-bit medieval town square and gather in a warm, candlelit Guild Tavern, plus the Council War Room, with a zoomed-out camera that shows more of the world",
       "Meet storybook chibi guildmates with rich, detailed character art, shown as crisp portraits across the roster, chat, and leaderboard",
+      "Walk naturally with smooth, grounded footsteps, and watch your avatar settle down to sit and work at a desk",
+      "Claim a single desk in the Guild Tavern as your own, or sit together with guildmates around the shared round tables",
+      "Explore 10 distinct cottages and landmarks outside, each with its own look, and tap a door to step inside its cosy 16-bit interior",
+      "Tap a house to see a floating tooltip hovering above it, showing your avatar sitting at a desk and working",
       "Claim your own room, pick a custom desk theme, and hang a status plaque so teammates know what you are working on",
       "Ride a horse around the village, wave with medieval emotes, and find your way with the parchment mini-map",
       "Check the interactive Notice Board for guild quests and task assignments, scheduled meetings, and announcements",
@@ -843,6 +847,19 @@
       "Real-time Chat"
     ],
     "changelog": [
+      {
+        "version": "0.5.3",
+        "date": "2026-12-21",
+        "notes": [
+          "Your avatar and your guildmates now walk with smooth, grounded footsteps instead of gliding, with little dust puffs at each step",
+          "Claim a single desk in the Guild Tavern as your own, see it labelled as yours, and sit down to work there",
+          "Sit together with several guildmates around the tavern's round tables, each with its own seats",
+          "The houses outside the tavern are now 10 distinct 16-bit cottages and landmarks, each with its own character",
+          "Tap the door of any house to step inside its cosy 16-bit interior, and leave through the door to return right outside",
+          "Tapping a house opens a floating tooltip that hovers above it and follows the view as you move around",
+          "When you sit at a desk, your avatar is shown seated and busy working, with a lantern, parchment, and quill"
+        ]
+      },
       {
         "version": "0.5.2",
         "date": "2026-12-21",
@@ -1396,7 +1413,7 @@
           '<button class="btn btn-ghost btn-lg" type="button" id="spotlightExplore">' + EYE_ICON + 'Explore Features</button>' +
         '</div>' +
       '</div>' +
-      '<div class="spotlight-strip" aria-label="Guild HQ v0.5.2 screenshots">' +
+      '<div class="spotlight-strip" aria-label="Guild HQ v0.5.3 screenshots">' +
         stripOrder.map((i) => shots[i]).map((src, k) => { const i = stripOrder[k]; return '<button class="phone-shot" type="button" data-spot-shot="' + i + '" aria-label="View screenshot ' + (i + 1) + ': ' + esc(caps[i] || feat.name) + '">' +
             '<img src="' + esc(src) + '" alt="' + esc(caps[i] || (feat.name + " screenshot " + (i + 1))) + '"' + (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + ' />' +
             (caps[i] ? '<span class="phone-shot-cap">' + esc(caps[i]) + '</span>' : '') +
