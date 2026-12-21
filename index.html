@@ -290,6 +290,10 @@
   .tag.web { color: #1D4ED8; background: #E3ECFD; }
   [data-theme="dark"] .tag.web { color: #93C5FD; background: #16264A; }
   .tag.latest { color: var(--green-ink); background: var(--green-soft); font-weight: 600; }
+  .tag.dev-status { display: inline-flex; align-items: center; gap: 5px; color: #8A5A00; background: #FBF0D6; border: 1px solid #E9C97A; font-weight: 600; }
+  [data-theme="dark"] .tag.dev-status { color: #F6D48A; background: #3A2E14; border-color: #6B5522; }
+  .tag.dev-status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #D99A1E; }
+  [data-theme="dark"] .tag.dev-status::before { background: #F0B93A; }
   .tagline { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.5; flex: 1; }
   .card-chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .mini-chip {
@@ -751,6 +755,58 @@
   const DEV_SUBSCRIBE_EMAIL = "mailto:samandridaku77@gmail.com?subject=Dev%20Subscription%20(%248%2Fmo)%20%E2%80%94%20Velvet%20Spin";
 
   const DEFAULT_PROJECTS = [
+  {
+    "id": "loopdy-loop",
+    "name": "LOOPDY-LOOP",
+    "category": "game",
+    "version": "0.1.0",
+    "releaseTag": "v1.0.0",
+    "devStatus": "Dev in Progress",
+    "tagline": "Trust no one. Listen to the light. A gothic isometric horror-puzzle inside a looping stone tower.",
+    "description": "LOOPDY-LOOP is a gothic isometric horror-puzzle by samandridaku set inside a cutaway stone tower suspended in darkness. Guide a lone traveler up through interlinked floors, from the Sunlit Landing to the flooded cistern, the silent archive, and the belfry above. Every floor is home to a monster that speaks, bargains, and sometimes lies, so question what they tell you before you trust it. Trigger your Sixth Sense to send a spectral pulse through the tower and uncover hidden warnings scratched into the walls and tucked inside the dark. Learn from every mistake, see how the floors connect, and find the way to break the loop. This is an early development build, shared so you can explore and try it out while the tower keeps growing.",
+    "icon": "assets/loopdy-loop-icon.png",
+    "screenshots": [
+      "assets/loopdy-loop-01-title.webp",
+      "assets/loopdy-loop-02-dialogue.webp",
+      "assets/loopdy-loop-03-sixth-sense.webp"
+    ],
+    "apk": "loopdy-loop-v0.1.0.apk",
+    "sizeBytes": 10933218,
+    "highlights": [
+      "Explore a hand-painted isometric cutaway tower floor by floor, with tap-to-walk movement on touch screens",
+      "Interlinked floors where choices and clues on one level tie into what waits on the next",
+      "Question the monsters who live on each floor and decide when their words can be trusted",
+      "Sixth Sense: a spectral pulse that reveals hidden warnings and clues across the tower",
+      "A looping mystery to untangle, with a journal to keep track of what you discover",
+      "Early development build: more floors, secrets, and polish are on the way"
+    ],
+    "tech": [
+      "Android",
+      "Offline"
+    ],
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "Dec 2026",
+        "notes": [
+          "Early development build for Android: title screen, walkable Floor I Sunlit Landing, monster dialogue, journal, tool belt, and Sixth Sense",
+          "Dev in Progress: perspective, floor interactivity, and Sixth Sense upgrades are planned next"
+        ]
+      }
+    ],
+    "sortOrder": 0,
+    "releaseOrder": 20261222,
+    "screenshotCaptions": [
+      "LOOPDY-LOOP title screen",
+      "Questioning The Pale Hollow on Floor I",
+      "Sixth Sense reveals hidden warnings"
+    ],
+    "cardChips": [
+      "Isometric Tower",
+      "Lying Monsters",
+      "Sixth Sense"
+    ]
+  },
   {
     "id": "guild-hq",
     "name": "Guild HQ",
@@ -1529,6 +1585,7 @@
             '<div class="card-tags">' +
               '<span class="tag' + catClass(p) + '">' + catLabel(p) + (p.mature ? " · 18+" : "") + '</span>' +
               '<span class="tag' + (p.featured ? ' latest' : '') + '">v' + esc(ver) + '</span>' +
+              (p.devStatus ? '<span class="tag dev-status">' + esc(p.devStatus) + '</span>' : '') +
               (size ? '<span class="tag">' + esc(size) + '</span>' : '') +
             '</div>' +
           '</div>' +
@@ -1741,6 +1798,7 @@
           '<div class="card-tags">' +
             '<span class="tag' + catClass(p) + '">' + catLabel(p) + (p.mature ? " · 18+" : "") + '</span>' +
             '<span class="tag">v' + esc(ver) + '</span>' +
+            (p.devStatus ? '<span class="tag dev-status">' + esc(p.devStatus) + '</span>' : '') +
             (size ? '<span class="tag">' + esc(size) + '</span>' : '') +
           '</div>' +
         '</div>' +
