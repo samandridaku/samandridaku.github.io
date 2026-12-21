@@ -805,7 +805,7 @@
     "id": "guild-hq-android",
     "name": "Guild HQ",
     "category": "app",
-    "version": "0.5.3",
+    "version": "0.5.4",
     "releaseTag": "v1.0.0",
     "tagline": "Where work meets adventure — a cozy medieval pixel-art virtual office for remote teams.",
     "description": "Guild HQ is where work meets adventure: a cozy medieval pixel-art virtual office for remote teams by samandridaku. Stroll through the Town & Barn Square, gather by the hearth in the lively Guild Tavern, and meet up in the Council War Room. Talk naturally with live proximity voice when you walk close to teammates, share your screen in a tap, and keep everyone in sync with real-time team chat. Claim your own room or a cosy single desk in the tavern and give your desk a custom theme, pull up a chair with guildmates around the tavern's round tables, step through the door of any of 10 charming cottages and landmarks into its cosy interior, ride a horse across the village, check the Notice Board for quests and meetings, and make the guild yours with 7 anime-inspired themes that transform the buildings, world lighting, and app look, plus a cast of storybook characters to play as. Create your own guild and invite teammates with a code, right from your phone.",
@@ -817,8 +817,8 @@
       "assets/guild-hq-android-05-night.webp",
       "assets/guild-hq-android-02-ember-theme.webp"
     ],
-    "apk": "guild-hq-v0.5.3.apk",
-    "sizeBytes": 60864023,
+    "apk": "guild-hq-v0.5.4.apk",
+    "sizeBytes": 60950606,
     "highlights": [
       "Wander a handcrafted 16-bit medieval town square and gather in a warm, candlelit Guild Tavern, plus the Council War Room, with a zoomed-out camera that shows more of the world",
       "Meet storybook chibi guildmates with rich, detailed character art, shown as crisp portraits across the roster, chat, and leaderboard",
@@ -827,7 +827,7 @@
       "Explore 10 distinct cottages and landmarks outside, each with its own look, and tap a door to step inside its cosy 16-bit interior",
       "Tap a house to see a floating tooltip hovering above it, showing your avatar sitting at a desk and working",
       "Claim your own room, pick a custom desk theme, and hang a status plaque so teammates know what you are working on",
-      "Ride a horse around the village, wave with medieval emotes, and find your way with the parchment mini-map",
+      "Ride a storybook horse around the village with your character seated in the saddle, wave with medieval emotes, and find your way with the parchment mini-map",
       "Check the interactive Notice Board for guild quests and task assignments, scheduled meetings, and announcements",
       "Switch between 7 anime-inspired themes that transform the buildings, world lighting, and mood indoors and outdoors, with custom theme sounds and a themed Guild Leaderboard",
       "Choose your adventurer from 8 curated storybook character looks, each with its own nameplate title and companion pet",
@@ -847,6 +847,16 @@
       "Real-time Chat"
     ],
     "changelog": [
+      {
+        "version": "0.5.4",
+        "date": "2026-12-21",
+        "notes": [
+          "Horses are now handcrafted 16-bit storybook steeds that match your characters, with a lively gallop as you ride",
+          "When you mount a horse, your own storybook character now rides in the saddle instead of the old rider",
+          "Guildmates seated at any of the four stools around the tavern's round tables now stay clearly visible",
+          "The tavern's round tables are now solid, so you walk around them instead of passing through them"
+        ]
+      },
       {
         "version": "0.5.3",
         "date": "2026-12-21",
@@ -1413,7 +1423,7 @@
           '<button class="btn btn-ghost btn-lg" type="button" id="spotlightExplore">' + EYE_ICON + 'Explore Features</button>' +
         '</div>' +
       '</div>' +
-      '<div class="spotlight-strip" aria-label="Guild HQ v0.5.3 screenshots">' +
+      '<div class="spotlight-strip" aria-label="Guild HQ v0.5.4 screenshots">' +
         stripOrder.map((i) => shots[i]).map((src, k) => { const i = stripOrder[k]; return '<button class="phone-shot" type="button" data-spot-shot="' + i + '" aria-label="View screenshot ' + (i + 1) + ': ' + esc(caps[i] || feat.name) + '">' +
             '<img src="' + esc(src) + '" alt="' + esc(caps[i] || (feat.name + " screenshot " + (i + 1))) + '"' + (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + ' />' +
             (caps[i] ? '<span class="phone-shot-cap">' + esc(caps[i]) + '</span>' : '') +
