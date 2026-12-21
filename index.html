@@ -805,10 +805,10 @@
     "id": "guild-hq-android",
     "name": "Guild HQ",
     "category": "app",
-    "version": "0.5.1",
+    "version": "0.5.2",
     "releaseTag": "v1.0.0",
     "tagline": "Where work meets adventure — a cozy medieval pixel-art virtual office for remote teams.",
-    "description": "Guild HQ is where work meets adventure: a cozy medieval pixel-art virtual office for remote teams by samandridaku. Stroll through the Town & Barn Square, gather by the hearth in the lively Guild Tavern, and meet up in the Council War Room. Talk naturally with live proximity voice when you walk close to teammates, share your screen in a tap, and keep everyone in sync with real-time team chat. Claim your own room and give your desk a custom theme, ride a horse across the village, check the Notice Board for quests and meetings, and make the guild yours with 7 anime-inspired themes and a fully customizable avatar. Create your own guild and invite teammates with a code, right from your phone.",
+    "description": "Guild HQ is where work meets adventure: a cozy medieval pixel-art virtual office for remote teams by samandridaku. Stroll through the Town & Barn Square, gather by the hearth in the lively Guild Tavern, and meet up in the Council War Room. Talk naturally with live proximity voice when you walk close to teammates, share your screen in a tap, and keep everyone in sync with real-time team chat. Claim your own room and give your desk a custom theme, ride a horse across the village, check the Notice Board for quests and meetings, and make the guild yours with 7 anime-inspired themes that transform the buildings, world lighting, and app look, plus a cast of storybook characters to play as. Create your own guild and invite teammates with a code, right from your phone.",
     "icon": "assets/guild-hq-android-icon.png",
     "screenshots": [
       "assets/guild-hq-android-01-town.webp",
@@ -817,15 +817,16 @@
       "assets/guild-hq-android-05-night.webp",
       "assets/guild-hq-android-02-ember-theme.webp"
     ],
-    "apk": "guild-hq-v0.5.1.apk",
-    "sizeBytes": 59222103,
+    "apk": "guild-hq-v0.5.2.apk",
+    "sizeBytes": 60351622,
     "highlights": [
-      "Explore a richly detailed 3/4 medieval pixel-art town square, Guild Tavern, and Council War Room, with a zoomed-out camera that shows more of the world",
+      "Wander a handcrafted 16-bit medieval town square and gather in a warm, candlelit Guild Tavern, plus the Council War Room, with a zoomed-out camera that shows more of the world",
+      "Meet storybook chibi guildmates with rich, detailed character art, shown as crisp portraits across the roster, chat, and leaderboard",
       "Claim your own room, pick a custom desk theme, and hang a status plaque so teammates know what you are working on",
       "Ride a horse around the village, wave with medieval emotes, and find your way with the parchment mini-map",
       "Check the interactive Notice Board for guild quests and task assignments, scheduled meetings, and announcements",
-      "Switch between 7 anime-inspired themes that restyle the whole app, with custom theme sounds and a themed Guild Leaderboard",
-      "Design your adventurer with expanded customizable avatars, including new hairstyles, headbands, hats, cloaks, collars, and glasses",
+      "Switch between 7 anime-inspired themes that transform the buildings, world lighting, and mood indoors and outdoors, with custom theme sounds and a themed Guild Leaderboard",
+      "Choose your adventurer from 8 curated storybook character looks, each with its own nameplate title and companion pet",
       "Live proximity voice: hear the people standing near your avatar, just like being in the same room",
       "Share your screen with teammates in one tap during huddles and presentations",
       "Real-time team chat across Proximity, Room, Guild, and Direct Message channels",
@@ -842,6 +843,19 @@
       "Real-time Chat"
     ],
     "changelog": [
+      {
+        "version": "0.5.2",
+        "date": "2026-12-21",
+        "notes": [
+          "A handcrafted 16-bit art refresh for the town, cottages, and Guild Tavern HQ, with a warm candlelit tavern interior",
+          "Storybook chibi characters with richer colours and crisp outlines, now shown as matching portraits in the roster, chat, leaderboard, and character creator",
+          "All 7 themes now give the world its own mood lighting indoors and outdoors, from Ember's warm amber glow to Cursed Domain's mystic violet",
+          "Each theme now decorates the Guild Tavern HQ and town cottages in its own style, such as Edo noren curtains and paper lanterns, Ember fire braziers and flame banners, Grand Voyage nautical lanterns, and Hidden Leaf garlands",
+          "A cleaner Guild Tavern HQ front, with the outdoor banner strings removed",
+          "A simpler character creator focused on choosing your character look, name, title, and companion pet",
+          "Smoother chats, focus timer, leaderboard, and roster controls, plus fixes for outdoor proximity voice, screen sharing, and room navigation"
+        ]
+      },
       {
         "version": "0.5.1",
         "date": "2026-12-21",
@@ -1382,7 +1396,7 @@
           '<button class="btn btn-ghost btn-lg" type="button" id="spotlightExplore">' + EYE_ICON + 'Explore Features</button>' +
         '</div>' +
       '</div>' +
-      '<div class="spotlight-strip" aria-label="Guild HQ v0.5.1 screenshots">' +
+      '<div class="spotlight-strip" aria-label="Guild HQ v0.5.2 screenshots">' +
         stripOrder.map((i) => shots[i]).map((src, k) => { const i = stripOrder[k]; return '<button class="phone-shot" type="button" data-spot-shot="' + i + '" aria-label="View screenshot ' + (i + 1) + ': ' + esc(caps[i] || feat.name) + '">' +
             '<img src="' + esc(src) + '" alt="' + esc(caps[i] || (feat.name + " screenshot " + (i + 1))) + '"' + (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + ' />' +
             (caps[i] ? '<span class="phone-shot-cap">' + esc(caps[i]) + '</span>' : '') +
