@@ -849,6 +849,58 @@
 
   const DEFAULT_PROJECTS = [
   {
+    "id": "tallowmere",
+    "name": "TALLOWMERE",
+    "category": "game",
+    "version": "1.0.0",
+    "releaseTag": "v1.0.0",
+    "tagline": "A riddle with the Host. Three candlelit Nights of dark-folklore riddles across the table from a living, animated Host.",
+    "description": "TALLOWMERE is a candlelit dark-folklore riddle game by samandridaku. Sit across a worn oak table from the Host, a living, animated figure who breathes, gestures, and reacts to every answer you give. Over 3 escalating Nights, he poses atmospheric riddles drawn from old folklore while candles burn, an hourglass runs, and a brass bell waits to be rung. Between riddles, the Host steps away and the whispering Caged Prisoner offers cryptic intermissions that may hide more than they reveal. Write your answers in chalk on the wax-sealed slate or speak them aloud, ask for a hint when you are stuck, and keep every clue in your wax-sealed journal. Play carefully, listen closely, and you may uncover the hidden Secret Ending.",
+    "icon": "assets/tallowmere-icon.png",
+    "screenshots": [
+      "assets/tallowmere-03-mobile.webp",
+      "assets/tallowmere-01-title.webp",
+      "assets/tallowmere-02-riddle.webp"
+    ],
+    "apk": "tallowmere-v1.0.0.apk",
+    "sizeBytes": 6286426,
+    "highlights": [
+      "Face a living, animated Host who idles, speaks, gestures, and turns hostile as the Nights grow darker",
+      "Play through 3 escalating Nights of atmospheric dark-folklore riddles at a candlelit table",
+      "Listen to the whispering Caged Prisoner during intermissions when the Host steps away into the shadows",
+      "Answer by writing in chalk on the wax-sealed slate or by speaking your answer aloud",
+      "Use the Hint, Speak, and Journal controls as you work through each riddle",
+      "Collect clues and story scraps in your wax-sealed journal and revisit the Story Gallery",
+      "Search for the hidden Secret Ending",
+      "Plays fully offline on Android 7.0 and newer, in portrait or landscape"
+    ],
+    "tech": [
+      "Android",
+      "Offline"
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "Dec 2026",
+        "notes": [
+          "First Android release: the full 3-Night campaign with the living, animated Host, Caged Prisoner intermissions, wax-sealed journal, chalk and voice answers, and the hidden Secret Ending"
+        ]
+      }
+    ],
+    "sortOrder": -2,
+    "releaseOrder": 20261222,
+    "screenshotCaptions": [
+      "Night I on a phone: the Host poses his riddle above the wax-sealed slate and answer choices",
+      "TALLOWMERE title screen: the Host waits at the candlelit table with the caged prisoner, hourglass, and brass bell",
+      "The Host leans in and gestures as he delivers a riddle"
+    ],
+    "cardChips": [
+      "Dark Folklore",
+      "Living Host",
+      "Riddle Mystery"
+    ]
+  },
+  {
     "id": "dungeon-steed",
     "name": "Dungeon Steed",
     "category": "game",
@@ -1663,7 +1715,7 @@
     const list = allProjects();
     const pick = (id) => list.find((p) => p.id === id);
     const items = [
-      { p: pick("dungeon-steed"), kicker: "Newest release", cls: "warm" },
+      { p: pick("tallowmere"), kicker: "Newest release", cls: "warm" },
       { p: pick("guild-hq-android"), kicker: "Featured", cls: "" },
       { p: pick("vesper"), kicker: "Dev in Progress", cls: "amber" }
     ].filter((x) => x.p);
