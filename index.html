@@ -900,29 +900,32 @@
     ]
   },
   {
-    "id": "loopdy-loop",
-    "name": "LOOPDY-LOOP",
+    "id": "vesper",
+    "name": "VESPER",
     "category": "game",
-    "version": "0.1.0",
+    "version": "0.6.1",
     "releaseTag": "v1.0.0",
     "devStatus": "Dev in Progress",
-    "tagline": "Trust no one. Listen to the light. A gothic isometric horror-puzzle inside a looping stone tower.",
-    "description": "LOOPDY-LOOP is a gothic isometric horror-puzzle by samandridaku set inside a cutaway stone tower suspended in darkness. Guide a lone traveler up through interlinked floors, from the Sunlit Landing to the flooded cistern, the silent archive, and the belfry above. Every floor is home to a monster that speaks, bargains, and sometimes lies, so question what they tell you before you trust it. Trigger your Sixth Sense to send a spectral pulse through the tower and uncover hidden warnings scratched into the walls and tucked inside the dark. Learn from every mistake, see how the floors connect, and find the way to break the loop. This is an early development build, shared so you can explore and try it out while the tower keeps growing.",
-    "icon": "assets/loopdy-loop-icon.png",
+    "tagline": "Trust no one. Listen to the light. A candlelit gothic tower stealth-mystery, beginning on Floor I: The Sunlit Landing.",
+    "description": "VESPER is a candlelit gothic tower stealth-mystery by samandridaku. On Floor I: The Sunlit Landing, guide a lone traveler through six interconnected areas of a towering stone keep, from the sunlit Arrival Hall and its stopped pocket watch to the Silent Chapel, the Upper Gallery, and the secrets hidden behind the walls. Watch for The Mourner and slip past the Pale Wraith by dimming your lantern and hiding in the shadows. Light the sconces, ring the bell three times, and use your Sixth Sense to reveal what the darkness keeps hidden. Gather five story relics, piece together the tower's tale in your Tower Chronicle, and find the way onward. Every floor holds more of the mystery, and the climb is only beginning.",
+    "icon": "assets/vesper-icon.png",
     "screenshots": [
-      "assets/loopdy-loop-01-title.webp",
-      "assets/loopdy-loop-02-dialogue.webp",
-      "assets/loopdy-loop-03-sixth-sense.webp"
+      "assets/vesper-01-title.webp",
+      "assets/vesper-02-arrival-hall.webp",
+      "assets/vesper-03-stopped-watch.webp",
+      "assets/vesper-04-silent-chapel.webp"
     ],
-    "apk": "loopdy-loop-v0.1.0.apk",
-    "sizeBytes": 10933218,
+    "apk": "vesper-v0.6.1-debug.apk",
+    "sizeBytes": 59650134,
     "highlights": [
-      "Explore a hand-painted isometric cutaway tower floor by floor, with tap-to-walk movement on touch screens",
-      "Interlinked floors where choices and clues on one level tie into what waits on the next",
-      "Question the monsters who live on each floor and decide when their words can be trusted",
-      "Sixth Sense: a spectral pulse that reveals hidden warnings and clues across the tower",
-      "A looping mystery to untangle, with a journal to keep track of what you discover",
-      "Early development build: more floors, secrets, and polish are on the way"
+      "Explore six interconnected areas of Floor I: The Sunlit Landing, each a richly lit gothic stage with candlelight, dust, and shadow",
+      "Stealth: dim your lantern, hide in the dark, and slip past the Pale Wraith while watching for The Mourner",
+      "Sixth Sense: send out a spectral pulse that reveals hidden clues, warnings, and secrets",
+      "Inspect five story relics up close, including the pocket watch stopped at 3:15",
+      "Solve the tower's puzzles: light the sconces, open the Choir Grate, ring the bell three times, and uncover the hidden passage",
+      "Keep track of clues, notes, and echoes in the Tower Chronicle journal",
+      "Touch controls with a sculpted brass virtual stick and action buttons, and play fully offline",
+      "Development build: more floors and chapters of the tower are on the way"
     ],
     "tech": [
       "Android",
@@ -930,25 +933,36 @@
     ],
     "changelog": [
       {
+        "version": "0.6.1",
+        "date": "Dec 2026",
+        "notes": [
+          "The game is now called VESPER, a name for the whole tower and every floor to come",
+          "Floor I: The Sunlit Landing rebuilt as six separate full-screen areas with smooth doorway fades",
+          "New close-up inspection cards for all five story relics, including the stopped pocket watch",
+          "Sculpted brass on-screen controls and context actions such as Examine Watch and Pull Bell Rope",
+          "Smoother traveler animations, grounded spirits, flickering sconces, and bell shockwaves"
+        ]
+      },
+      {
         "version": "0.1.0",
         "date": "Dec 2026",
         "notes": [
-          "Early development build for Android: title screen, walkable Floor I Sunlit Landing, monster dialogue, journal, tool belt, and Sixth Sense",
-          "Dev in Progress: perspective, floor interactivity, and Sixth Sense upgrades are planned next"
+          "Early development build for Android: title screen, walkable Floor I Sunlit Landing, Sixth Sense, and journal"
         ]
       }
     ],
     "sortOrder": 0,
     "releaseOrder": 20261222,
     "screenshotCaptions": [
-      "LOOPDY-LOOP title screen",
-      "Questioning The Pale Hollow on Floor I",
-      "Sixth Sense reveals hidden warnings"
+      "VESPER title screen: Floor I, The Sunlit Landing",
+      "The Arrival Hall, where the stopped pocket watch waits on its pedestal",
+      "Inspecting the stopped watch up close with Sixth Sense",
+      "The Silent Chapel, lit by candlelight beneath the bell"
     ],
     "cardChips": [
-      "Isometric Tower",
-      "Lying Monsters",
-      "Sixth Sense"
+      "Gothic Stealth",
+      "Sixth Sense",
+      "Tower Mystery"
     ]
   },
   {
@@ -1651,7 +1665,7 @@
     const items = [
       { p: pick("dungeon-steed"), kicker: "Newest release", cls: "warm" },
       { p: pick("guild-hq-android"), kicker: "Featured", cls: "" },
-      { p: pick("loopdy-loop"), kicker: "Dev in Progress", cls: "amber" }
+      { p: pick("vesper"), kicker: "Dev in Progress", cls: "amber" }
     ].filter((x) => x.p);
     $("#spotlight").innerHTML = items.map(({ p, kicker, cls }) => {
       const shots = p.screenshots || [];
