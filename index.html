@@ -136,6 +136,17 @@
   body.locked { overflow: hidden; }
   button, input, select, textarea { font: inherit; color: inherit; }
   button { cursor: pointer; }
+  html { -webkit-tap-highlight-color: transparent; }
+  *, *::before, *::after { -webkit-tap-highlight-color: transparent; }
+  button, a, [role="button"], [role="tab"], [role="switch"], input, select, textarea, summary, label, .card, .thumb, .stage-img {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button, [role="button"], [role="tab"], [role="switch"], summary, .card, .thumb, .btn, .stage-nav, .lb-nav, .lb-close, .close, .theme-switch {
+    -webkit-user-select: none; user-select: none;
+    -webkit-touch-callout: none;
+  }
+  /* Pointer/touch focus never draws a ring; keyboard focus keeps the accessible outline */
+  :focus:not(:focus-visible) { outline: none; }
   a { color: inherit; }
   img { display: block; max-width: 100%; }
   .wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
@@ -229,11 +240,16 @@
   [data-theme="dark"] .morph .bite { transform: translate(4.5px, -4.5px) scale(1); }
   [data-theme="dark"] .morph .rays { transform: rotate(-70deg) scale(.3); opacity: 0; }
 
-  /* View transition theme reveal */
+  /* Theme reveal: paint splash spreading from the toggle */
+  ::view-transition-group(root) { animation-duration: 0s; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
   ::view-transition-old(root) { z-index: 1; }
   ::view-transition-new(root) { z-index: 2; }
   html.theme-fading, html.theme-fading * { transition: background-color .45s ease, color .45s ease, border-color .45s ease, fill .45s ease, box-shadow .45s ease !important; }
+
+  ::view-transition-new(root) { mask-repeat: no-repeat; -webkit-mask-repeat: no-repeat; mask-position: 0 0; -webkit-mask-position: 0 0; mask-size: 100% 100%; -webkit-mask-size: 100% 100%; }
+  .theme-splash-fx { position: fixed; inset: 0; z-index: 2147483000; pointer-events: none; overflow: hidden; contain: strict; }
+  .theme-splash-fx .sp-fallback-paint { position: absolute; inset: 0; will-change: clip-path; }
 
   /* ---------- Hero ---------- */
   .hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px 40px; align-items: end; padding: 44px 0 30px; }
@@ -511,11 +527,22 @@
 
   .detail-layout { display: grid; grid-template-columns: minmax(0, 330px) minmax(0, 1fr); gap: 26px; }
   .detail-gallery { min-width: 0; }
-  .stage { position: relative; border-radius: 20px; overflow: hidden; border: 1px solid var(--line); background: var(--card-2); aspect-ratio: 9 / 17.5; display: grid; place-items: center; touch-action: pan-y; }
-  .stage.land { aspect-ratio: 16 / 10; }
+  .stage {
+    --stage-max-h: min(58dvh, 620px);
+    position: relative; border-radius: 20px; overflow: hidden; border: 1px solid var(--line); background: var(--card-2);
+    height: var(--stage-max-h); display: flex; align-items: center; justify-content: center; touch-action: pan-y;
+  }
+  .stage.land { height: auto; aspect-ratio: 16 / 10; display: grid; place-items: center; }
   .stage-bg { position: absolute; inset: -15%; background-size: cover; background-position: center; filter: blur(30px) saturate(1.2); opacity: .35; }
-  .stage-img { position: relative; max-width: 100%; max-height: 100%; width: auto; height: 100%; object-fit: contain; cursor: zoom-in; border-radius: 6px; }
-  .stage.land .stage-img { height: auto; width: 100%; }
+  /* Portrait shots: size from the image itself, capped by the stage width and a viewport-based max height,
+     so the whole phone screen (choices, subtitles, buttons) is always visible and never cropped. */
+  .stage-img {
+    position: relative; display: block; flex: none;
+    width: auto; height: auto; max-width: 100%; max-height: var(--stage-max-h);
+    object-fit: contain; cursor: zoom-in; border-radius: 10px;
+    box-shadow: 0 10px 30px -14px rgba(0,0,0,.55);
+  }
+  .stage.land .stage-img { height: auto; width: 100%; max-height: 100%; border-radius: 6px; box-shadow: none; }
   .stage-img.slide-next { animation: slideNext .42s var(--ease-out); }
   .stage-img.slide-prev { animation: slidePrev .42s var(--ease-out); }
   @keyframes slideNext { from { opacity: 0; transform: translateX(28px) scale(.98); } to { opacity: 1; transform: none; } }
@@ -671,8 +698,9 @@
     .sheet-grab { display: block; width: 42px; height: 5px; border-radius: 999px; background: var(--line-strong); margin: -10px auto 14px; }
     .detail-layout { grid-template-columns: 1fr; gap: 18px; }
     .detail-gallery { display: grid; grid-template-columns: minmax(0, 1fr); }
-    .stage { aspect-ratio: auto; height: 380px; }
-    .stage.land { height: auto; aspect-ratio: 16 / 10; }
+    .stage { --stage-max-h: min(64dvh, 600px); height: auto; min-height: 220px; padding: 10px; }
+    .stage.land { min-height: 0; padding: 0; height: auto; aspect-ratio: 16 / 10; }
+    .stage:not(.land) .stage-img { max-height: calc(var(--stage-max-h) - 20px); max-width: calc(100% - 4px); }
     .detail-head { padding-right: 40px; }
     .detail-title { font-size: 27px; }
     .detail-icon { width: 58px; height: 58px; border-radius: 16px; }
@@ -1689,26 +1717,201 @@
   }
   applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light");
 
-  $("#themeBtn").addEventListener("click", (e) => {
-    const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    if (reduceMotion()) { applyTheme(next); return; }
-    if (typeof document.startViewTransition === "function") {
-      const r = $("#themeBtn").getBoundingClientRect();
-      const x = e.clientX || (r.left + r.width / 2);
-      const y = e.clientY || (r.top + r.height / 2);
-      const end = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
-      const vt = document.startViewTransition(() => applyTheme(next));
-      vt.ready.then(() => {
-        document.documentElement.animate(
-          { clipPath: ["circle(0px at " + x + "px " + y + "px)", "circle(" + end + "px at " + x + "px " + y + "px)"] },
-          { duration: 680, easing: "cubic-bezier(.22, 1, .36, 1)", pseudoElement: "::view-transition-new(root)" }
-        );
-      }).catch(() => {});
-    } else {
-      const root = document.documentElement;
-      root.classList.add("theme-fading");
+  /* Paint-splash theme transition.
+     The splash always starts at the toggle's exact centre. With the View Transitions API the new theme
+     is revealed through an organic paint blob used as a mask on the new-theme snapshot, with a soft wet
+     edge and flung droplets, all growing from the toggle centre. Browsers without View Transitions get a
+     fixed splash overlay in the target background colour instead. */
+  const THEME_BG = { light: "#F4F0E8", dark: "#12100E" };
+  const SPLASH_MS = 860;
+  const SPLASH_EASE = "cubic-bezier(.32, .04, .18, 1)";
+  let splashToken = 0;
+  let splashAnims = [];
+  let splashEls = [];
+  let splashTimers = [];
+  let activeVT = null;
+  let maskSupport = null;
+
+  function supportsMask() {
+    if (maskSupport === null) {
+      try {
+        maskSupport = !!(window.CSS && CSS.supports && (CSS.supports("mask-image", "radial-gradient(#000, transparent)") || CSS.supports("-webkit-mask-image", "radial-gradient(#000, transparent)")));
+      } catch (e) { maskSupport = false; }
+    }
+    return maskSupport;
+  }
+  function toggleCenter() {
+    const r = $("#themeBtn").getBoundingClientRect();
+    return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+  }
+  function viewportSize() {
+    return {
+      w: Math.ceil(Math.max(innerWidth, document.documentElement.clientWidth || 0)),
+      h: Math.ceil(Math.max(innerHeight, document.documentElement.clientHeight || 0))
+    };
+  }
+  function splashRadius(x, y) {
+    const v = viewportSize();
+    return Math.hypot(Math.max(x, v.w - x), Math.max(y, v.h - y));
+  }
+  // Closed organic outline around (cx, cy), radius r, with soft lobes rotated by rot.
+  function blobD(cx, cy, r, rot, amp) {
+    const n = 56, pts = [];
+    for (let i = 0; i < n; i++) {
+      const a = (i / n) * Math.PI * 2;
+      const k = 0.5 + 0.5 * (0.60 * Math.sin(3 * a + rot) + 0.28 * Math.sin(5 * a - rot * 1.6 + .8) + 0.12 * Math.sin(8 * a + rot * .5));
+      const rr = r * (1 - amp + amp * k * 1.3);
+      pts.push([cx + rr * Math.cos(a), cy + rr * Math.sin(a)]);
+    }
+    let d = "";
+    for (let i = 0; i < n; i++) {
+      const p = pts[i], q = pts[(i + 1) % n];
+      const mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2;
+      if (i === 0) {
+        const pp = pts[n - 1];
+        d += "M" + ((pp[0] + p[0]) / 2).toFixed(1) + " " + ((pp[1] + p[1]) / 2).toFixed(1);
+      }
+      d += "Q" + p[0].toFixed(1) + " " + p[1].toFixed(1) + " " + mx.toFixed(1) + " " + my.toFixed(1);
+    }
+    return d + "Z";
+  }
+  function circleD(cx, cy, r) {
+    const a = r.toFixed(1), two = (2 * r).toFixed(1);
+    return "M" + (cx - r).toFixed(1) + " " + cy.toFixed(1) + "a" + a + " " + a + " 0 1 1 " + two + " 0a" + a + " " + a + " 0 1 1 -" + two + " 0Z";
+  }
+  // Blob dips to ~0.78 R at its shallowest, so R = end / 0.74 guarantees the corners are covered.
+  function splashSpec(x, y, end, seed) {
+    const R = end / 0.74;
+    const rot = seed * Math.PI * 2;
+    const small = Math.min(innerWidth, innerHeight);
+    const drops = [];
+    for (let i = 0; i < 8; i++) {
+      const ang = rot + (i / 8) * Math.PI * 2 + (((i * 37) % 11) / 11 - .5) * .55;
+      const dist = Math.min(R * 0.9, small * (0.26 + ((i * 53) % 17) / 17 * 0.34));
+      drops.push({ ang: ang, dist: dist, size: 6 + ((i * 29) % 11) });
+    }
+    return { R: R, rot: rot, drops: drops, x: x, y: y };
+  }
+  function dropsAt(spec, t) {
+    let d = "";
+    spec.drops.forEach((dr, i) => {
+      const life = Math.max(0, Math.min(1, (t - i * 0.02) / 0.62));
+      if (life <= 0 || life >= 1) return;
+      const travel = 1 - Math.pow(1 - life, 2.2);
+      const cx = spec.x + Math.cos(dr.ang) * dr.dist * travel;
+      const cy = spec.y + Math.sin(dr.ang) * dr.dist * travel;
+      const rad = dr.size * Math.sin(life * Math.PI);
+      if (rad < .4) return;
+      d += circleD(cx, cy, rad);
+    });
+    return d;
+  }
+  function svgUrl(w, h, body) {
+    const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '">' + body + '</svg>';
+    return 'url("data:image/svg+xml,' + encodeURIComponent(svg) + '")';
+  }
+  function splashShape(spec, p) {
+    const rb = Math.max(0.5, spec.R * p * (p >= .96 ? 1.3 : 1));
+    const amp = p >= .96 ? .02 : .22 * (1 - p * .5);
+    const rot = spec.rot + p * 1.1;
+    return {
+      rb: rb,
+      blob: blobD(spec.x, spec.y, rb, rot, amp),
+      halo: blobD(spec.x, spec.y, rb * 1.06 + 8, rot + .3, amp),
+      drops: p < .72 ? dropsAt(spec, p / .72) : ""
+    };
+  }
+  const SPLASH_FRAMES = 16;
+  function maskFrames(spec) {
+    const v = viewportSize();
+    const frames = [];
+    for (let f = 0; f <= SPLASH_FRAMES; f++) {
+      const s = splashShape(spec, f / SPLASH_FRAMES);
+      const body = '<path d="' + s.halo + s.drops + '" fill="#000" fill-opacity=".35"/>' + '<path d="' + s.blob + s.drops + '" fill="#000"/>';
+      const m = svgUrl(v.w, v.h, body);
+      frames.push({ maskImage: m, webkitMaskImage: m });
+    }
+    return frames;
+  }
+  function clipFrames(spec) {
+    const frames = [];
+    for (let f = 0; f <= SPLASH_FRAMES; f++) {
+      const s = splashShape(spec, f / SPLASH_FRAMES);
+      frames.push({ clipPath: "path('" + s.blob + s.drops + "')" });
+    }
+    return frames;
+  }
+  function clearSplash() {
+    splashTimers.forEach((t) => clearTimeout(t));
+    splashTimers = [];
+    splashAnims.forEach((a) => { try { a.cancel(); } catch (e) {} });
+    splashAnims = [];
+    splashEls.forEach((el) => el.remove());
+    splashEls = [];
+    const root = document.documentElement;
+  }
+  function runFallback(spec, next, token) {
+    const fx = document.createElement("div");
+    fx.className = "theme-splash-fx";
+    fx.setAttribute("aria-hidden", "true");
+    const paint = document.createElement("span");
+    paint.className = "sp-fallback-paint";
+    paint.style.background = THEME_BG[next];
+    fx.appendChild(paint);
+    document.body.appendChild(fx);
+    splashEls.push(fx);
+    splashAnims.push(paint.animate(clipFrames(spec), { duration: SPLASH_MS, easing: SPLASH_EASE, fill: "both" }));
+    splashTimers.push(setTimeout(() => {
+      if (token !== splashToken) return;
       applyTheme(next);
-      setTimeout(() => root.classList.remove("theme-fading"), 500);
+      const fade = fx.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 240, easing: "ease-out", fill: "forwards" });
+      splashAnims.push(fade);
+      fade.finished.catch(() => {}).then(() => { if (token === splashToken) clearSplash(); });
+    }, SPLASH_MS));
+    splashTimers.push(setTimeout(() => { if (token === splashToken) { applyTheme(next); clearSplash(); } }, SPLASH_MS + 900));
+  }
+
+  $("#themeBtn").addEventListener("click", () => {
+    const root = document.documentElement;
+    const prev = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+    const next = prev === "dark" ? "light" : "dark";
+    const token = ++splashToken;
+
+    // Rapid re-toggle: drop whatever is in flight so the page never gets stuck mid-transition.
+    if (activeVT && typeof activeVT.skipTransition === "function") { try { activeVT.skipTransition(); } catch (e) {} }
+    activeVT = null;
+    clearSplash();
+
+    if (reduceMotion()) { applyTheme(next); return; }
+
+    const c = toggleCenter();
+    const spec = splashSpec(c.x, c.y, splashRadius(c.x, c.y), Math.random());
+
+    if (typeof document.startViewTransition === "function") {
+      let vt;
+      try {
+        vt = document.startViewTransition(() => applyTheme(token === splashToken ? next : (root.getAttribute("data-theme") === "dark" ? "dark" : "light")));
+      } catch (e) {
+        clearSplash();
+        runFallback(spec, next, token);
+        return;
+      }
+      activeVT = vt;
+      vt.ready.then(() => {
+        if (token !== splashToken) return;
+        const opts = { duration: SPLASH_MS, easing: SPLASH_EASE, pseudoElement: "::view-transition-new(root)", fill: "both" };
+        const anim = supportsMask()
+          ? root.animate(maskFrames(spec), opts)
+          : root.animate(clipFrames(spec), opts);
+        splashAnims.push(anim);
+      }).catch(() => {});
+      vt.finished.catch(() => {}).then(() => {
+        if (token !== splashToken) return;
+        activeVT = null;
+        clearSplash();
+      });
+    } else {
+      runFallback(spec, next, token);
     }
   });
 
