@@ -1,84 +1,21 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 13,
-  "generatedAt": "2026-12-29T17:56:46Z",
-  "expiresAt": "2026-12-29T18:16:46Z",
+  "version": 14,
+  "generatedAt": "2026-12-29T18:17:32Z",
+  "expiresAt": "2026-12-29T18:37:32Z",
   "refreshIntervalMinutes": 20,
   "source": {
     "kind": "x_harvest",
-    "harvestedAt": "2026-12-29T17:54:01Z",
-    "postsConsidered": 224,
-    "postsUsed": 24
+    "harvestedAt": "2026-12-29T18:15:17.123Z",
+    "postsConsidered": 200,
+    "postsUsed": 22
   },
   "modes": [
     {
       "id": "shitpost",
       "label": "Shitposting",
       "posts": [
-        {
-          "id": "sp_iced_coffee",
-          "text": "pov: everyone in the group chat is panicking and i am just sipping my iced coffee",
-          "pattern": "pov: everyone in the [A] is [B] and i am just [C]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "group chat",
-                "family chat",
-                "office chat",
-                "class group",
-                "cousins chat"
-              ],
-              "scores": [
-                70,
-                67,
-                64,
-                61,
-                58
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "panicking",
-                "spiraling",
-                "arguing",
-                "refreshing",
-                "overthinking"
-              ],
-              "scores": [
-                70,
-                67,
-                64,
-                61,
-                58
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "sipping my iced coffee",
-                "eating a snack",
-                "minding my business",
-                "watching quietly",
-                "finishing my tea"
-              ],
-              "scores": [
-                70,
-                67,
-                64,
-                61,
-                58
-              ]
-            }
-          ],
-          "score": 70,
-          "intent": {
-            "unbothered": 3,
-            "laughing": 2
-          }
-        },
         {
           "id": "sp_not_me_fridge",
           "text": "not me opening the fridge again just to negotiate with leftovers",
@@ -149,68 +86,6 @@
           }
         },
         {
-          "id": "sp_hotel_links",
-          "text": "the person who sends seventeen hotel links to the group chat deserves a vacation",
-          "pattern": "the person who sends [A] hotel links to the [B] deserves a [C]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "seventeen",
-                "twelve",
-                "nine",
-                "twenty",
-                "five"
-              ],
-              "scores": [
-                62,
-                58,
-                54,
-                50,
-                46
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "group chat",
-                "family chat",
-                "work chat",
-                "cousins chat"
-              ],
-              "scores": [
-                62,
-                58,
-                54,
-                50
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "vacation",
-                "medal",
-                "nap",
-                "quiet weekend",
-                "trophy"
-              ],
-              "scores": [
-                62,
-                58,
-                54,
-                50,
-                46
-              ]
-            }
-          ],
-          "score": 62,
-          "intent": {
-            "laughing": 3,
-            "judgmental": 2,
-            "unbothered": 1
-          }
-        },
-        {
           "id": "sp_calm_midnight",
           "text": "the group chat told me to calm down and it has never met me after midnight",
           "pattern": "the [A] told me to [B] and it has never met me after [C]",
@@ -266,64 +141,6 @@
             "unhinged": 2,
             "laughing": 3,
             "unbothered": 1
-          }
-        },
-        {
-          "id": "sp_screenshot",
-          "text": "whoever screenshots the group chat and sends it back is the real villain",
-          "pattern": "whoever [A] the group chat and [B] it back is the real [C]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "screenshots",
-                "copies",
-                "saves",
-                "quotes"
-              ],
-              "scores": [
-                55,
-                51,
-                47,
-                43
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "sends",
-                "posts",
-                "forwards",
-                "reads"
-              ],
-              "scores": [
-                55,
-                51,
-                47,
-                43
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "villain",
-                "menace",
-                "detective",
-                "problem"
-              ],
-              "scores": [
-                55,
-                51,
-                47,
-                43
-              ]
-            }
-          ],
-          "score": 55,
-          "intent": {
-            "judgmental": 2,
-            "laughing": 2,
-            "shocking": 1
           }
         },
         {
@@ -478,70 +295,6 @@
             "laughing": 2,
             "cringe": 1,
             "unbothered": 1
-          }
-        },
-        {
-          "id": "sp_laundry_chair",
-          "text": "me pretending the laundry pile is just a chair with opinions",
-          "pattern": "me pretending the [A] is just a [B] with [C]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "laundry pile",
-                "dish pile",
-                "email pile",
-                "charger pile",
-                "snack pile"
-              ],
-              "scores": [
-                66,
-                58,
-                56,
-                54,
-                52
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "chair",
-                "shelf",
-                "roommate",
-                "guest",
-                "sculpture"
-              ],
-              "scores": [
-                66,
-                58,
-                56,
-                54,
-                52
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "opinions",
-                "attitude",
-                "standards",
-                "feelings",
-                "a schedule"
-              ],
-              "scores": [
-                66,
-                58,
-                56,
-                54,
-                52
-              ]
-            }
-          ],
-          "score": 66,
-          "intent": {
-            "laughing": 2,
-            "unhinged": 2,
-            "wholesomeChaos": 1
           }
         },
         {
@@ -1000,6 +753,226 @@
             "cringe": 1,
             "unbothered": 2
           }
+        },
+        {
+          "id": "sp_audacity_alarm",
+          "text": "the audacity of my alarm ringing before i even open my eyes",
+          "pattern": "the audacity of [A] [B] before i even [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "my alarm",
+                "the doorbell",
+                "the group chat",
+                "my cousin",
+                "the kettle"
+              ],
+              "scores": [
+                68,
+                65,
+                62,
+                59,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "ringing",
+                "buzzing",
+                "pinging",
+                "arriving",
+                "showing up"
+              ],
+              "scores": [
+                68,
+                65,
+                62,
+                59,
+                56
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "open my eyes",
+                "leave the bed",
+                "find my socks",
+                "finish my dream",
+                "sit up"
+              ],
+              "scores": [
+                68,
+                65,
+                62,
+                59,
+                56
+              ]
+            }
+          ],
+          "score": 68,
+          "intent": {
+            "laughing": 2,
+            "judgmental": 2,
+            "unhinged": 1
+          }
+        },
+        {
+          "id": "sp_plot_twist_rice",
+          "text": "plot twist: the leftover rice was the best part of dinner",
+          "pattern": "plot twist: the [A] was the best part of [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "leftover rice",
+                "cold fries",
+                "last samosa",
+                "quiet ending",
+                "wrong order"
+              ],
+              "scores": [
+                66,
+                63,
+                60,
+                57,
+                54
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "dinner",
+                "the day",
+                "the movie",
+                "the plan",
+                "lunch"
+              ],
+              "scores": [
+                66,
+                63,
+                60,
+                57,
+                54
+              ]
+            }
+          ],
+          "score": 66,
+          "intent": {
+            "laughing": 2,
+            "wholesomeChaos": 2
+          }
+        },
+        {
+          "id": "sp_roman_snack",
+          "text": "my roman empire is the snack i forgot in my bag",
+          "pattern": "my roman empire is the [A] i [B] in my [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "snack",
+                "receipt",
+                "charger",
+                "bookmark",
+                "spoon"
+              ],
+              "scores": [
+                74,
+                71,
+                68,
+                65,
+                62
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "forgot",
+                "lost",
+                "hid",
+                "left",
+                "found"
+              ],
+              "scores": [
+                74,
+                71,
+                68,
+                65,
+                62
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "bag",
+                "drawer",
+                "pocket",
+                "backpack",
+                "lunchbox"
+              ],
+              "scores": [
+                74,
+                71,
+                68,
+                65,
+                62
+              ]
+            }
+          ],
+          "score": 74,
+          "intent": {
+            "laughing": 2,
+            "cringe": 1,
+            "unbothered": 1
+          }
+        },
+        {
+          "id": "sp_unpopular_plans",
+          "text": "unpopular opinion: cancelling plans is a perfectly valid hobby",
+          "pattern": "unpopular opinion: [A] is a perfectly valid [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "cancelling plans",
+                "napping at noon",
+                "reheating coffee",
+                "staying home",
+                "skipping the party"
+              ],
+              "scores": [
+                64,
+                61,
+                58,
+                55,
+                52
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "hobby",
+                "plan",
+                "personality",
+                "weekend",
+                "lifestyle"
+              ],
+              "scores": [
+                64,
+                61,
+                58,
+                55,
+                52
+              ]
+            }
+          ],
+          "score": 64,
+          "intent": {
+            "unbothered": 3,
+            "laughing": 2
+          }
         }
       ],
       "reactions": [
@@ -1025,7 +998,7 @@
             "impressions": 1051
           },
           "score": 87,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2137791621060264145",
@@ -1049,7 +1022,7 @@
             "impressions": 1517
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136447393851666811",
@@ -1073,7 +1046,7 @@
             "unbothered": 3,
             "wholesomeChaos": 1
           },
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2135395467098021935",
@@ -1097,7 +1070,7 @@
             "impressions": 840897
           },
           "score": 100,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2135350336374088151",
@@ -1121,7 +1094,7 @@
             "impressions": 7862
           },
           "score": 88,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136461744021418338",
@@ -1145,7 +1118,7 @@
             "impressions": 11738
           },
           "score": 94,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136427151742394542",
@@ -1170,7 +1143,7 @@
             "impressions": 29283
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2135540357928567085",
@@ -1194,7 +1167,7 @@
             "impressions": 3065
           },
           "score": 84,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136285794536943853",
@@ -1219,7 +1192,7 @@
             "impressions": 275036
           },
           "score": 98,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2018442346564649363",
@@ -1243,7 +1216,7 @@
             "impressions": 1055
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2121850299799523831",
@@ -1267,7 +1240,7 @@
             "impressions": 3423
           },
           "score": 93,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136909819403792615",
@@ -1291,7 +1264,7 @@
             "impressions": 565
           },
           "score": 78,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2137237501961998548",
@@ -1315,7 +1288,7 @@
             "impressions": 418
           },
           "score": 74,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2062161319349141990",
@@ -1340,7 +1313,7 @@
             "impressions": 22247
           },
           "score": 92,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2027532337135632750",
@@ -1364,7 +1337,7 @@
             "impressions": 438
           },
           "score": 77,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136607242312880574",
@@ -1389,7 +1362,7 @@
             "impressions": 24646
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2135826438456824172",
@@ -1413,7 +1386,7 @@
             "impressions": 555
           },
           "score": 48,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136159036068229385",
@@ -1438,7 +1411,7 @@
             "impressions": 1944
           },
           "score": 72,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         }
       ]
     },
@@ -1446,135 +1419,6 @@
       "id": "movies",
       "label": "Movie & TV",
       "posts": [
-        {
-          "id": "mv_littlefriend",
-          "text": "say hello to my little friend",
-          "pattern": "say hello to my [A] [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "little",
-                "tiny",
-                "favorite",
-                "oldest",
-                "quiet"
-              ],
-              "scores": [
-                70,
-                67,
-                64,
-                61,
-                58
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "friend",
-                "buddy",
-                "snack",
-                "problem",
-                "plant"
-              ],
-              "scores": [
-                70,
-                67,
-                64,
-                61,
-                58
-              ]
-            }
-          ],
-          "score": 73,
-          "intent": {
-            "cursed": 0,
-            "unhinged": 0,
-            "wholesomeChaos": 0,
-            "judgmental": 0,
-            "shocking": 1,
-            "laughing": 2,
-            "cringe": 0,
-            "unbothered": 1
-          },
-          "credit": {
-            "title": "Scarface",
-            "year": 1983
-          }
-        },
-        {
-          "id": "mv_roads",
-          "text": "roads? where we're going, we don't need roads",
-          "pattern": "[A]? where we're [B], we don't need [C]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "roads",
-                "plans",
-                "maps",
-                "rules",
-                "alarms"
-              ],
-              "scores": [
-                70,
-                67,
-                64,
-                61,
-                58
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "going",
-                "headed",
-                "driving",
-                "flying",
-                "walking"
-              ],
-              "scores": [
-                70,
-                67,
-                64,
-                61,
-                58
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "roads",
-                "plans",
-                "maps",
-                "rules",
-                "alarms"
-              ],
-              "scores": [
-                70,
-                67,
-                64,
-                61,
-                58
-              ]
-            }
-          ],
-          "score": 77,
-          "intent": {
-            "cursed": 0,
-            "unhinged": 1,
-            "wholesomeChaos": 0,
-            "judgmental": 0,
-            "shocking": 0,
-            "laughing": 2,
-            "cringe": 0,
-            "unbothered": 1
-          },
-          "credit": {
-            "title": "Back to the Future",
-            "year": 1985
-          }
-        },
         {
           "id": "mv_force",
           "text": "may the force be with you",
@@ -1744,70 +1588,6 @@
           }
         },
         {
-          "id": "mv_speed",
-          "text": "i feel the need, the need for speed",
-          "pattern": "i feel the [A], the [B] for [C]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "need",
-                "urge",
-                "itch",
-                "call"
-              ],
-              "scores": [
-                68,
-                64,
-                60,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "need",
-                "urge",
-                "wish",
-                "hunger"
-              ],
-              "scores": [
-                68,
-                64,
-                60,
-                56
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "speed",
-                "snacks",
-                "chai",
-                "sleep",
-                "chaos"
-              ],
-              "scores": [
-                68,
-                64,
-                60,
-                56,
-                52
-              ]
-            }
-          ],
-          "score": 68,
-          "intent": {
-            "unhinged": 2,
-            "laughing": 2,
-            "wholesomeChaos": 1
-          },
-          "credit": {
-            "title": "Top Gun",
-            "year": 1986
-          }
-        },
-        {
           "id": "mv_harrymetsally",
           "text": "i'll have what she's having",
           "pattern": "i'll have what [A] [B]",
@@ -1853,57 +1633,6 @@
           "credit": {
             "title": "When Harry Met Sally",
             "year": 1989
-          }
-        },
-        {
-          "id": "mv_snakeboot",
-          "text": "there's a snake in my boot!",
-          "pattern": "there's a [A] in my [B]!",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "snake",
-                "spider",
-                "sock",
-                "snack",
-                "receipt"
-              ],
-              "scores": [
-                74,
-                66,
-                64,
-                62,
-                60
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "boot",
-                "shoe",
-                "bag",
-                "pocket",
-                "lunchbox"
-              ],
-              "scores": [
-                74,
-                66,
-                64,
-                62,
-                60
-              ]
-            }
-          ],
-          "score": 74,
-          "intent": {
-            "laughing": 2,
-            "shocking": 1,
-            "wholesomeChaos": 1
-          },
-          "credit": {
-            "title": "Toy Story",
-            "year": 1995
           }
         },
         {
@@ -2413,6 +2142,224 @@
             "title": "The Lord of the Rings: The Fellowship of the Ring",
             "year": 2001
           }
+        },
+        {
+          "id": "mv_casablanca",
+          "text": "here's looking at you, kid",
+          "pattern": "here's looking at [A], [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "you",
+                "me",
+                "us",
+                "them",
+                "the snacks"
+              ],
+              "scores": [
+                84,
+                81,
+                78,
+                75,
+                72
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "kid",
+                "pal",
+                "buddy",
+                "friend",
+                "champ"
+              ],
+              "scores": [
+                84,
+                81,
+                78,
+                75,
+                72
+              ]
+            }
+          ],
+          "score": 84,
+          "intent": {
+            "wholesomeChaos": 2,
+            "laughing": 1,
+            "unbothered": 1
+          },
+          "credit": {
+            "title": "Casablanca",
+            "year": 1942
+          }
+        },
+        {
+          "id": "mv_jaws",
+          "text": "you're gonna need a bigger boat",
+          "pattern": "[A] gonna need a [B] [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "you're",
+                "we're",
+                "i'm",
+                "they're"
+              ],
+              "scores": [
+                86,
+                83,
+                80,
+                77
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "bigger",
+                "larger",
+                "smaller",
+                "wider"
+              ],
+              "scores": [
+                86,
+                83,
+                80,
+                77
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "boat",
+                "snack",
+                "nap",
+                "plan",
+                "mug"
+              ],
+              "scores": [
+                86,
+                83,
+                80,
+                77,
+                74
+              ]
+            }
+          ],
+          "score": 86,
+          "intent": {
+            "shocking": 2,
+            "laughing": 2
+          },
+          "credit": {
+            "title": "Jaws",
+            "year": 1975
+          }
+        },
+        {
+          "id": "mv_babycorner",
+          "text": "nobody puts baby in a corner",
+          "pattern": "nobody puts [A] in a [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "baby",
+                "me",
+                "the snacks",
+                "my cousin",
+                "the cat"
+              ],
+              "scores": [
+                82,
+                79,
+                76,
+                73,
+                70
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "corner",
+                "timeout",
+                "meeting",
+                "group chat",
+                "queue"
+              ],
+              "scores": [
+                82,
+                79,
+                76,
+                73,
+                70
+              ]
+            }
+          ],
+          "score": 82,
+          "intent": {
+            "judgmental": 2,
+            "laughing": 2,
+            "unhinged": 1
+          },
+          "credit": {
+            "title": "Dirty Dancing",
+            "year": 1987
+          }
+        },
+        {
+          "id": "mv_terminator84",
+          "text": "i'll be back",
+          "pattern": "[A]'ll be [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "i",
+                "we",
+                "you",
+                "they",
+                "she"
+              ],
+              "scores": [
+                88,
+                85,
+                82,
+                79,
+                76
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "back",
+                "ready",
+                "late",
+                "fine",
+                "there",
+                "home"
+              ],
+              "scores": [
+                88,
+                85,
+                82,
+                79,
+                76,
+                73
+              ]
+            }
+          ],
+          "score": 88,
+          "intent": {
+            "unbothered": 2,
+            "shocking": 1,
+            "laughing": 1
+          },
+          "credit": {
+            "title": "The Terminator",
+            "year": 1984
+          }
         }
       ],
       "reactions": [
@@ -2438,7 +2385,7 @@
             "impressions": 1051
           },
           "score": 87,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2137791621060264145",
@@ -2462,7 +2409,7 @@
             "impressions": 1517
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136447393851666811",
@@ -2486,7 +2433,7 @@
             "unbothered": 3,
             "wholesomeChaos": 1
           },
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2135395467098021935",
@@ -2510,7 +2457,7 @@
             "impressions": 840897
           },
           "score": 100,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2135350336374088151",
@@ -2534,7 +2481,7 @@
             "impressions": 7862
           },
           "score": 88,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136461744021418338",
@@ -2558,7 +2505,7 @@
             "impressions": 11738
           },
           "score": 94,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136427151742394542",
@@ -2583,7 +2530,7 @@
             "impressions": 29283
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2135540357928567085",
@@ -2607,7 +2554,7 @@
             "impressions": 3065
           },
           "score": 84,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136285794536943853",
@@ -2632,7 +2579,7 @@
             "impressions": 275036
           },
           "score": 98,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2018442346564649363",
@@ -2656,7 +2603,7 @@
             "impressions": 1055
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2121850299799523831",
@@ -2680,7 +2627,7 @@
             "impressions": 3423
           },
           "score": 93,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136909819403792615",
@@ -2704,7 +2651,7 @@
             "impressions": 565
           },
           "score": 78,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2137237501961998548",
@@ -2728,7 +2675,7 @@
             "impressions": 418
           },
           "score": 74,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2062161319349141990",
@@ -2753,7 +2700,7 @@
             "impressions": 22247
           },
           "score": 92,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2027532337135632750",
@@ -2777,7 +2724,7 @@
             "impressions": 438
           },
           "score": 77,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136607242312880574",
@@ -2802,7 +2749,7 @@
             "impressions": 24646
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2135826438456824172",
@@ -2826,7 +2773,7 @@
             "impressions": 555
           },
           "score": 48,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136159036068229385",
@@ -2851,7 +2798,7 @@
             "impressions": 1944
           },
           "score": 72,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         }
       ]
     },
@@ -2859,133 +2806,6 @@
       "id": "desi",
       "label": "Desi Trends",
       "posts": [
-        {
-          "id": "ds_plate_road",
-          "text": "dawat ending and someone still packing a plate for the road",
-          "pattern": "[A] ending and someone still packing a [B] for the [C]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "dawat",
-                "dinner",
-                "lunch",
-                "shaadi",
-                "the gathering"
-              ],
-              "scores": [
-                70,
-                67,
-                64,
-                61,
-                58
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "plate",
-                "box",
-                "parcel",
-                "snack",
-                "foil pack"
-              ],
-              "scores": [
-                70,
-                67,
-                64,
-                61,
-                58
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "road",
-                "ride",
-                "way home",
-                "drive",
-                "trip"
-              ],
-              "scores": [
-                70,
-                67,
-                64,
-                61,
-                58
-              ]
-            }
-          ],
-          "score": 56,
-          "intent": {
-            "cursed": 0,
-            "unhinged": 0,
-            "wholesomeChaos": 2,
-            "judgmental": 0,
-            "shocking": 0,
-            "laughing": 2,
-            "cringe": 0,
-            "unbothered": 1
-          }
-        },
-        {
-          "id": "ds_breath_fog",
-          "text": "islamabad fog so thick that i can see my breath and still miss the gate",
-          "pattern": "[A] fog so thick that i can see my [B] and still miss the [C]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "islamabad",
-                "lahore",
-                "rawalpindi",
-                "murree"
-              ],
-              "scores": [
-                66,
-                62,
-                58,
-                54
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "breath",
-                "hand",
-                "shoes",
-                "feet"
-              ],
-              "scores": [
-                66,
-                62,
-                58,
-                54
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "gate",
-                "door",
-                "rickshaw",
-                "turn"
-              ],
-              "scores": [
-                66,
-                62,
-                58,
-                54
-              ]
-            }
-          ],
-          "score": 66,
-          "intent": {
-            "laughing": 2,
-            "wholesomeChaos": 2,
-            "unbothered": 1
-          }
-        },
         {
           "id": "ds_hann_ji",
           "text": "replying hann ji to a rishta auntie and suddenly hearing about her son",
@@ -3099,64 +2919,6 @@
           "intent": {
             "laughing": 3,
             "cringe": 1,
-            "wholesomeChaos": 1
-          }
-        },
-        {
-          "id": "ds_shawl_sun",
-          "text": "not me wrapping the shawl tighter because the winter sun is only pretending",
-          "pattern": "not me wrapping the [A] tighter because the winter [B] is only [C]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "shawl",
-                "razai",
-                "dupatta",
-                "muffler"
-              ],
-              "scores": [
-                61,
-                57,
-                53,
-                49
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "sun",
-                "breeze",
-                "light",
-                "afternoon"
-              ],
-              "scores": [
-                61,
-                57,
-                53,
-                49
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "pretending",
-                "visiting",
-                "teasing",
-                "passing"
-              ],
-              "scores": [
-                61,
-                57,
-                53,
-                49
-              ]
-            }
-          ],
-          "score": 61,
-          "intent": {
-            "laughing": 2,
-            "unbothered": 2,
             "wholesomeChaos": 1
           }
         },
@@ -3347,69 +3109,6 @@
           "intent": {
             "laughing": 2,
             "wholesomeChaos": 2
-          }
-        },
-        {
-          "id": "ds_cities_fog",
-          "text": "lahore and karachi debating winter while islamabad is already lost in the fog",
-          "pattern": "[A] and [B] debating winter while [C] is already lost in the fog",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "lahore",
-                "multan",
-                "peshawar",
-                "faisalabad",
-                "sialkot"
-              ],
-              "scores": [
-                73,
-                65,
-                63,
-                61,
-                59
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "karachi",
-                "hyderabad",
-                "sukkur",
-                "thatta",
-                "gwadar"
-              ],
-              "scores": [
-                73,
-                65,
-                63,
-                61,
-                59
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "islamabad",
-                "murree",
-                "rawalpindi",
-                "nathia gali",
-                "abbottabad"
-              ],
-              "scores": [
-                73,
-                65,
-                63,
-                61,
-                59
-              ]
-            }
-          ],
-          "score": 73,
-          "intent": {
-            "laughing": 2,
-            "wholesomeChaos": 1
           }
         },
         {
@@ -3897,6 +3596,258 @@
             "wholesomeChaos": 2,
             "judgmental": 1
           }
+        },
+        {
+          "id": "ds_dekhte_hain",
+          "text": "abbu ka dekhte hain usually means nahi, and ammi already knows",
+          "pattern": "abbu ka [A] usually means [B], and ammi already [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "dekhte hain",
+                "baad mein",
+                "kal dekhte hain",
+                "soch kar batate hain"
+              ],
+              "scores": [
+                70,
+                67,
+                64,
+                61
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "nahi",
+                "not today",
+                "maybe never",
+                "a polite no",
+                "kal bhi nahi"
+              ],
+              "scores": [
+                70,
+                67,
+                64,
+                61,
+                58
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "knows",
+                "guessed",
+                "smiled",
+                "moved on",
+                "understood"
+              ],
+              "scores": [
+                70,
+                67,
+                64,
+                61,
+                58
+              ]
+            }
+          ],
+          "score": 70,
+          "intent": {
+            "laughing": 3,
+            "judgmental": 1,
+            "wholesomeChaos": 1
+          }
+        },
+        {
+          "id": "ds_hostel_home",
+          "text": "coming home from the hostel and ghar walay suddenly look rich because they eat three times",
+          "pattern": "coming home from [A] and [B] suddenly look [C] because they eat three times",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "the hostel",
+                "a trip",
+                "campus",
+                "the office",
+                "a long shift"
+              ],
+              "scores": [
+                68,
+                65,
+                62,
+                59,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "ghar walay",
+                "the cousins",
+                "my siblings",
+                "the family",
+                "the neighbors"
+              ],
+              "scores": [
+                68,
+                65,
+                62,
+                59,
+                56
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "rich",
+                "fancy",
+                "generous",
+                "well fed",
+                "settled"
+              ],
+              "scores": [
+                68,
+                65,
+                62,
+                59,
+                56
+              ]
+            }
+          ],
+          "score": 68,
+          "intent": {
+            "laughing": 3,
+            "wholesomeChaos": 1
+          }
+        },
+        {
+          "id": "ds_karachi_morning",
+          "text": "karachi ki sardi aur dhund wali subah means alarm band, kambal on, and chai lazmi",
+          "pattern": "karachi ki [A] wali subah means alarm band, [B] on, and [C] lazmi",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "sardi aur dhund",
+                "fog aur thand",
+                "winter aur dhund",
+                "thand aur sardi",
+                "dhund aur sardi"
+              ],
+              "scores": [
+                62,
+                59,
+                56,
+                53,
+                50
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "kambal",
+                "razai",
+                "shawl",
+                "heater",
+                "quilt"
+              ],
+              "scores": [
+                62,
+                59,
+                56,
+                53,
+                50
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "chai",
+                "doodh patti",
+                "kahwa",
+                "paratha",
+                "anda"
+              ],
+              "scores": [
+                62,
+                59,
+                56,
+                53,
+                50
+              ]
+            }
+          ],
+          "score": 62,
+          "intent": {
+            "wholesomeChaos": 2,
+            "laughing": 2,
+            "unbothered": 1
+          }
+        },
+        {
+          "id": "ds_newyear_abbu",
+          "text": "the new year night plan is staying awake till twelve, and abbu is asleep by eleven forty",
+          "pattern": "the [A] plan is staying awake till [B], and abbu is asleep by [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "new year night",
+                "december night",
+                "sunday night",
+                "shaadi night",
+                "winter night"
+              ],
+              "scores": [
+                66,
+                63,
+                60,
+                57,
+                54
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "twelve",
+                "midnight",
+                "sunrise",
+                "one",
+                "twelve thirty"
+              ],
+              "scores": [
+                66,
+                63,
+                60,
+                57,
+                54
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "eleven forty",
+                "ten",
+                "dinner",
+                "eleven",
+                "eleven thirty"
+              ],
+              "scores": [
+                66,
+                63,
+                60,
+                57,
+                54
+              ]
+            }
+          ],
+          "score": 66,
+          "intent": {
+            "laughing": 3,
+            "wholesomeChaos": 2
+          }
         }
       ],
       "reactions": [
@@ -3922,7 +3873,7 @@
             "impressions": 1051
           },
           "score": 87,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2137791621060264145",
@@ -3946,7 +3897,7 @@
             "impressions": 1517
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136447393851666811",
@@ -3970,7 +3921,7 @@
             "unbothered": 3,
             "wholesomeChaos": 1
           },
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2135395467098021935",
@@ -3994,7 +3945,7 @@
             "impressions": 840897
           },
           "score": 100,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2135350336374088151",
@@ -4018,7 +3969,7 @@
             "impressions": 7862
           },
           "score": 88,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136461744021418338",
@@ -4042,7 +3993,7 @@
             "impressions": 11738
           },
           "score": 94,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136427151742394542",
@@ -4067,7 +4018,7 @@
             "impressions": 29283
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2135540357928567085",
@@ -4091,7 +4042,7 @@
             "impressions": 3065
           },
           "score": 84,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136285794536943853",
@@ -4116,7 +4067,7 @@
             "impressions": 275036
           },
           "score": 98,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2018442346564649363",
@@ -4140,7 +4091,7 @@
             "impressions": 1055
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2121850299799523831",
@@ -4164,7 +4115,7 @@
             "impressions": 3423
           },
           "score": 93,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136909819403792615",
@@ -4188,7 +4139,7 @@
             "impressions": 565
           },
           "score": 78,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2137237501961998548",
@@ -4212,7 +4163,7 @@
             "impressions": 418
           },
           "score": 74,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2062161319349141990",
@@ -4237,7 +4188,7 @@
             "impressions": 22247
           },
           "score": 92,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2027532337135632750",
@@ -4261,7 +4212,7 @@
             "impressions": 438
           },
           "score": 77,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136607242312880574",
@@ -4286,7 +4237,7 @@
             "impressions": 24646
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2135826438456824172",
@@ -4310,7 +4261,7 @@
             "impressions": 555
           },
           "score": 48,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         },
         {
           "id": "r_2136159036068229385",
@@ -4335,7 +4286,7 @@
             "impressions": 1944
           },
           "score": 72,
-          "verifiedAt": "2026-12-29T17:56:46Z"
+          "verifiedAt": "2026-12-29T18:17:32Z"
         }
       ]
     }
