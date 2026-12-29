@@ -1,15 +1,15 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 21,
-  "generatedAt": "2026-12-29T22:08:38Z",
-  "expiresAt": "2026-12-29T23:08:38Z",
+  "version": 22,
+  "generatedAt": "2026-12-29T23:01:05Z",
+  "expiresAt": "2026-12-30T00:01:05Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-29T22:08:38Z",
-    "postsConsidered": 486,
-    "postsUsed": 62,
+    "harvestedAt": "2026-12-29T23:01:05Z",
+    "postsConsidered": 569,
+    "postsUsed": 64,
     "pipeline": "v5"
   },
   "modes": [
@@ -219,56 +219,6 @@
           "evergreen": true
         },
         {
-          "id": "sp_x2081824658786263093",
-          "text": "This is Sampson. He's about to get hit with a vicious draw 2. Has no idea. Poor fella. 12/10",
-          "pattern": "This is Sampson. He's about to get hit with a vicious [A]. Has no idea. [B]. 12/10",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "draw 2",
-                "draw 4",
-                "skip card",
-                "reverse card",
-                "wild card"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "Poor fella",
-                "Bless him",
-                "Poor guy",
-                "Oh dear",
-                "Sweet boy"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 55,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2081824658786263093",
-          "postedAt": "2026-07-27T19:30:51.000Z",
-          "evergreen": true
-        },
-        {
           "id": "sp_x2081796185174487346",
           "text": "This is Gamja. She doesn't need any of your lunch, it's fine... Will just starve over here in the corner instead. 13/10",
           "pattern": "This is Gamja. She doesn't need any of your [A], it's fine... Will just [B] over here in the corner instead. 13/10",
@@ -316,56 +266,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2081796185174487346",
           "postedAt": "2026-07-27T17:37:43.000Z",
-          "evergreen": true
-        },
-        {
-          "id": "sp_x2082500163377963141",
-          "text": "This is Ozzy. His human made a lovely gallery wall just for him. Appreciates the gesture, but is a little preoccupied with trying to jailbreak this tennis ball. 13/10",
-          "pattern": "This is Ozzy. His human made a lovely [A] just for him. Appreciates the gesture, but is a little preoccupied with trying to jailbreak this [B]. 13/10",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "gallery wall",
-                "photo wall",
-                "portrait",
-                "mural",
-                "scrapbook"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "tennis ball",
-                "squeaky toy",
-                "rope toy",
-                "chew toy",
-                "sock"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 56,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2082500163377963141",
-          "postedAt": "2026-07-29T16:15:04.000Z",
           "evergreen": true
         },
         {
@@ -969,6 +869,156 @@
           "sourcePostId": "2118753413789823481",
           "postedAt": "2026-11-06T17:12:33.000Z",
           "evergreen": true
+        },
+        {
+          "id": "sp_x2127091229674393768",
+          "text": "the key to happiness is probably cheese",
+          "pattern": "the key to [A] is probably [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "happiness",
+                "inner peace",
+                "a good marriage",
+                "success",
+                "a long life"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "cheese",
+                "toast",
+                "a nap",
+                "soup",
+                "more cheese"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 70,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 2
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2127091229674393768",
+          "postedAt": "2026-11-29T17:24:03.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "sp_x2133989370277572726",
+          "text": "I wasn’t born, I made Impact with the earth and slumbered in its crust for millennia before I woke",
+          "pattern": "I wasn’t born, I made Impact with the [A] and slumbered in its [B] for millennia before I woke",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "earth",
+                "moon",
+                "ocean floor",
+                "planet",
+                "desert"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "crust",
+                "core",
+                "mud",
+                "ice",
+                "basement"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 74,
+          "intent": {
+            "unhinged": 3,
+            "cursed": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2133989370277572726",
+          "postedAt": "2026-12-18T18:14:48.000Z",
+          "evergreen": false
+        },
+        {
+          "id": "sp_x2135790153050251350",
+          "text": "Just got home from my final food shop before Christmas. I suspect I’ll still be back in the supermarket at least three more times.",
+          "pattern": "Just got home from my final [A] before Christmas. I suspect I’ll still be back in the supermarket at least [B] more times.",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "food shop",
+                "grocery run",
+                "big shop",
+                "supermarket trip",
+                "shopping trip"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "three",
+                "four",
+                "five",
+                "seven",
+                "twelve"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 54,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 2
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2135790153050251350",
+          "postedAt": "2026-12-23T17:30:28.000Z",
+          "evergreen": false
         }
       ],
       "reactions": [
@@ -1737,60 +1787,6 @@
           }
         },
         {
-          "id": "mv_x2136930979151294854",
-          "text": "Standing up from my couch and frowning at the TV every time Dr. House shows he cares about someone more than he lets on",
-          "pattern": "Standing up from my [A] and frowning at the TV every time Dr. House shows he [B] more than he lets on",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "couch",
-                "bed",
-                "armchair",
-                "floor",
-                "kitchen"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "cares about someone",
-                "has feelings",
-                "is nice",
-                "is soft",
-                "likes someone"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 33,
-          "intent": {
-            "laughing": 2,
-            "wholesomeChaos": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2136930979151294854",
-          "postedAt": "2026-12-26T21:03:42.000Z",
-          "evergreen": true,
-          "credit": {
-            "title": "House",
-            "year": 2004
-          }
-        },
-        {
           "id": "mv_x2025972000297021494",
           "text": "Well, as the tree said to the lumberjack, I'm stumped.",
           "pattern": "Well, as the [A] said to the lumberjack, I'm [B].",
@@ -2000,60 +1996,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "1803852123106324976",
           "postedAt": "2024-06-20T18:07:14.000Z",
-          "evergreen": true,
-          "credit": {
-            "title": "The Simpsons",
-            "year": 1989
-          }
-        },
-        {
-          "id": "mv_x1875000928149119269",
-          "text": "What an odd thing to say.",
-          "pattern": "What an [A] thing to [B].",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "odd",
-                "strange",
-                "weird",
-                "curious",
-                "unusual"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "say",
-                "mention",
-                "announce",
-                "suggest",
-                "claim"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 42,
-          "intent": {
-            "laughing": 2,
-            "wholesomeChaos": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "1875000928149119269",
-          "postedAt": "2025-01-03T02:07:11.000Z",
           "evergreen": true,
           "credit": {
             "title": "The Simpsons",
@@ -2380,6 +2322,116 @@
           "evergreen": true,
           "credit": {
             "title": "The Simpsons",
+            "year": 1989
+          }
+        },
+        {
+          "id": "mv_x1718394813165564335",
+          "text": "Werewolf Bar Mitzvah is the greatest Halloween song and I won't hear any other opinions on the matter",
+          "pattern": "Werewolf Bar Mitzvah is the [A] Halloween song and I won't hear any other [B] on the matter",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "greatest",
+                "best",
+                "only real",
+                "most important",
+                "finest"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "opinions",
+                "arguments",
+                "takes",
+                "objections",
+                "debate"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 63,
+          "intent": {
+            "judgmental": 2,
+            "laughing": 2,
+            "unhinged": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "1718394813165564335",
+          "postedAt": "2023-10-28T22:30:24.000Z",
+          "evergreen": true,
+          "credit": {
+            "title": "30 Rock",
+            "year": 2006
+          }
+        },
+        {
+          "id": "mv_x1949911498664607972",
+          "text": "have a friend in nyc - 5'5\", bald, stocky, lives at home with his parents. Accidentally murdered his fiancee. Legit cannot find a gf. Feel for him. These types of guys used to clean up with women.",
+          "pattern": "have a friend in [A] - 5'5\", bald, stocky, lives [B]. Accidentally murdered his fiancee. Legit cannot find a gf. Feel for him. These types of guys used to clean up with women.",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "nyc",
+                "queens",
+                "the city",
+                "manhattan",
+                "new york"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "at home with his parents",
+                "with his mom and dad",
+                "in his parents' house",
+                "above his parents",
+                "with his folks"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 60,
+          "intent": {
+            "cursed": 2,
+            "unhinged": 2,
+            "laughing": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "1949911498664607972",
+          "postedAt": "2025-07-28T19:15:03.000Z",
+          "evergreen": true,
+          "credit": {
+            "title": "Seinfeld",
             "year": 1989
           }
         }
@@ -3379,56 +3431,6 @@
           "evergreen": false
         },
         {
-          "id": "ds_x2134531502440579582",
-          "text": "Shadi kisi ki hoti hai masla korangi mein rehne wali shagufta ko hota hai",
-          "pattern": "Shadi kisi ki hoti hai masla [A] mein rehne wali [B] ko hota hai",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "korangi",
-                "gulshan",
-                "north nazimabad",
-                "defence",
-                "liaquatabad"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "shagufta",
-                "shabana",
-                "nasreen",
-                "rubina",
-                "farzana"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 43,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2134531502440579582",
-          "postedAt": "2026-12-20T06:09:02.000Z",
-          "evergreen": true
-        },
-        {
           "id": "ds_x2133509503081681152",
           "text": "Sabko shadi ho rahi hai bas twitter walon ki nahi ho rahi",
           "pattern": "[A] shadi ho rahi hai bas [B] ki nahi ho rahi",
@@ -3929,56 +3931,6 @@
           "evergreen": true
         },
         {
-          "id": "ds_x2134773226723230127",
-          "text": "abay december end horaha hai idher hum pankhay chala ke so rahay hain karachi kuch ker bhai",
-          "pattern": "abay december end horaha hai idher hum [A] chala ke so rahay hain [B] kuch ker bhai",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "pankhay",
-                "AC",
-                "cooler",
-                "heater",
-                "exhaust"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "karachi",
-                "lahore",
-                "hyderabad",
-                "sukkur",
-                "multan"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 43,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2134773226723230127",
-          "postedAt": "2026-12-20T22:09:34.000Z",
-          "evergreen": true
-        },
-        {
           "id": "ds_x2137584891130974715",
           "text": "was snacking on dry fruit n amma tossed an orange into the mix",
           "pattern": "was snacking on [A] n [B] tossed an [C] into the mix",
@@ -4192,6 +4144,156 @@
           "sourcePostId": "2137651444652421148",
           "postedAt": "2026-12-28T20:46:34.000Z",
           "evergreen": false
+        },
+        {
+          "id": "ds_x2135067064574615711",
+          "text": "Do u ever just see a man in SHALWAR KAMEEZ and go wow",
+          "pattern": "Do u ever just see a man in [A] and go [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "SHALWAR KAMEEZ",
+                "a crisp kurta",
+                "a WAISTCOAT",
+                "a fresh kurta",
+                "a white kurta"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "wow",
+                "mashallah",
+                "damn",
+                "uff",
+                "omg"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 65,
+          "intent": {
+            "laughing": 2,
+            "wholesomeChaos": 2
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2135067064574615711",
+          "postedAt": "2026-12-21T17:37:10.000Z",
+          "evergreen": false
+        },
+        {
+          "id": "ds_x2106436518277783993",
+          "text": "Chai paratha is unmatched, go argue with a wall",
+          "pattern": "[A] is unmatched, go argue with a [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "Chai paratha",
+                "Halwa puri",
+                "Anda paratha",
+                "Nihari naan",
+                "Chai rusk"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "wall",
+                "pillar",
+                "tree",
+                "fridge",
+                "rickshaw"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 59,
+          "intent": {
+            "judgmental": 2,
+            "unbothered": 2
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2106436518277783993",
+          "postedAt": "2026-10-03T17:29:36.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "ds_x2106003246972383416",
+          "text": "bollywood doesn’t make friendship movies like Dil Chahta Hai anymore and that’s the actual tragedy of 2026",
+          "pattern": "bollywood doesn’t make [A] movies like Dil Chahta Hai anymore and that’s the actual [B] of 2026",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "friendship",
+                "road trip",
+                "college",
+                "feel good",
+                "buddy"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "tragedy",
+                "crisis",
+                "heartbreak",
+                "scandal",
+                "loss"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 60,
+          "intent": {
+            "judgmental": 2,
+            "laughing": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2106003246972383416",
+          "postedAt": "2026-10-02T12:47:56.000Z",
+          "evergreen": true
         }
       ],
       "reactions": [
