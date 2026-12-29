@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "version": 12,
-  "generatedAt": "2026-12-29T12:00:19Z",
-  "expiresAt": "2026-12-29T12:20:19Z",
+  "version": 13,
+  "generatedAt": "2026-12-29T12:11:35Z",
+  "expiresAt": "2026-12-29T12:31:35Z",
   "refreshIntervalMinutes": 20,
   "source": {
     "kind": "x_harvest",
-    "harvestedAt": "2026-12-29T12:00:19Z",
+    "harvestedAt": "2026-12-29T12:11:35Z",
     "postsConsidered": 100,
-    "postsUsed": 24
+    "postsUsed": 28
   },
   "rating": {
     "scale": "shitpostScore1to10",
@@ -71,11 +71,11 @@
           "snack archivists",
           "crumb collectors",
           "sauce diplomats",
-          "dumpling fans",
-          "olive skeptics",
-          "jam loyalists",
-          "kettle watchers",
-          "pantry poets"
+          "bean counters",
+          "pepper loyalists",
+          "bacon defenders",
+          "croissant critics",
+          "cheese loners"
         ],
         "B": [
           "cold pizza",
@@ -91,11 +91,11 @@
           "cinnamon toast",
           "boiled cabbage",
           "peanut noodles",
-          "dry cereal",
-          "tomato soup",
-          "salted melon",
-          "leftover curry",
-          "butter noodles"
+          "plain cheese",
+          "egg and pepper",
+          "lamb chops",
+          "mashed potatoes",
+          "tomato sauce"
         ],
         "C": [
           "a quiet menace",
@@ -111,11 +111,11 @@
           "barely supervised",
           "the plot twist",
           "emotionally seasoned",
-          "a walking rumor",
-          "fine until dessert",
-          "legally suspicious",
-          "the main character",
-          "harmless on paper"
+          "harmless until monday",
+          "oddly fertile",
+          "still loyal",
+          "a liability",
+          "quietly unwell"
         ]
       },
       "slotScores": {
@@ -154,10 +154,10 @@
           45,
           45,
           45,
-          45,
-          45,
-          45,
-          45
+          76,
+          99,
+          32,
+          13
         ],
         "C": [
           45,
@@ -173,10 +173,10 @@
           45,
           45,
           45,
+          32,
           45,
           45,
-          45,
-          45,
+          56,
           45
         ]
       },
@@ -198,11 +198,11 @@
           {},
           {},
           {},
+          {},
+          {},
           {
             "judgmental": 1
           },
-          {},
-          {},
           {}
         ],
         "B": [
@@ -231,7 +231,9 @@
           {},
           {},
           {},
-          {}
+          {
+            "cursed": 1
+          }
         ],
         "C": [
           {
@@ -257,20 +259,14 @@
           {},
           {},
           {},
+          {},
           {
             "shocking": 1
           },
-          {},
           {}
         ]
       },
       "sources": [
-        {
-          "postId": "2137725386418962933",
-          "url": "https://x.com/i/status/2137725386418962933",
-          "likes": 8,
-          "reposts": 1
-        },
         {
           "postId": "2137834903555240166",
           "url": "https://x.com/i/status/2137834903555240166",
@@ -278,23 +274,35 @@
           "reposts": 0
         },
         {
-          "postId": "2137752482826584128",
-          "url": "https://x.com/i/status/2137752482826584128",
+          "postId": "2137871700804972707",
+          "url": "https://x.com/i/status/2137871700804972707",
+          "likes": 1,
+          "reposts": 0
+        },
+        {
+          "postId": "2137783044102578291",
+          "url": "https://x.com/i/status/2137783044102578291",
           "likes": 0,
           "reposts": 0
         },
         {
-          "postId": "2137229017619267901",
-          "url": "https://x.com/i/status/2137229017619267901",
-          "likes": 59,
-          "reposts": 36
+          "postId": "2137844673876008993",
+          "url": "https://x.com/i/status/2137844673876008993",
+          "likes": 45,
+          "reposts": 3
+        },
+        {
+          "postId": "2137767749568909778",
+          "url": "https://x.com/i/status/2137767749568909778",
+          "likes": 32,
+          "reposts": 4
         }
       ]
     },
     {
       "id": "me_explaining",
       "pattern": "me explaining to [A] why [B] is [C]",
-      "score": 33,
+      "score": 34,
       "intent": {
         "cringe": 2,
         "unhinged": 1
@@ -314,11 +322,11 @@
           "my future self",
           "the comment section",
           "a tired sibling",
-          "the corner store",
-          "my old coach",
-          "a nosy neighbor",
-          "the group project",
-          "my search history"
+          "my mom",
+          "the normies",
+          "my followers",
+          "my niece",
+          "the family table"
         ],
         "B": [
           "buying concert tickets",
@@ -334,11 +342,11 @@
           "ordering dessert first",
           "keeping a spare charger",
           "rewatching the trailer",
-          "hiding birthday cake",
-          "starting a podcast",
-          "losing the aux cord",
-          "booking a 6am flight",
-          "alphabetizing snacks"
+          "loving a launch clip",
+          "explaining a fandom",
+          "buying vintage cards",
+          "trading memecoins",
+          "rewatching a launch"
         ],
         "C": [
           "self care",
@@ -354,11 +362,11 @@
           "perfectly reasonable",
           "a long con",
           "cultural preservation",
-          "basic survival",
-          "a creative choice",
-          "time well spent",
-          "the only option",
-          "peak adulthood"
+          "a mental health win",
+          "vital for my health",
+          "a normal hobby",
+          "an investment",
+          "not a problem"
         ]
       },
       "slotScores": {
@@ -376,10 +384,10 @@
           45,
           45,
           45,
+          50,
           45,
-          45,
-          45,
-          45,
+          60,
+          62,
           45
         ],
         "B": [
@@ -399,7 +407,7 @@
           45,
           45,
           45,
-          45,
+          10,
           45
         ],
         "C": [
@@ -413,13 +421,13 @@
           45,
           45,
           45,
-          72,
+          78,
           45,
           45,
           45,
           45,
           45,
-          45,
+          88,
           45
         ]
       },
@@ -489,6 +497,18 @@
       },
       "sources": [
         {
+          "postId": "2137856855007264821",
+          "url": "https://x.com/i/status/2137856855007264821",
+          "likes": 4,
+          "reposts": 1
+        },
+        {
+          "postId": "2137854167502688411",
+          "url": "https://x.com/i/status/2137854167502688411",
+          "likes": 0,
+          "reposts": 0
+        },
+        {
           "postId": "2137561326801109397",
           "url": "https://x.com/i/status/2137561326801109397",
           "likes": 4,
@@ -505,7 +525,7 @@
     {
       "id": "just_wearing",
       "pattern": "[A] is just [B] wearing [C]",
-      "score": 69,
+      "score": 74,
       "intent": {
         "laughing": 2,
         "wholesomeChaos": 2
@@ -525,11 +545,11 @@
           "a follow-up",
           "corporate wellness",
           "a shared doc",
-          "small ambition",
-          "a lunch invite",
-          "professional warmth",
-          "a deadline",
-          "brand voice"
+          "first date nerves",
+          "sunday night dread",
+          "corporate language",
+          "most advice",
+          "waiting to feel ready"
         ],
         "B": [
           "a tired intern",
@@ -542,14 +562,14 @@
           "ordinary panic",
           "a sleepy spreadsheet",
           "a nervous pigeon",
-          "a bored calendar",
-          "a tiny goblin",
+          "ordinary fear",
+          "a bored snowman",
           "a dramatic kettle",
           "a confused muffin",
-          "a sleepy toaster",
-          "a lazy comet",
-          "a nervous spoon",
-          "a bored potato"
+          "ordinary dishonesty",
+          "someone's trauma",
+          "a snowman",
+          "planned obsolescence"
         ],
         "C": [
           "a blazer",
@@ -564,12 +584,12 @@
           "a soft launch",
           "a paper crown",
           "a borrowed coat",
-          "a shiny pin",
+          "expensive clothes",
           "a neat collar",
           "a tiny cape",
-          "a pressed shirt",
-          "a name tag",
-          "a formal nod"
+          "an expensive suit",
+          "a crown",
+          "a nicer coat"
         ]
       },
       "slotScores": {
@@ -589,8 +609,8 @@
           45,
           45,
           45,
-          45,
-          45,
+          72,
+          87,
           45
         ],
         "B": [
@@ -608,10 +628,10 @@
           45,
           45,
           45,
+          72,
           45,
-          45,
-          45,
-          45
+          39,
+          38
         ],
         "C": [
           45,
@@ -626,12 +646,12 @@
           45,
           45,
           45,
+          46,
           45,
           45,
           45,
-          45,
-          45,
-          45
+          77,
+          35
         ]
       },
       "slotShifts": {
@@ -678,7 +698,9 @@
           {},
           {},
           {},
-          {},
+          {
+            "unhinged": 1
+          },
           {}
         ],
         "C": [
@@ -704,10 +726,10 @@
       },
       "sources": [
         {
-          "postId": "2137209555947823152",
-          "url": "https://x.com/i/status/2137209555947823152",
-          "likes": 62,
-          "reposts": 22
+          "postId": "2137854263506403796",
+          "url": "https://x.com/i/status/2137854263506403796",
+          "likes": 5,
+          "reposts": 4
         },
         {
           "postId": "2137669467559620918",
@@ -716,23 +738,23 @@
           "reposts": 2
         },
         {
-          "postId": "2137854263506403796",
-          "url": "https://x.com/i/status/2137854263506403796",
-          "likes": 5,
-          "reposts": 4
-        },
-        {
           "postId": "2137835277267730563",
           "url": "https://x.com/i/status/2137835277267730563",
           "likes": 2,
           "reposts": 0
+        },
+        {
+          "postId": "2137209555947823152",
+          "url": "https://x.com/i/status/2137209555947823152",
+          "likes": 62,
+          "reposts": 22
         }
       ]
     },
     {
       "id": "no_thoughts",
       "pattern": "no thoughts just [A] and [B]",
-      "score": 56,
+      "score": 44,
       "intent": {
         "unbothered": 3,
         "unhinged": 1
@@ -752,11 +774,11 @@
           "a closed door",
           "one candle",
           "slow traffic",
-          "a folded blanket",
+          "bank statements",
           "the night bus",
-          "a dim bulb",
-          "plain toast",
-          "a sleepy dog"
+          "glitter eyeshadow",
+          "trains",
+          "prayers"
         ],
         "B": [
           "a long weekend",
@@ -772,17 +794,17 @@
           "a slow song",
           "an empty inbox",
           "a blanket pile",
-          "a quiet street",
-          "one deep breath",
-          "a dim hallway",
-          "a warm mug",
-          "a late sunrise"
+          "leaving town",
+          "a quiet prayer",
+          "good vibes",
+          "an empty head",
+          "a quiet exit"
         ]
       },
       "slotScores": {
         "A": [
           45,
-          36,
+          39,
           45,
           45,
           45,
@@ -796,9 +818,9 @@
           45,
           45,
           45,
-          45,
-          45,
-          45
+          90,
+          73,
+          79
         ],
         "B": [
           45,
@@ -840,13 +862,13 @@
           {},
           {},
           {},
+          {},
+          {},
+          {},
+          {},
           {
             "unbothered": 1
-          },
-          {},
-          {},
-          {},
-          {}
+          }
         ],
         "B": [
           {},
@@ -885,21 +907,21 @@
           "reposts": 1
         },
         {
-          "postId": "2137203899639763038",
-          "url": "https://x.com/i/status/2137203899639763038",
-          "likes": 7,
-          "reposts": 1
+          "postId": "2137263141675205110",
+          "url": "https://x.com/i/status/2137263141675205110",
+          "likes": 11,
+          "reposts": 0
+        },
+        {
+          "postId": "2137331362105573612",
+          "url": "https://x.com/i/status/2137331362105573612",
+          "likes": 0,
+          "reposts": 0
         },
         {
           "postId": "2137336911144329512",
           "url": "https://x.com/i/status/2137336911144329512",
           "likes": 0,
-          "reposts": 0
-        },
-        {
-          "postId": "2137255512982888560",
-          "url": "https://x.com/i/status/2137255512982888560",
-          "likes": 5,
           "reposts": 0
         }
       ]
@@ -907,7 +929,7 @@
     {
       "id": "what_if",
       "pattern": "what if [A] is just [B] wearing [C]",
-      "score": 46,
+      "score": 39,
       "intent": {
         "unhinged": 2,
         "laughing": 2
@@ -926,12 +948,12 @@
           "the office fridge",
           "a password hint",
           "a late reply",
-          "the vending machine",
-          "a meeting note",
+          "a holiday plan",
+          "a waist chain",
           "a quiet sunday",
-          "my alarm",
-          "a delivery ping",
-          "the family chat"
+          "a first date",
+          "sunday night",
+          "a red year"
         ],
         "B": [
           "a raccoon",
@@ -947,11 +969,11 @@
           "a bored potato",
           "a nervous spoon",
           "a tiny raccoon",
-          "a dramatic receipt",
-          "a sleepy muffin",
-          "a quiet potato",
-          "a bored intern",
-          "a sleepy rumor"
+          "a rainy boot",
+          "a tiny belt",
+          "a belt loop",
+          "a disguise",
+          "a family car"
         ],
         "C": [
           "a trench coat",
@@ -962,21 +984,21 @@
           "a borrowed tie",
           "a soft scarf",
           "a tiny cape",
-          "sunglasses",
+          "a borrowed raincoat",
           "a name tag",
-          "a party hat",
+          "a paper disguise",
           "a clean badge",
           "a paper mask",
-          "a borrowed coat",
-          "a tiny vest",
-          "a soft hood",
-          "a nice jacket",
-          "a paper visor"
+          "a belt",
+          "a disguise",
+          "a nicer coat",
+          "a crown",
+          "a suit"
         ]
       },
       "slotScores": {
         "A": [
-          18,
+          30,
           45,
           45,
           45,
@@ -991,8 +1013,8 @@
           45,
           45,
           45,
-          45,
-          45,
+          39,
+          29,
           45
         ],
         "B": [
@@ -1012,14 +1034,14 @@
           45,
           45,
           45,
-          45,
-          45
+          29,
+          55
         ],
         "C": [
           45,
           45,
           45,
-          36,
+          39,
           45,
           45,
           45,
@@ -1029,11 +1051,11 @@
           45,
           45,
           45,
-          45,
-          45,
-          45,
-          45,
-          45
+          60,
+          29,
+          35,
+          77,
+          87
         ]
       },
       "slotShifts": {
@@ -1084,7 +1106,9 @@
           {},
           {},
           {},
-          {},
+          {
+            "laughing": 1
+          },
           {}
         ],
         "C": [
@@ -1100,11 +1124,15 @@
           {},
           {},
           {},
+          {
+            "laughing": 1
+          },
           {},
           {},
           {},
-          {},
-          {},
+          {
+            "laughing": 1
+          },
           {},
           {},
           {}
@@ -1122,13 +1150,19 @@
           "url": "https://x.com/i/status/2137835277267730563",
           "likes": 2,
           "reposts": 0
+        },
+        {
+          "postId": "2137338983994867774",
+          "url": "https://x.com/i/status/2137338983994867774",
+          "likes": 1,
+          "reposts": 0
         }
       ]
     },
     {
       "id": "nobody_the_way",
       "pattern": "nobody [A] [B] the way i do",
-      "score": 63,
+      "score": 68,
       "intent": {
         "cringe": 2,
         "wholesomeChaos": 1,
@@ -1149,11 +1183,11 @@
           "archives",
           "curates",
           "mourns",
-          "salutes",
-          "interrogates",
-          "befriends",
-          "stalks",
-          "annotates"
+          "daydreams over",
+          "yearns toward",
+          "loves",
+          "looks at",
+          "roots for"
         ],
         "B": [
           "gas station coffee",
@@ -1169,11 +1203,11 @@
           "my desk plant",
           "quiet fridays",
           "leftover fries",
-          "a broken playlist",
-          "hotel soap",
-          "the corner booth",
-          "cold noodles",
-          "my snack shelf"
+          "old fan mail",
+          "a glitter chorus",
+          "old records",
+          "a quiet chorus",
+          "rainy playlists"
         ]
       },
       "slotScores": {
@@ -1193,8 +1227,8 @@
           45,
           45,
           45,
-          45,
-          45,
+          68,
+          65,
           45
         ],
         "B": [
@@ -1263,13 +1297,17 @@
           {},
           {},
           {},
-          {
-            "cursed": 1
-          },
+          {},
           {}
         ]
       },
       "sources": [
+        {
+          "postId": "2137340360846434514",
+          "url": "https://x.com/i/status/2137340360846434514",
+          "likes": 5662,
+          "reposts": 662
+        },
         {
           "postId": "2137423113792946642",
           "url": "https://x.com/i/status/2137423113792946642",
@@ -1281,19 +1319,13 @@
           "url": "https://x.com/i/status/2137306008733335567",
           "likes": 8,
           "reposts": 1
-        },
-        {
-          "postId": "2137220652620808320",
-          "url": "https://x.com/i/status/2137220652620808320",
-          "likes": 12,
-          "reposts": 0
         }
       ]
     },
     {
       "id": "without_wearing",
       "pattern": "[A] without [B] is just [C] wearing [D]",
-      "score": 35,
+      "score": 38,
       "intent": {
         "judgmental": 2,
         "cringe": 1,
@@ -1311,14 +1343,14 @@
           "a sunday sermon",
           "a wellness plan",
           "a team offsite",
-          "a polite manifesto",
-          "a habit tracker",
+          "a gentle audit",
+          "a calm reset",
           "a glow up plan",
           "a networking brunch",
           "a mission statement",
-          "a calm inbox policy",
-          "a five minute journal",
-          "a gentle hustle"
+          "a brand refresh",
+          "a weekly review",
+          "a polite roadmap"
         ],
         "B": [
           "an actual plan",
@@ -1332,13 +1364,13 @@
           "a full night sleep",
           "a clear calendar",
           "a spare hour",
-          "a finished outline",
-          "a working alarm",
+          "a spare notebook",
+          "a quiet charger",
           "a second draft pass",
           "a real lunch",
-          "a backup charger cable",
-          "a quiet sunday off",
-          "a finished grocery list"
+          "a working stapler",
+          "a quiet hour",
+          "a finished checklist"
         ],
         "C": [
           "a sleepy goldfish",
@@ -1352,13 +1384,13 @@
           "a bored goldfish",
           "a confused umbrella",
           "a sleepy elevator",
-          "a dramatic paperclip",
-          "a bored elevator",
+          "a sleepy receipt",
+          "a nervous binder",
           "a confused houseplant",
           "a sleepy paperclip",
-          "a tired goldfish",
-          "a nervous desk plant",
-          "a dramatic stapler"
+          "a tired receipt",
+          "a nervous mug",
+          "a bored binder"
         ],
         "D": [
           "a borrowed monocle",
@@ -1371,14 +1403,14 @@
           "a tiny fez",
           "a borrowed poncho",
           "a clean apron",
-          "a soft ascot",
-          "a paper sash",
+          "a neat visor",
+          "a tiny cloak",
           "a neat bowtie",
           "a quiet poncho",
           "a pressed apron",
-          "a tiny medal",
-          "a soft fez",
-          "a borrowed cardigan"
+          "a tiny visor",
+          "a soft cloak",
+          "a borrowed vest"
         ]
       },
       "slotScores": {
@@ -1528,10 +1560,7 @@
           {},
           {},
           {},
-          {
-            "cursed": 2,
-            "unhinged": 1
-          },
+          {},
           {},
           {}
         ],
@@ -1554,9 +1583,7 @@
           {},
           {},
           {},
-          {
-            "laughing": 1
-          },
+          {},
           {}
         ]
       },
@@ -1584,7 +1611,7 @@
     {
       "id": "braincell_vacation",
       "pattern": "my last brain cell is [A] during [B]",
-      "score": 48,
+      "score": 61,
       "intent": {
         "unhinged": 2,
         "cringe": 1,
@@ -1605,11 +1632,11 @@
           "rebooting",
           "looking for snacks",
           "under a blanket",
-          "on hold",
-          "daydreaming",
-          "clocked out",
-          "on airplane mode",
-          "filing paperwork"
+          "out of office",
+          "on a lunch break",
+          "on vacation",
+          "escaping",
+          "trying to remember"
         ],
         "B": [
           "a surprise fire drill",
@@ -1625,11 +1652,11 @@
           "a surprise team standup",
           "a sudden password expiry",
           "a surprise school reunion",
-          "a sudden bill reminder",
-          "a surprise client call",
-          "a sudden quiz link",
-          "a surprise landlord text",
-          "a sudden meeting invite"
+          "a surprise group text",
+          "a sudden inbox ping",
+          "a sudden software update",
+          "a surprise quiz",
+          "a sudden budget meeting"
         ]
       },
       "slotScores": {
@@ -1649,9 +1676,9 @@
           45,
           45,
           45,
-          45,
-          45,
-          45
+          32,
+          19,
+          67
         ],
         "B": [
           45,
@@ -1699,7 +1726,9 @@
           },
           {},
           {},
-          {},
+          {
+            "unbothered": 1
+          },
           {},
           {}
         ],
@@ -1734,15 +1763,15 @@
           "reposts": 0
         },
         {
-          "postId": "2137561815068336584",
-          "url": "https://x.com/i/status/2137561815068336584",
-          "likes": 0,
+          "postId": "2137143115693896038",
+          "url": "https://x.com/i/status/2137143115693896038",
+          "likes": 8,
           "reposts": 0
         },
         {
-          "postId": "2137310648661061881",
-          "url": "https://x.com/i/status/2137310648661061881",
-          "likes": 4,
+          "postId": "2137153224134332472",
+          "url": "https://x.com/i/status/2137153224134332472",
+          "likes": 0,
           "reposts": 0
         }
       ]
@@ -1751,7 +1780,7 @@
   "reactionsMeta": {
     "kind": "x_harvest",
     "harvestedAt": "2026-12-29T12:00:19Z",
-    "verifiedAt": "2026-12-29T12:00:19Z"
+    "verifiedAt": "2026-12-29T12:11:35Z"
   },
   "reactions": [
     {
@@ -1776,7 +1805,7 @@
         "impressions": 1051
       },
       "score": 87,
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2137732586399056024",
@@ -1800,7 +1829,7 @@
         "impressions": 6866
       },
       "score": 96,
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2137773572311466124",
@@ -1824,7 +1853,7 @@
         "impressions": 42
       },
       "score": 49,
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2137791621060264145",
@@ -1848,7 +1877,7 @@
         "impressions": 1517
       },
       "score": 90,
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2137691858012651816",
@@ -1872,7 +1901,7 @@
         "impressions": 438
       },
       "score": 84,
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2136447393851666811",
@@ -1896,7 +1925,7 @@
         "unbothered": 3,
         "wholesomeChaos": 1
       },
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2089408890446209522",
@@ -1920,7 +1949,7 @@
         "shocking": 3,
         "cursed": 1
       },
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2081827700813996112",
@@ -1944,7 +1973,7 @@
         "shocking": 3,
         "unhinged": 1
       },
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2130587570153357759",
@@ -1968,7 +1997,7 @@
         "laughing": 3,
         "wholesomeChaos": 1
       },
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2131099613272715356",
@@ -1992,7 +2021,7 @@
         "shocking": 3,
         "cursed": 1
       },
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2014378230258466868",
@@ -2016,7 +2045,7 @@
         "cringe": 3,
         "unbothered": 1
       },
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2137563892914241688",
@@ -2040,7 +2069,7 @@
         "impressions": 97
       },
       "score": 60,
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2135395467098021935",
@@ -2064,7 +2093,7 @@
         "impressions": 840897
       },
       "score": 100,
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2135350336374088151",
@@ -2088,7 +2117,7 @@
         "impressions": 7862
       },
       "score": 88,
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2136461744021418338",
@@ -2112,7 +2141,7 @@
         "impressions": 11738
       },
       "score": 94,
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2136427151742394542",
@@ -2137,7 +2166,7 @@
         "impressions": 29283
       },
       "score": 96,
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2135540357928567085",
@@ -2161,7 +2190,7 @@
         "impressions": 3065
       },
       "score": 84,
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     },
     {
       "id": "r_2136602874935476537",
@@ -2185,7 +2214,7 @@
         "impressions": 2405
       },
       "score": 78,
-      "verifiedAt": "2026-12-29T12:00:19Z"
+      "verifiedAt": "2026-12-29T12:11:35Z"
     }
   ]
 }
