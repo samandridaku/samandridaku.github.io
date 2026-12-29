@@ -1,15 +1,15 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 4,
-  "generatedAt": "2026-12-29T14:55:50Z",
-  "expiresAt": "2026-12-29T15:15:50Z",
+  "version": 5,
+  "generatedAt": "2026-12-29T15:17:50Z",
+  "expiresAt": "2026-12-29T15:37:50Z",
   "refreshIntervalMinutes": 20,
   "source": {
     "kind": "x_harvest",
-    "harvestedAt": "2026-12-29T14:55:50Z",
-    "postsConsidered": 211,
-    "postsUsed": 18
+    "harvestedAt": "2026-12-29T15:15:22Z",
+    "postsConsidered": 198,
+    "postsUsed": 22
   },
   "modes": [
     {
@@ -423,53 +423,6 @@
           }
         },
         {
-          "id": "sp_pov_chat",
-          "text": "pov: the group chat goes quiet right when i start typing",
-          "pattern": "pov: the [A] goes quiet right when i start [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "group chat",
-                "family chat",
-                "office chat",
-                "cousins chat",
-                "class group"
-              ],
-              "scores": [
-                70,
-                67,
-                64,
-                61,
-                58
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "typing",
-                "explaining",
-                "oversharing",
-                "defending myself",
-                "sending a meme"
-              ],
-              "scores": [
-                70,
-                67,
-                64,
-                61,
-                58
-              ]
-            }
-          ],
-          "score": 66,
-          "intent": {
-            "cringe": 2,
-            "laughing": 2,
-            "unbothered": 1
-          }
-        },
-        {
           "id": "sp_plans",
           "text": "cancelled plans are the best plans and i will not be taking questions",
           "pattern": "[A] are the best plans and i will not be [B]",
@@ -515,55 +468,6 @@
           "intent": {
             "unbothered": 4,
             "laughing": 1
-          }
-        },
-        {
-          "id": "sp_notifications",
-          "text": "my phone has 4000 notifications and every single one of them is a sale",
-          "pattern": "my phone has [A] notifications and every single one of them is [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "4000",
-                "9000",
-                "12000",
-                "a million",
-                "47"
-              ],
-              "scores": [
-                62,
-                55,
-                41,
-                67,
-                79
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "a sale",
-                "a reminder",
-                "spam",
-                "a weather alert",
-                "from an app i deleted",
-                "a group invite"
-              ],
-              "scores": [
-                62,
-                59,
-                56,
-                53,
-                50,
-                47
-              ]
-            }
-          ],
-          "score": 62,
-          "intent": {
-            "unbothered": 2,
-            "cringe": 2,
-            "judgmental": 1
           }
         },
         {
@@ -1020,6 +924,100 @@
             "laughing": 3,
             "cringe": 2,
             "wholesomeChaos": 1
+          }
+        },
+        {
+          "id": "sp_brain_left",
+          "text": "my brain has officially left the group chat and taken the snacks with it",
+          "pattern": "my brain has officially left the [A] and taken the [B] with it",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "group chat",
+                "family chat",
+                "office chat",
+                "study group",
+                "cousins chat"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55,
+                55
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "snacks",
+                "playlist",
+                "good vibes",
+                "last brain cell",
+                "charger"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55,
+                55
+              ]
+            }
+          ],
+          "score": 62,
+          "intent": {
+            "unhinged": 2,
+            "laughing": 2,
+            "unbothered": 1
+          }
+        },
+        {
+          "id": "sp_unread",
+          "text": "the group chat has 56 unread messages and absolutely no decisions",
+          "pattern": "the group chat has [A] unread messages and absolutely [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "56",
+                "99",
+                "200",
+                "14",
+                "a thousand"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55,
+                55
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "no decisions",
+                "no plan",
+                "no chill",
+                "zero answers",
+                "no volunteers"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55,
+                55
+              ]
+            }
+          ],
+          "score": 58,
+          "intent": {
+            "laughing": 2,
+            "cringe": 1,
+            "unbothered": 1
           }
         }
       ],
@@ -2349,6 +2347,103 @@
             "title": "The Terminator",
             "year": 1984
           }
+        },
+        {
+          "id": "mv_harrymetsally",
+          "text": "i'll have what she's having",
+          "pattern": "i'll have what [A] [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "she's",
+                "he's",
+                "they're",
+                "we're"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "having",
+                "ordering",
+                "hiding",
+                "recommending"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55
+              ]
+            }
+          ],
+          "score": 74,
+          "intent": {
+            "laughing": 3,
+            "unbothered": 1
+          },
+          "credit": {
+            "title": "When Harry Met Sally",
+            "year": 1989
+          }
+        },
+        {
+          "id": "mv_jurassic",
+          "text": "life finds a way",
+          "pattern": "[A] finds a [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "life",
+                "chaos",
+                "monday",
+                "the group chat",
+                "a snack"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55,
+                55
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "way",
+                "snack",
+                "loophole",
+                "shortcut",
+                "nap"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55,
+                55
+              ]
+            }
+          ],
+          "score": 70,
+          "intent": {
+            "unbothered": 2,
+            "laughing": 2,
+            "wholesomeChaos": 1
+          },
+          "credit": {
+            "title": "Jurassic Park",
+            "year": 1993
+          }
         }
       ],
       "reactions": [
@@ -3666,6 +3761,128 @@
             "laughing": 3,
             "wholesomeChaos": 2,
             "cringe": 1
+          }
+        },
+        {
+          "id": "ds_sweater",
+          "text": "padosi aunty judging my sweater like it is a weather report",
+          "pattern": "[A] judging my [B] like it is a [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "padosi aunty",
+                "khala",
+                "dadi",
+                "neighbour aunty",
+                "rishta auntie"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55,
+                55
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "sweater",
+                "hoodie",
+                "shawl",
+                "jacket",
+                "muffler"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55,
+                55
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "weather report",
+                "fashion show",
+                "family scandal",
+                "exam result",
+                "personal attack"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55,
+                55
+              ]
+            }
+          ],
+          "score": 64,
+          "intent": {
+            "laughing": 2,
+            "judgmental": 2,
+            "cringe": 1
+          }
+        },
+        {
+          "id": "ds_mehndi",
+          "text": "mehndi chipping off before the shaadi pictures are even done",
+          "pattern": "[A] chipping off before the [B] pictures are even [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "mehndi",
+                "nail polish",
+                "eyeliner",
+                "lipstick"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "shaadi",
+                "mehndi",
+                "eid",
+                "walima"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "done",
+                "taken",
+                "posted",
+                "ready"
+              ],
+              "scores": [
+                70,
+                55,
+                55,
+                55
+              ]
+            }
+          ],
+          "score": 55,
+          "intent": {
+            "cringe": 2,
+            "laughing": 2,
+            "wholesomeChaos": 1
           }
         }
       ],
