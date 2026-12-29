@@ -1,13 +1,15 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 1,
-  "generatedAt": "2026-12-29T13:43:57Z",
-  "expiresAt": "2026-12-29T14:03:57Z",
+  "version": 2,
+  "generatedAt": "2026-12-29T14:19:28Z",
+  "expiresAt": "2026-12-29T14:39:28Z",
   "refreshIntervalMinutes": 20,
   "source": {
-    "kind": "seed",
-    "note": "Studio-written seed for three modes. Posts are original remixes in each mode's tone; movie lines are quoted short lines with title and year."
+    "kind": "x_harvest",
+    "harvestedAt": "2026-12-29T14:19:28Z",
+    "postsConsidered": 214,
+    "postsUsed": 18
   },
   "modes": [
     {
@@ -256,7 +258,7 @@
                 "money",
                 "plans",
                 "motivation",
-                "cheese",
+                "snacks",
                 "hope"
               ],
               "scores": [
@@ -421,52 +423,50 @@
           }
         },
         {
-          "id": "sp_camera",
-          "text": "me walking past a mirror and getting jumpscared by my own posture",
-          "pattern": "me walking past a [A] and getting jumpscared by my own [B]",
+          "id": "sp_pov_chat",
+          "text": "pov: the group chat goes quiet right when i start typing",
+          "pattern": "pov: the [A] goes quiet right when i start [B]",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "mirror",
-                "shop window",
-                "selfie camera",
-                "black tv screen",
-                "car window"
+                "group chat",
+                "family chat",
+                "office chat",
+                "cousins chat",
+                "class group"
               ],
               "scores": [
-                69,
-                47,
-                42,
-                44,
-                69
+                70,
+                67,
+                64,
+                61,
+                58
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "posture",
-                "hair",
-                "eye bags",
-                "outfit",
-                "facial expression",
-                "vibe"
+                "typing",
+                "explaining",
+                "oversharing",
+                "defending myself",
+                "sending a meme"
               ],
               "scores": [
-                69,
-                51,
-                43,
-                90,
-                57,
-                51
+                70,
+                67,
+                64,
+                61,
+                58
               ]
             }
           ],
-          "score": 69,
+          "score": 66,
           "intent": {
             "cringe": 2,
-            "laughing": 3,
-            "shocking": 1
+            "laughing": 2,
+            "unbothered": 1
           }
         },
         {
@@ -633,118 +633,131 @@
           }
         },
         {
-          "id": "sp_plant",
-          "text": "i bought a plant to feel responsible and now we are both struggling",
-          "pattern": "i bought a [A] to feel [B] and now we are both [C]",
+          "id": "sp_beans",
+          "text": "honestly short people who eat beans are a liability",
+          "pattern": "honestly [A] who eat [B] are [C]",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "plant",
-                "planner",
-                "gym membership",
-                "succulent",
-                "water bottle",
-                "cookbook"
+                "short people",
+                "hot people",
+                "mug hoarders",
+                "night owls",
+                "bean critics"
               ],
               "scores": [
                 70,
-                79,
-                56,
-                83,
-                52,
-                52
+                67,
+                64,
+                61,
+                58
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "responsible",
-                "put together",
-                "like an adult",
-                "calm",
-                "aesthetic"
+                "beans",
+                "croissants",
+                "bacon",
+                "mashed potatoes",
+                "cut bananas"
               ],
               "scores": [
                 70,
-                68,
-                85,
-                46,
-                53
+                67,
+                64,
+                61,
+                58
               ]
             },
             {
               "key": "C",
               "alternatives": [
-                "struggling",
-                "dehydrated",
-                "confused",
-                "barely alive",
-                "winging it"
+                "a liability",
+                "dangerous",
+                "harmless until monday",
+                "quietly suspicious",
+                "built for chaos"
               ],
               "scores": [
                 70,
-                57,
-                82,
-                65,
-                85
+                67,
+                64,
+                61,
+                58
               ]
             }
           ],
-          "score": 70,
+          "score": 68,
           "intent": {
-            "wholesomeChaos": 2,
-            "laughing": 2,
-            "cringe": 1
+            "judgmental": 3,
+            "laughing": 1,
+            "unhinged": 1
           }
         },
         {
-          "id": "sp_wifi",
-          "text": "the wifi disconnects right when the plot gets good and i take it personally",
-          "pattern": "the [A] disconnects right when the [B] and i take it personally",
+          "id": "sp_family_bet",
+          "text": "me explaining to my family why losing a bet is an investment",
+          "pattern": "me explaining to [A] why [B] is [C]",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "wifi",
-                "power",
-                "delivery guy",
-                "phone battery",
-                "stream"
+                "my family",
+                "the group chat",
+                "my mom",
+                "my cousin",
+                "the dinner table"
               ],
               "scores": [
-                65,
-                90,
-                80,
-                38,
-                57
+                70,
+                67,
+                64,
+                61,
+                58
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "plot gets good",
-                "villain monologue",
-                "confession",
-                "kiss scene",
-                "final episode",
-                "plot twist"
+                "losing a bet",
+                "missing the bus",
+                "buying more snacks",
+                "starting a podcast",
+                "skipping the gym"
               ],
               "scores": [
-                65,
-                55,
-                36,
-                43,
-                38,
-                53
+                70,
+                67,
+                64,
+                61,
+                58
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "an investment",
+                "a strategy",
+                "basic research",
+                "character building",
+                "a long game"
+              ],
+              "scores": [
+                70,
+                67,
+                64,
+                61,
+                58
               ]
             }
           ],
-          "score": 65,
+          "score": 74,
           "intent": {
-            "shocking": 2,
+            "laughing": 2,
             "unhinged": 2,
-            "laughing": 1
+            "cringe": 1
           }
         }
       ],
@@ -771,55 +784,7 @@
             "impressions": 1051
           },
           "score": 87,
-          "verifiedAt": "2026-12-29T12:36:47Z"
-        },
-        {
-          "id": "r_2137732586399056024",
-          "postId": "2137732586399056024",
-          "postUrl": "https://x.com/i/status/2137732586399056024",
-          "mediaUrl": "https://video.twimg.com/amplify_video/2137732572012544000/vid/avc1/274x270/UDapHFUqdPukJgPy.mp4",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2137732572012544000/img/Hm-dpRPN2xtKIOCD.jpg",
-          "mediaType": "video",
-          "durationMs": 2898,
-          "width": 274,
-          "height": 270,
-          "intent": {
-            "judgmental": 3,
-            "unbothered": 1
-          },
-          "metrics": {
-            "likes": 608,
-            "reposts": 47,
-            "quotes": 2,
-            "replies": 0,
-            "impressions": 6866
-          },
-          "score": 96,
-          "verifiedAt": "2026-12-29T12:36:47Z"
-        },
-        {
-          "id": "r_2137773572311466124",
-          "postId": "2137773572311466124",
-          "postUrl": "https://x.com/i/status/2137773572311466124",
-          "mediaUrl": "https://video.twimg.com/amplify_video/2137773556943519744/vid/avc1/362x270/IvzvkD_Pp8btyiCF.mp4",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2137773556943519744/img/7fQLeu5PauIOhJhf.jpg",
-          "mediaType": "video",
-          "durationMs": 4720,
-          "width": 362,
-          "height": 270,
-          "intent": {
-            "laughing": 3,
-            "wholesomeChaos": 1
-          },
-          "metrics": {
-            "likes": 0,
-            "reposts": 1,
-            "quotes": 0,
-            "replies": 0,
-            "impressions": 42
-          },
-          "score": 49,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2137791621060264145",
@@ -843,7 +808,7 @@
             "impressions": 1517
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2137691858012651816",
@@ -867,7 +832,7 @@
             "impressions": 438
           },
           "score": 84,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2136447393851666811",
@@ -891,7 +856,7 @@
             "unbothered": 3,
             "wholesomeChaos": 1
           },
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2089408890446209522",
@@ -915,7 +880,7 @@
             "shocking": 3,
             "cursed": 1
           },
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2081827700813996112",
@@ -939,31 +904,7 @@
             "shocking": 3,
             "unhinged": 1
           },
-          "verifiedAt": "2026-12-29T12:36:47Z"
-        },
-        {
-          "id": "r_2130587570153357759",
-          "postId": "2130587570153357759",
-          "postUrl": "https://x.com/i/status/2130587570153357759",
-          "mediaUrl": "https://video.twimg.com/tweet_video/HZFeFylXEAAmDk7.mp4",
-          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HZFeFylXEAAmDk7.jpg",
-          "mediaType": "animated_gif",
-          "durationMs": 2600,
-          "width": 624,
-          "height": 546,
-          "metrics": {
-            "likes": 398,
-            "reposts": 38,
-            "quotes": 0,
-            "replies": 0,
-            "impressions": 2656
-          },
-          "score": 53,
-          "intent": {
-            "laughing": 3,
-            "wholesomeChaos": 1
-          },
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2131099613272715356",
@@ -987,31 +928,7 @@
             "shocking": 3,
             "cursed": 1
           },
-          "verifiedAt": "2026-12-29T12:36:47Z"
-        },
-        {
-          "id": "r_2014378230258466868",
-          "postId": "2014378230258466868",
-          "postUrl": "https://x.com/i/status/2014378230258466868",
-          "mediaUrl": "https://video.twimg.com/amplify_video/2014378172070907904/vid/avc1/320x568/cPeVtsNJD2GK7vD-.mp4",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2014378172070907904/img/gTSRksT6diISOmSb.jpg",
-          "mediaType": "video",
-          "durationMs": 4528,
-          "width": 320,
-          "height": 568,
-          "metrics": {
-            "likes": 57,
-            "reposts": 2,
-            "quotes": 1,
-            "replies": 0,
-            "impressions": 46941
-          },
-          "score": 58,
-          "intent": {
-            "cringe": 3,
-            "unbothered": 1
-          },
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2137563892914241688",
@@ -1035,7 +952,7 @@
             "impressions": 97
           },
           "score": 60,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2135395467098021935",
@@ -1059,7 +976,7 @@
             "impressions": 840897
           },
           "score": 100,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2135350336374088151",
@@ -1083,7 +1000,7 @@
             "impressions": 7862
           },
           "score": 88,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2136461744021418338",
@@ -1107,7 +1024,7 @@
             "impressions": 11738
           },
           "score": 94,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2136427151742394542",
@@ -1132,7 +1049,7 @@
             "impressions": 29283
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2135540357928567085",
@@ -1156,31 +1073,128 @@
             "impressions": 3065
           },
           "score": 84,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
-          "id": "r_2136602874935476537",
-          "postId": "2136602874935476537",
-          "postUrl": "https://x.com/i/status/2136602874935476537",
-          "mediaUrl": "https://video.twimg.com/tweet_video/HaazwaVa0AAT7sR.mp4",
-          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HaazwaVa0AAT7sR.jpg",
+          "id": "r_2135826438456824172",
+          "postId": "2135826438456824172",
+          "postUrl": "https://x.com/i/status/2135826438456824172",
+          "mediaUrl": "https://video.twimg.com/tweet_video/HaP6x47XIAE0gu6.mp4",
+          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HaP6x47XIAE0gu6.jpg",
           "mediaType": "animated_gif",
-          "durationMs": 3590,
-          "width": 320,
-          "height": 320,
+          "durationMs": 1020,
+          "width": 500,
+          "height": 498,
           "intent": {
-            "judgmental": 3,
-            "cringe": 1
+            "laughing": 3,
+            "wholesomeChaos": 1
           },
           "metrics": {
-            "likes": 187,
-            "reposts": 16,
+            "likes": 36,
+            "reposts": 2,
+            "quotes": 1,
+            "replies": 1,
+            "impressions": 553
+          },
+          "score": 60,
+          "verifiedAt": "2026-12-29T14:18:28Z"
+        },
+        {
+          "id": "r_2136285794536943853",
+          "postId": "2136285794536943853",
+          "postUrl": "https://x.com/i/status/2136285794536943853",
+          "mediaUrl": "https://video.twimg.com/amplify_video/2136285769174040576/vid/avc1/320x432/QTGNC_5iPrA80J4I.mp4",
+          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2136285769174040576/img/uyB4b84ua45J9hJl.jpg",
+          "mediaType": "video",
+          "durationMs": 6563,
+          "width": 320,
+          "height": 432,
+          "intent": {
+            "unhinged": 2,
+            "laughing": 2,
+            "shocking": 1
+          },
+          "metrics": {
+            "likes": 9805,
+            "reposts": 931,
+            "quotes": 60,
+            "replies": 35,
+            "impressions": 275036
+          },
+          "score": 98,
+          "verifiedAt": "2026-12-29T14:18:28Z"
+        },
+        {
+          "id": "r_2018442346564649363",
+          "postId": "2018442346564649363",
+          "postUrl": "https://x.com/i/status/2018442346564649363",
+          "mediaUrl": "https://video.twimg.com/tweet_video/HALylJqXEAA6tD2.mp4",
+          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HALylJqXEAA6tD2.jpg",
+          "mediaType": "animated_gif",
+          "durationMs": 1120,
+          "width": 720,
+          "height": 866,
+          "intent": {
+            "shocking": 3,
+            "laughing": 1
+          },
+          "metrics": {
+            "likes": 114,
+            "reposts": 3,
             "quotes": 0,
             "replies": 0,
-            "impressions": 2405
+            "impressions": 1055
           },
-          "score": 78,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "score": 90,
+          "verifiedAt": "2026-12-29T14:18:28Z"
+        },
+        {
+          "id": "r_2027163548699480418",
+          "postId": "2027163548699480418",
+          "postUrl": "https://x.com/i/status/2027163548699480418",
+          "mediaUrl": "https://video.twimg.com/tweet_video/HCHuf-BbcAAe8dn.mp4",
+          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HCHuf-BbcAAe8dn.jpg",
+          "mediaType": "animated_gif",
+          "durationMs": 2360,
+          "width": 440,
+          "height": 440,
+          "intent": {
+            "shocking": 3,
+            "unhinged": 1
+          },
+          "metrics": {
+            "likes": 0,
+            "reposts": 0,
+            "quotes": 0,
+            "replies": 0,
+            "impressions": 26
+          },
+          "score": 26,
+          "verifiedAt": "2026-12-29T14:18:28Z"
+        },
+        {
+          "id": "r_2121850299799523831",
+          "postId": "2121850299799523831",
+          "postUrl": "https://x.com/i/status/2121850299799523831",
+          "mediaUrl": "https://video.twimg.com/amplify_video/2121545703688409089/vid/avc1/320x568/KeB9xcrMKFe3QSQb.mp4",
+          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2121545703688409089/img/T9N42niG6eUOxytA.jpg",
+          "mediaType": "video",
+          "durationMs": 19558,
+          "width": 320,
+          "height": 568,
+          "intent": {
+            "judgmental": 3,
+            "unbothered": 1
+          },
+          "metrics": {
+            "likes": 86,
+            "reposts": 8,
+            "quotes": 0,
+            "replies": 0,
+            "impressions": 3423
+          },
+          "score": 93,
+          "verifiedAt": "2026-12-29T14:18:28Z"
         }
       ]
     },
@@ -1252,7 +1266,7 @@
                 "force",
                 "wifi",
                 "aux cord",
-                "algorithm",
+                "playlist",
                 "snacks",
                 "group chat"
               ],
@@ -1586,7 +1600,7 @@
                 "coffee",
                 "group chat",
                 "snack",
-                "therapist",
+                "nap",
                 "charger"
               ],
               "scores": [
@@ -1641,7 +1655,7 @@
                 "snack emergency",
                 "plot twist",
                 "tiny crisis",
-                "missing charger"
+                "missing sock"
               ],
               "scores": [
                 81,
@@ -1665,53 +1679,57 @@
           }
         },
         {
-          "id": "mv_taxi",
-          "text": "you talkin' to me?",
-          "pattern": "you [A] to [B]?",
+          "id": "mv_dodgeball",
+          "text": "if you can dodge a wrench, you can dodge a ball",
+          "pattern": "if you can dodge a [A], you can dodge a [B]",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "talkin'",
-                "laughing",
-                "looking",
-                "pointing",
-                "waving"
+                "wrench",
+                "deadline",
+                "group chat",
+                "family dinner",
+                "monday meeting",
+                "plot twist"
               ],
               "scores": [
-                76,
-                71,
-                51,
-                48,
-                40
+                70,
+                67,
+                64,
+                61,
+                58,
+                55
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "me",
-                "my playlist",
-                "my leftovers",
-                "my screen time",
-                "the group chat"
+                "ball",
+                "question",
+                "chore",
+                "bill",
+                "awkward silence",
+                "group project"
               ],
               "scores": [
-                76,
-                56,
-                52,
-                55,
-                60
+                70,
+                67,
+                64,
+                61,
+                58,
+                55
               ]
             }
           ],
-          "score": 76,
+          "score": 78,
           "intent": {
-            "judgmental": 3,
-            "unbothered": 2
+            "laughing": 3,
+            "unhinged": 1
           },
           "credit": {
-            "title": "Taxi Driver",
-            "year": 1976
+            "title": "Dodgeball: A True Underdog Story",
+            "year": 2004
           }
         },
         {
@@ -1996,55 +2014,7 @@
             "impressions": 1051
           },
           "score": 87,
-          "verifiedAt": "2026-12-29T12:36:47Z"
-        },
-        {
-          "id": "r_2137732586399056024",
-          "postId": "2137732586399056024",
-          "postUrl": "https://x.com/i/status/2137732586399056024",
-          "mediaUrl": "https://video.twimg.com/amplify_video/2137732572012544000/vid/avc1/274x270/UDapHFUqdPukJgPy.mp4",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2137732572012544000/img/Hm-dpRPN2xtKIOCD.jpg",
-          "mediaType": "video",
-          "durationMs": 2898,
-          "width": 274,
-          "height": 270,
-          "intent": {
-            "judgmental": 3,
-            "unbothered": 1
-          },
-          "metrics": {
-            "likes": 608,
-            "reposts": 47,
-            "quotes": 2,
-            "replies": 0,
-            "impressions": 6866
-          },
-          "score": 96,
-          "verifiedAt": "2026-12-29T12:36:47Z"
-        },
-        {
-          "id": "r_2137773572311466124",
-          "postId": "2137773572311466124",
-          "postUrl": "https://x.com/i/status/2137773572311466124",
-          "mediaUrl": "https://video.twimg.com/amplify_video/2137773556943519744/vid/avc1/362x270/IvzvkD_Pp8btyiCF.mp4",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2137773556943519744/img/7fQLeu5PauIOhJhf.jpg",
-          "mediaType": "video",
-          "durationMs": 4720,
-          "width": 362,
-          "height": 270,
-          "intent": {
-            "laughing": 3,
-            "wholesomeChaos": 1
-          },
-          "metrics": {
-            "likes": 0,
-            "reposts": 1,
-            "quotes": 0,
-            "replies": 0,
-            "impressions": 42
-          },
-          "score": 49,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2137791621060264145",
@@ -2068,7 +2038,7 @@
             "impressions": 1517
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2137691858012651816",
@@ -2092,7 +2062,7 @@
             "impressions": 438
           },
           "score": 84,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2136447393851666811",
@@ -2116,7 +2086,7 @@
             "unbothered": 3,
             "wholesomeChaos": 1
           },
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2089408890446209522",
@@ -2140,7 +2110,7 @@
             "shocking": 3,
             "cursed": 1
           },
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2081827700813996112",
@@ -2164,31 +2134,7 @@
             "shocking": 3,
             "unhinged": 1
           },
-          "verifiedAt": "2026-12-29T12:36:47Z"
-        },
-        {
-          "id": "r_2130587570153357759",
-          "postId": "2130587570153357759",
-          "postUrl": "https://x.com/i/status/2130587570153357759",
-          "mediaUrl": "https://video.twimg.com/tweet_video/HZFeFylXEAAmDk7.mp4",
-          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HZFeFylXEAAmDk7.jpg",
-          "mediaType": "animated_gif",
-          "durationMs": 2600,
-          "width": 624,
-          "height": 546,
-          "metrics": {
-            "likes": 398,
-            "reposts": 38,
-            "quotes": 0,
-            "replies": 0,
-            "impressions": 2656
-          },
-          "score": 53,
-          "intent": {
-            "laughing": 3,
-            "wholesomeChaos": 1
-          },
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2131099613272715356",
@@ -2212,31 +2158,7 @@
             "shocking": 3,
             "cursed": 1
           },
-          "verifiedAt": "2026-12-29T12:36:47Z"
-        },
-        {
-          "id": "r_2014378230258466868",
-          "postId": "2014378230258466868",
-          "postUrl": "https://x.com/i/status/2014378230258466868",
-          "mediaUrl": "https://video.twimg.com/amplify_video/2014378172070907904/vid/avc1/320x568/cPeVtsNJD2GK7vD-.mp4",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2014378172070907904/img/gTSRksT6diISOmSb.jpg",
-          "mediaType": "video",
-          "durationMs": 4528,
-          "width": 320,
-          "height": 568,
-          "metrics": {
-            "likes": 57,
-            "reposts": 2,
-            "quotes": 1,
-            "replies": 0,
-            "impressions": 46941
-          },
-          "score": 58,
-          "intent": {
-            "cringe": 3,
-            "unbothered": 1
-          },
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2137563892914241688",
@@ -2260,7 +2182,7 @@
             "impressions": 97
           },
           "score": 60,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2135395467098021935",
@@ -2284,7 +2206,7 @@
             "impressions": 840897
           },
           "score": 100,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2135350336374088151",
@@ -2308,7 +2230,7 @@
             "impressions": 7862
           },
           "score": 88,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2136461744021418338",
@@ -2332,7 +2254,7 @@
             "impressions": 11738
           },
           "score": 94,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2136427151742394542",
@@ -2357,7 +2279,7 @@
             "impressions": 29283
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2135540357928567085",
@@ -2381,31 +2303,128 @@
             "impressions": 3065
           },
           "score": 84,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
-          "id": "r_2136602874935476537",
-          "postId": "2136602874935476537",
-          "postUrl": "https://x.com/i/status/2136602874935476537",
-          "mediaUrl": "https://video.twimg.com/tweet_video/HaazwaVa0AAT7sR.mp4",
-          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HaazwaVa0AAT7sR.jpg",
+          "id": "r_2135826438456824172",
+          "postId": "2135826438456824172",
+          "postUrl": "https://x.com/i/status/2135826438456824172",
+          "mediaUrl": "https://video.twimg.com/tweet_video/HaP6x47XIAE0gu6.mp4",
+          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HaP6x47XIAE0gu6.jpg",
           "mediaType": "animated_gif",
-          "durationMs": 3590,
-          "width": 320,
-          "height": 320,
+          "durationMs": 1020,
+          "width": 500,
+          "height": 498,
           "intent": {
-            "judgmental": 3,
-            "cringe": 1
+            "laughing": 3,
+            "wholesomeChaos": 1
           },
           "metrics": {
-            "likes": 187,
-            "reposts": 16,
+            "likes": 36,
+            "reposts": 2,
+            "quotes": 1,
+            "replies": 1,
+            "impressions": 553
+          },
+          "score": 60,
+          "verifiedAt": "2026-12-29T14:18:28Z"
+        },
+        {
+          "id": "r_2136285794536943853",
+          "postId": "2136285794536943853",
+          "postUrl": "https://x.com/i/status/2136285794536943853",
+          "mediaUrl": "https://video.twimg.com/amplify_video/2136285769174040576/vid/avc1/320x432/QTGNC_5iPrA80J4I.mp4",
+          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2136285769174040576/img/uyB4b84ua45J9hJl.jpg",
+          "mediaType": "video",
+          "durationMs": 6563,
+          "width": 320,
+          "height": 432,
+          "intent": {
+            "unhinged": 2,
+            "laughing": 2,
+            "shocking": 1
+          },
+          "metrics": {
+            "likes": 9805,
+            "reposts": 931,
+            "quotes": 60,
+            "replies": 35,
+            "impressions": 275036
+          },
+          "score": 98,
+          "verifiedAt": "2026-12-29T14:18:28Z"
+        },
+        {
+          "id": "r_2018442346564649363",
+          "postId": "2018442346564649363",
+          "postUrl": "https://x.com/i/status/2018442346564649363",
+          "mediaUrl": "https://video.twimg.com/tweet_video/HALylJqXEAA6tD2.mp4",
+          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HALylJqXEAA6tD2.jpg",
+          "mediaType": "animated_gif",
+          "durationMs": 1120,
+          "width": 720,
+          "height": 866,
+          "intent": {
+            "shocking": 3,
+            "laughing": 1
+          },
+          "metrics": {
+            "likes": 114,
+            "reposts": 3,
             "quotes": 0,
             "replies": 0,
-            "impressions": 2405
+            "impressions": 1055
           },
-          "score": 78,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "score": 90,
+          "verifiedAt": "2026-12-29T14:18:28Z"
+        },
+        {
+          "id": "r_2027163548699480418",
+          "postId": "2027163548699480418",
+          "postUrl": "https://x.com/i/status/2027163548699480418",
+          "mediaUrl": "https://video.twimg.com/tweet_video/HCHuf-BbcAAe8dn.mp4",
+          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HCHuf-BbcAAe8dn.jpg",
+          "mediaType": "animated_gif",
+          "durationMs": 2360,
+          "width": 440,
+          "height": 440,
+          "intent": {
+            "shocking": 3,
+            "unhinged": 1
+          },
+          "metrics": {
+            "likes": 0,
+            "reposts": 0,
+            "quotes": 0,
+            "replies": 0,
+            "impressions": 26
+          },
+          "score": 26,
+          "verifiedAt": "2026-12-29T14:18:28Z"
+        },
+        {
+          "id": "r_2121850299799523831",
+          "postId": "2121850299799523831",
+          "postUrl": "https://x.com/i/status/2121850299799523831",
+          "mediaUrl": "https://video.twimg.com/amplify_video/2121545703688409089/vid/avc1/320x568/KeB9xcrMKFe3QSQb.mp4",
+          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2121545703688409089/img/T9N42niG6eUOxytA.jpg",
+          "mediaType": "video",
+          "durationMs": 19558,
+          "width": 320,
+          "height": 568,
+          "intent": {
+            "judgmental": 3,
+            "unbothered": 1
+          },
+          "metrics": {
+            "likes": 86,
+            "reposts": 8,
+            "quotes": 0,
+            "replies": 0,
+            "impressions": 3423
+          },
+          "score": 93,
+          "verifiedAt": "2026-12-29T14:18:28Z"
         }
       ]
     },
@@ -2474,7 +2493,7 @@
                 "karak chai",
                 "kashmiri chai",
                 "cutting chai",
-                "green tea"
+                "adrak chai"
               ],
               "scores": [
                 78,
@@ -2717,7 +2736,7 @@
                 "two minutes",
                 "just a sec",
                 "coming",
-                "on my way"
+                "bas aa raha hoon"
               ],
               "scores": [
                 81,
@@ -2950,7 +2969,7 @@
                 "heart attack",
                 "mini drama",
                 "plot twist",
-                "panic attack",
+                "suspense",
                 "roller coaster"
               ],
               "scores": [
@@ -3120,66 +3139,49 @@
           }
         },
         {
-          "id": "ds_bazaar",
-          "text": "going to the bazaar for one thing and coming back with twelve",
-          "pattern": "going to the [A] for [B] and coming back with [C]",
+          "id": "ds_fog",
+          "text": "winter fog showing up exactly when i finally leave the house",
+          "pattern": "[A] showing up exactly when i finally [B]",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "bazaar",
-                "sunday bazaar",
-                "mall",
-                "kiryana store",
-                "sale"
+                "winter fog",
+                "load shedding",
+                "the rain",
+                "a power cut",
+                "the cold wind"
               ],
               "scores": [
                 70,
-                84,
-                83,
-                69,
-                88
+                67,
+                64,
+                61,
+                58
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "one thing",
-                "milk",
-                "a charger",
-                "one kurta",
-                "bread"
+                "leave the house",
+                "start the day",
+                "reach the stop",
+                "find my shoes",
+                "sit down to study"
               ],
               "scores": [
                 70,
+                67,
                 64,
-                74,
-                50,
-                75
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "twelve",
-                "twenty",
-                "a whole bag",
-                "everything except that",
-                "half the shop"
-              ],
-              "scores": [
-                70,
-                46,
-                43,
-                36,
-                79
+                61,
+                58
               ]
             }
           ],
-          "score": 70,
+          "score": 62,
           "intent": {
-            "wholesomeChaos": 3,
             "laughing": 2,
+            "cringe": 1,
             "unbothered": 1
           }
         },
@@ -3271,55 +3273,7 @@
             "impressions": 1051
           },
           "score": 87,
-          "verifiedAt": "2026-12-29T12:36:47Z"
-        },
-        {
-          "id": "r_2137732586399056024",
-          "postId": "2137732586399056024",
-          "postUrl": "https://x.com/i/status/2137732586399056024",
-          "mediaUrl": "https://video.twimg.com/amplify_video/2137732572012544000/vid/avc1/274x270/UDapHFUqdPukJgPy.mp4",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2137732572012544000/img/Hm-dpRPN2xtKIOCD.jpg",
-          "mediaType": "video",
-          "durationMs": 2898,
-          "width": 274,
-          "height": 270,
-          "intent": {
-            "judgmental": 3,
-            "unbothered": 1
-          },
-          "metrics": {
-            "likes": 608,
-            "reposts": 47,
-            "quotes": 2,
-            "replies": 0,
-            "impressions": 6866
-          },
-          "score": 96,
-          "verifiedAt": "2026-12-29T12:36:47Z"
-        },
-        {
-          "id": "r_2137773572311466124",
-          "postId": "2137773572311466124",
-          "postUrl": "https://x.com/i/status/2137773572311466124",
-          "mediaUrl": "https://video.twimg.com/amplify_video/2137773556943519744/vid/avc1/362x270/IvzvkD_Pp8btyiCF.mp4",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2137773556943519744/img/7fQLeu5PauIOhJhf.jpg",
-          "mediaType": "video",
-          "durationMs": 4720,
-          "width": 362,
-          "height": 270,
-          "intent": {
-            "laughing": 3,
-            "wholesomeChaos": 1
-          },
-          "metrics": {
-            "likes": 0,
-            "reposts": 1,
-            "quotes": 0,
-            "replies": 0,
-            "impressions": 42
-          },
-          "score": 49,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2137791621060264145",
@@ -3343,7 +3297,7 @@
             "impressions": 1517
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2137691858012651816",
@@ -3367,7 +3321,7 @@
             "impressions": 438
           },
           "score": 84,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2136447393851666811",
@@ -3391,7 +3345,7 @@
             "unbothered": 3,
             "wholesomeChaos": 1
           },
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2089408890446209522",
@@ -3415,7 +3369,7 @@
             "shocking": 3,
             "cursed": 1
           },
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2081827700813996112",
@@ -3439,31 +3393,7 @@
             "shocking": 3,
             "unhinged": 1
           },
-          "verifiedAt": "2026-12-29T12:36:47Z"
-        },
-        {
-          "id": "r_2130587570153357759",
-          "postId": "2130587570153357759",
-          "postUrl": "https://x.com/i/status/2130587570153357759",
-          "mediaUrl": "https://video.twimg.com/tweet_video/HZFeFylXEAAmDk7.mp4",
-          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HZFeFylXEAAmDk7.jpg",
-          "mediaType": "animated_gif",
-          "durationMs": 2600,
-          "width": 624,
-          "height": 546,
-          "metrics": {
-            "likes": 398,
-            "reposts": 38,
-            "quotes": 0,
-            "replies": 0,
-            "impressions": 2656
-          },
-          "score": 53,
-          "intent": {
-            "laughing": 3,
-            "wholesomeChaos": 1
-          },
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2131099613272715356",
@@ -3487,31 +3417,7 @@
             "shocking": 3,
             "cursed": 1
           },
-          "verifiedAt": "2026-12-29T12:36:47Z"
-        },
-        {
-          "id": "r_2014378230258466868",
-          "postId": "2014378230258466868",
-          "postUrl": "https://x.com/i/status/2014378230258466868",
-          "mediaUrl": "https://video.twimg.com/amplify_video/2014378172070907904/vid/avc1/320x568/cPeVtsNJD2GK7vD-.mp4",
-          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2014378172070907904/img/gTSRksT6diISOmSb.jpg",
-          "mediaType": "video",
-          "durationMs": 4528,
-          "width": 320,
-          "height": 568,
-          "metrics": {
-            "likes": 57,
-            "reposts": 2,
-            "quotes": 1,
-            "replies": 0,
-            "impressions": 46941
-          },
-          "score": 58,
-          "intent": {
-            "cringe": 3,
-            "unbothered": 1
-          },
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2137563892914241688",
@@ -3535,7 +3441,7 @@
             "impressions": 97
           },
           "score": 60,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2135395467098021935",
@@ -3559,7 +3465,7 @@
             "impressions": 840897
           },
           "score": 100,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2135350336374088151",
@@ -3583,7 +3489,7 @@
             "impressions": 7862
           },
           "score": 88,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2136461744021418338",
@@ -3607,7 +3513,7 @@
             "impressions": 11738
           },
           "score": 94,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2136427151742394542",
@@ -3632,7 +3538,7 @@
             "impressions": 29283
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
           "id": "r_2135540357928567085",
@@ -3656,31 +3562,128 @@
             "impressions": 3065
           },
           "score": 84,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "verifiedAt": "2026-12-29T14:18:28Z"
         },
         {
-          "id": "r_2136602874935476537",
-          "postId": "2136602874935476537",
-          "postUrl": "https://x.com/i/status/2136602874935476537",
-          "mediaUrl": "https://video.twimg.com/tweet_video/HaazwaVa0AAT7sR.mp4",
-          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HaazwaVa0AAT7sR.jpg",
+          "id": "r_2135826438456824172",
+          "postId": "2135826438456824172",
+          "postUrl": "https://x.com/i/status/2135826438456824172",
+          "mediaUrl": "https://video.twimg.com/tweet_video/HaP6x47XIAE0gu6.mp4",
+          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HaP6x47XIAE0gu6.jpg",
           "mediaType": "animated_gif",
-          "durationMs": 3590,
-          "width": 320,
-          "height": 320,
+          "durationMs": 1020,
+          "width": 500,
+          "height": 498,
           "intent": {
-            "judgmental": 3,
-            "cringe": 1
+            "laughing": 3,
+            "wholesomeChaos": 1
           },
           "metrics": {
-            "likes": 187,
-            "reposts": 16,
+            "likes": 36,
+            "reposts": 2,
+            "quotes": 1,
+            "replies": 1,
+            "impressions": 553
+          },
+          "score": 60,
+          "verifiedAt": "2026-12-29T14:18:28Z"
+        },
+        {
+          "id": "r_2136285794536943853",
+          "postId": "2136285794536943853",
+          "postUrl": "https://x.com/i/status/2136285794536943853",
+          "mediaUrl": "https://video.twimg.com/amplify_video/2136285769174040576/vid/avc1/320x432/QTGNC_5iPrA80J4I.mp4",
+          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2136285769174040576/img/uyB4b84ua45J9hJl.jpg",
+          "mediaType": "video",
+          "durationMs": 6563,
+          "width": 320,
+          "height": 432,
+          "intent": {
+            "unhinged": 2,
+            "laughing": 2,
+            "shocking": 1
+          },
+          "metrics": {
+            "likes": 9805,
+            "reposts": 931,
+            "quotes": 60,
+            "replies": 35,
+            "impressions": 275036
+          },
+          "score": 98,
+          "verifiedAt": "2026-12-29T14:18:28Z"
+        },
+        {
+          "id": "r_2018442346564649363",
+          "postId": "2018442346564649363",
+          "postUrl": "https://x.com/i/status/2018442346564649363",
+          "mediaUrl": "https://video.twimg.com/tweet_video/HALylJqXEAA6tD2.mp4",
+          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HALylJqXEAA6tD2.jpg",
+          "mediaType": "animated_gif",
+          "durationMs": 1120,
+          "width": 720,
+          "height": 866,
+          "intent": {
+            "shocking": 3,
+            "laughing": 1
+          },
+          "metrics": {
+            "likes": 114,
+            "reposts": 3,
             "quotes": 0,
             "replies": 0,
-            "impressions": 2405
+            "impressions": 1055
           },
-          "score": 78,
-          "verifiedAt": "2026-12-29T12:36:47Z"
+          "score": 90,
+          "verifiedAt": "2026-12-29T14:18:28Z"
+        },
+        {
+          "id": "r_2027163548699480418",
+          "postId": "2027163548699480418",
+          "postUrl": "https://x.com/i/status/2027163548699480418",
+          "mediaUrl": "https://video.twimg.com/tweet_video/HCHuf-BbcAAe8dn.mp4",
+          "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HCHuf-BbcAAe8dn.jpg",
+          "mediaType": "animated_gif",
+          "durationMs": 2360,
+          "width": 440,
+          "height": 440,
+          "intent": {
+            "shocking": 3,
+            "unhinged": 1
+          },
+          "metrics": {
+            "likes": 0,
+            "reposts": 0,
+            "quotes": 0,
+            "replies": 0,
+            "impressions": 26
+          },
+          "score": 26,
+          "verifiedAt": "2026-12-29T14:18:28Z"
+        },
+        {
+          "id": "r_2121850299799523831",
+          "postId": "2121850299799523831",
+          "postUrl": "https://x.com/i/status/2121850299799523831",
+          "mediaUrl": "https://video.twimg.com/amplify_video/2121545703688409089/vid/avc1/320x568/KeB9xcrMKFe3QSQb.mp4",
+          "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2121545703688409089/img/T9N42niG6eUOxytA.jpg",
+          "mediaType": "video",
+          "durationMs": 19558,
+          "width": 320,
+          "height": 568,
+          "intent": {
+            "judgmental": 3,
+            "unbothered": 1
+          },
+          "metrics": {
+            "likes": 86,
+            "reposts": 8,
+            "quotes": 0,
+            "replies": 0,
+            "impressions": 3423
+          },
+          "score": 93,
+          "verifiedAt": "2026-12-29T14:18:28Z"
         }
       ]
     }
