@@ -1,15 +1,15 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 19,
-  "generatedAt": "2026-12-29T20:01:48Z",
-  "expiresAt": "2026-12-29T21:01:48Z",
+  "version": 20,
+  "generatedAt": "2026-12-29T21:08:38Z",
+  "expiresAt": "2026-12-29T22:08:38Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-29T19:59:00Z",
-    "postsConsidered": 530,
-    "postsUsed": 60,
+    "harvestedAt": "2026-12-29T21:08:38Z",
+    "postsConsidered": 558,
+    "postsUsed": 62,
     "pipeline": "v5"
   },
   "modes": [
@@ -569,56 +569,6 @@
           "evergreen": true
         },
         {
-          "id": "sp_x2136930979151294854",
-          "text": "Standing up from my couch and frowning at the TV every time Dr. House shows he cares about someone more than he lets on",
-          "pattern": "Standing up from my [A] and frowning at the TV every time Dr. House shows he [B] more than he lets on",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "couch",
-                "bed",
-                "armchair",
-                "floor",
-                "kitchen"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "cares about someone",
-                "has feelings",
-                "is nice",
-                "is soft",
-                "likes someone"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 33,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2136930979151294854",
-          "postedAt": "2026-12-26T21:03:42.000Z",
-          "evergreen": true
-        },
-        {
           "id": "sp_x2137444370466943303",
           "text": "I don't think the opening scene of Saving Private Ryan is as hard to watch as everyone says. It's just an old man walking through a cemetery?? Not that scary to me...",
           "pattern": "I don't think the opening scene of [A] is as hard to watch as everyone says. It's just an [B]?? Not that scary to me...",
@@ -819,56 +769,6 @@
           "evergreen": true
         },
         {
-          "id": "sp_x1853254701921509626",
-          "text": "dragging the little stick figure guy onto the map to do a google street view is one of the weirdest ux things. i hate grabbing that little man",
-          "pattern": "dragging the little stick figure guy onto the map to do a [A] is one of the weirdest ux things. i hate grabbing that [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "google street view",
-                "the map",
-                "street view",
-                "the little map",
-                "online maps"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "little man",
-                "tiny guy",
-                "little dude",
-                "small man",
-                "peg guy"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 100,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "1853254701921509626",
-          "postedAt": "2024-11-04T01:55:27.000Z",
-          "evergreen": true
-        },
-        {
           "id": "sp_x1845430880891961479",
           "text": "literally everyone on earth is ok with calling frankenstein's monster just \"frankenstein\" except for the guy from jamiroquai who does not want to be known as jamiroquai. its literally one guy stopping it",
           "pattern": "literally everyone on earth is ok with calling [A]'s monster just \"frankenstein\" except for the guy from [B] who does not want to be known as jamiroquai. its literally one guy stopping it",
@@ -966,6 +866,108 @@
           "sourceKind": "x_post",
           "sourcePostId": "2135913277045825760",
           "postedAt": "2026-12-24T01:39:43.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "sp_x2137398504725385552",
+          "text": "You're not alone in the universe, you're just being ignored.",
+          "pattern": "You're not [A] in the universe, you're just being [B].",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "alone",
+                "lost",
+                "forgotten",
+                "stranded",
+                "invisible"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "ignored",
+                "overlooked",
+                "avoided",
+                "muted",
+                "skipped"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 57,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 2,
+            "unhinged": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2137398504725385552",
+          "postedAt": "2026-12-28T04:01:29.000Z",
+          "evergreen": false
+        },
+        {
+          "id": "sp_x2125644123692818655",
+          "text": "If someone asked you “what did the 90s smell like?” what would you reply? I’d say CK One and cigarettes.",
+          "pattern": "If someone asked you “what did the [A] smell like?” what would you reply? I’d say [B].",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "90s",
+                "80s",
+                "2000s",
+                "nineties",
+                "old days"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "CK One and cigarettes",
+                "hairspray and rain",
+                "old books and soap",
+                "petrol and rain",
+                "chalk and crayons"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 62,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 1,
+            "cringe": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2125644123692818655",
+          "postedAt": "2026-11-25T17:33:46.000Z",
           "evergreen": true
         }
       ],
@@ -2273,6 +2275,114 @@
             "title": "The Simpsons",
             "year": 1989
           }
+        },
+        {
+          "id": "mv_x2116532122445926500",
+          "text": "I hate every ape I see. From chimpan-A to chimpan-Z.",
+          "pattern": "I hate every [A] I see. From [B] to chimpan-Z.",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "ape",
+                "monkey",
+                "chimp",
+                "gorilla",
+                "baboon"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "chimpan-A",
+                "monkey-A",
+                "gorilla-A",
+                "baboon-A",
+                "orang-A"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 63,
+          "intent": {
+            "laughing": 3,
+            "unhinged": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2116532122445926500",
+          "postedAt": "2026-10-31T14:05:55.000Z",
+          "evergreen": true,
+          "credit": {
+            "title": "The Simpsons",
+            "year": 1989
+          }
+        },
+        {
+          "id": "mv_x2060405983076372838",
+          "text": "what if A24 produced seinfeld",
+          "pattern": "what if [A] produced [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "A24",
+                "HBO",
+                "Pixar",
+                "the BBC",
+                "a soap opera"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "seinfeld",
+                "friends",
+                "cheers",
+                "frasier",
+                "the office"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 61,
+          "intent": {
+            "laughing": 2,
+            "unhinged": 2
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2060405983076372838",
+          "postedAt": "2026-05-29T17:00:41.000Z",
+          "evergreen": true,
+          "credit": {
+            "title": "Seinfeld",
+            "year": 1989
+          }
         }
       ],
       "reactions": [
@@ -2867,106 +2977,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2137836398635880827",
           "postedAt": "2026-12-29T09:01:31.000Z",
-          "evergreen": false
-        },
-        {
-          "id": "ds_x2137905894092419129",
-          "text": "a late apology without a nap is just a sleepy pigeon",
-          "pattern": "a [A] without a nap is just a [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "late apology",
-                "long apology",
-                "sorry text",
-                "apology",
-                "late reply"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "sleepy pigeon",
-                "tired pigeon",
-                "sleepy cat",
-                "nap",
-                "pigeon"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 48,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137905894092419129",
-          "postedAt": "2026-12-29T13:37:40.000Z",
-          "evergreen": false
-        },
-        {
-          "id": "ds_x2137871700804972707",
-          "text": "mug hoarders who eat mashed potatoes are harmless until monday",
-          "pattern": "[A] who eat [B] are harmless until monday",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "mug hoarders",
-                "spoon hoarders",
-                "plate hoarders",
-                "cup collectors",
-                "tupperware hoarders"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "mashed potatoes",
-                "daal",
-                "khichdi",
-                "porridge",
-                "rice pudding"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 42,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137871700804972707",
-          "postedAt": "2026-12-29T11:21:47.000Z",
           "evergreen": false
         },
         {
@@ -4067,6 +4077,123 @@
           "sourceKind": "x_post",
           "sourcePostId": "2134773226723230127",
           "postedAt": "2026-12-20T22:09:34.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "ds_x2137584891130974715",
+          "text": "was snacking on dry fruit n amma tossed an orange into the mix",
+          "pattern": "was snacking on [A] n [B] tossed an [C] into the mix",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "dry fruit",
+                "mixed nuts",
+                "roasted chana",
+                "dates",
+                "peanuts"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "amma",
+                "ami",
+                "khala",
+                "nani",
+                "baji"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "orange",
+                "apple",
+                "kinnow",
+                "banana",
+                "guava"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 61,
+          "intent": {
+            "laughing": 2,
+            "wholesomeChaos": 2
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2137584891130974715",
+          "postedAt": "2026-12-28T16:22:07.000Z",
+          "evergreen": false
+        },
+        {
+          "id": "ds_x2132898752373342483",
+          "text": "Mere andar ka “2027 will be my year” bolne wala insan margya",
+          "pattern": "Mere andar ka “[A]” bolne wala [B] margya",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "2027 will be my year",
+                "next year will be my year",
+                "kal se gym",
+                "2027 is my year",
+                "ab se serious"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "insan",
+                "banda",
+                "ladka",
+                "shaks",
+                "insaan"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 86,
+          "intent": {
+            "laughing": 3,
+            "unbothered": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2132898752373342483",
+          "postedAt": "2026-12-15T18:01:04.000Z",
           "evergreen": true
         }
       ],
