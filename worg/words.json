@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "version": 29,
-  "generatedAt": "2026-12-29T17:36:03Z",
-  "expiresAt": "2026-12-29T17:56:03Z",
+  "version": 30,
+  "generatedAt": "2026-12-29T17:56:46Z",
+  "expiresAt": "2026-12-29T18:16:46Z",
   "refreshIntervalMinutes": 20,
   "source": {
     "kind": "x_harvest",
-    "harvestedAt": "2026-12-29T17:32:38.234Z",
-    "postsConsidered": 199,
-    "postsUsed": 199
+    "harvestedAt": "2026-12-29T17:54:01Z",
+    "postsConsidered": 224,
+    "postsUsed": 174
   },
   "rating": {
     "scale": "shitpostScore1to10",
@@ -51,71 +51,71 @@
     {
       "id": "eat_are",
       "pattern": "[A] who eat [B] are [C]",
-      "score": 96,
+      "score": 97,
       "intent": {
         "judgmental": 3,
         "unhinged": 1
       },
       "slots": {
         "A": [
-          "mango poets",
-          "raisin clerks",
-          "pickle captains",
-          "custard judges",
-          "halwa scholars",
-          "kulfi historians",
-          "falooda fans",
-          "jalebi theorists",
-          "nihari critics",
-          "chapli poets",
-          "seekh librarians",
-          "daal archivists",
-          "raita diplomats",
-          "lassi captains",
-          "suji poets",
-          "sohan clerks",
-          "kheer captains",
-          "rabri judges"
+          "pickle poets",
+          "soup librarians",
+          "noodle judges",
+          "cereal captains",
+          "jam archivists",
+          "dumpling clerks",
+          "waffle historians",
+          "olive diplomats",
+          "bean scholars",
+          "toast cartographers",
+          "porridge fans",
+          "bagel theorists",
+          "lentil poets",
+          "omelette critics",
+          "chutney scholars",
+          "paratha poets",
+          "samosa librarians",
+          "kheer critics"
         ],
         "B": [
-          "warm custard",
-          "cold kheer",
-          "spicy nihari",
-          "plain daal",
-          "sweet falooda",
-          "crisp jalebi",
-          "soft kulcha",
-          "buttered roti",
-          "mint raita",
-          "mango lassi",
-          "fried pakora",
-          "cheese paratha",
-          "aloo samosa",
-          "chicken tikka",
-          "warm suji halwa",
-          "soft sohan",
-          "crisp papri",
-          "sweet rabri"
+          "cold porridge",
+          "steamed buns",
+          "honey toast",
+          "boiled eggs",
+          "cucumber sandwiches",
+          "tomato toast",
+          "rice pudding",
+          "corn soup",
+          "apple tart",
+          "bean stew",
+          "milk toast",
+          "potato cakes",
+          "lemon rice",
+          "plain khichdi",
+          "butter naan",
+          "sweet lassi",
+          "roasted chana",
+          "mint chutney"
         ],
         "C": [
-          "a quiet legend",
-          "built for seconds",
-          "oddly ceremonial",
-          "secretly prepared",
-          "a gentle scandal",
-          "the lunch committee",
-          "harmless until tea",
-          "a small parade",
-          "professionally snacky",
-          "not entirely awake",
-          "suspiciously calm",
-          "the quiet host",
-          "a polite storm",
-          "built for chai",
-          "a quiet supper",
-          "built for winters",
-          "oddly cozy",
-          "the chai council"
+          "a polite menace",
+          "built for leftovers",
+          "a tiny scandal",
+          "oddly trustworthy",
+          "secretly delightful",
+          "a walking nap",
+          "professionally cozy",
+          "the snack council",
+          "not entirely serious",
+          "a gentle disaster",
+          "suspiciously prepared",
+          "the quiet champion",
+          "harmless until lunch",
+          "a small celebration",
+          "a polite legend",
+          "quietly overprepared",
+          "a quiet picnic",
+          "built for soup"
         ]
       },
       "slotScores": {
@@ -244,93 +244,93 @@
       },
       "sources": [
         {
-          "postId": "2137661589276770741",
-          "url": "https://x.com/i/status/2137661589276770741",
-          "likes": 4849,
-          "reposts": 467
+          "postId": "2137688313758986719",
+          "url": "https://x.com/i/status/2137688313758986719",
+          "likes": 236,
+          "reposts": 4
         },
         {
-          "postId": "2137318609156489224",
-          "url": "https://x.com/i/status/2137318609156489224",
-          "likes": 222,
-          "reposts": 7
+          "postId": "2137539829147799622",
+          "url": "https://x.com/i/status/2137539829147799622",
+          "likes": 160,
+          "reposts": 5
         },
         {
-          "postId": "2137308841893052903",
-          "url": "https://x.com/i/status/2137308841893052903",
-          "likes": 67,
-          "reposts": 26
+          "postId": "2137383531173097894",
+          "url": "https://x.com/i/status/2137383531173097894",
+          "likes": 49,
+          "reposts": 15
         }
       ]
     },
     {
       "id": "me_explaining",
       "pattern": "me explaining to [A] why [B] is [C]",
-      "score": 96,
+      "score": 97,
       "intent": {
         "cringe": 2,
         "unhinged": 1
       },
       "slots": {
         "A": [
-          "the chai stall",
-          "the fruit cart",
-          "a sleepy cashier",
-          "the bakery auntie",
-          "the photocopy shop",
-          "a patient cousin",
-          "the hostel cook",
-          "my study partner",
-          "the canteen uncle",
-          "a quiet neighbor",
-          "the parcel uncle",
-          "the bus uncle",
-          "a curious auntie",
-          "the reception uncle",
-          "the chai wala",
-          "a sleepy cousin",
-          "the corner uncle",
-          "the tuck uncle"
+          "the corner shop",
+          "the ticket clerk",
+          "a sleepy guard",
+          "the bakery counter",
+          "the photocopy desk",
+          "a patient uncle",
+          "the hostel warden",
+          "my lab mate",
+          "the canteen auntie",
+          "a quiet tutor",
+          "the parcel desk",
+          "the bus conductor",
+          "a curious neighbor",
+          "the reception desk",
+          "the fruit seller",
+          "a sleepy librarian",
+          "the photocopy uncle",
+          "my hostel roommate"
         ],
         "B": [
-          "saving the last samosa",
-          "labeling the masala jars",
-          "hiding the good cup",
-          "rewatching the drama",
-          "sorting mismatched dupattas",
-          "keeping a chai map",
-          "folding the shawls twice",
-          "collecting hotel soaps",
-          "alphabetizing the spices",
-          "saving every receipt",
-          "watering one plant",
-          "making paratha at midnight",
-          "hiding eid envelopes",
-          "counting leftover fries",
-          "saving the last sohan",
-          "labeling the razai pile",
-          "hiding the spare muffler",
-          "sorting winter socks"
+          "saving the last biscuit",
+          "labeling the spice jars",
+          "hiding the good mug",
+          "rewatching the ending",
+          "sorting mismatched socks",
+          "keeping a snack map",
+          "folding the laundry twice",
+          "alphabetizing the teas",
+          "saving every napkin",
+          "making toast at midnight",
+          "hiding birthday candles",
+          "counting the leftover fries",
+          "saving window seats",
+          "rewriting the grocery list",
+          "stacking the clean plates",
+          "saving the last cookie",
+          "labeling the jam jars",
+          "hiding the spare spoon"
         ],
         "C": [
-          "a family tradition",
-          "deeply practical",
-          "a small ceremony",
-          "basically science",
-          "personal growth",
-          "a tiny triumph",
-          "necessary planning",
-          "a private hobby",
-          "a household rule",
-          "quietly essential",
-          "a noble habit",
-          "basic manners",
-          "a sensible ritual",
-          "a tiny festival",
-          "personal planning",
-          "a quiet victory",
-          "a family custom",
-          "oddly responsible"
+          "a quiet tradition",
+          "deeply necessary",
+          "a small ritual",
+          "basically research",
+          "character growth",
+          "a tiny victory",
+          "a private science",
+          "a household duty",
+          "a noble chore",
+          "basic hospitality",
+          "a sensible habit",
+          "a tiny ceremony",
+          "perfectly ordinary",
+          "a careful system",
+          "a weekend ritual",
+          "mildly important",
+          "a quiet hobby",
+          "deeply ordinary"
         ]
       },
       "slotScores": {
@@ -459,93 +459,93 @@
       },
       "sources": [
         {
-          "postId": "2137661589276770741",
-          "url": "https://x.com/i/status/2137661589276770741",
-          "likes": 4849,
-          "reposts": 467
+          "postId": "2137688313758986719",
+          "url": "https://x.com/i/status/2137688313758986719",
+          "likes": 236,
+          "reposts": 4
         },
         {
-          "postId": "2137318609156489224",
-          "url": "https://x.com/i/status/2137318609156489224",
-          "likes": 222,
-          "reposts": 7
+          "postId": "2137539829147799622",
+          "url": "https://x.com/i/status/2137539829147799622",
+          "likes": 160,
+          "reposts": 5
         },
         {
-          "postId": "2137308841893052903",
-          "url": "https://x.com/i/status/2137308841893052903",
-          "likes": 67,
-          "reposts": 26
+          "postId": "2137383531173097894",
+          "url": "https://x.com/i/status/2137383531173097894",
+          "likes": 49,
+          "reposts": 15
         }
       ]
     },
     {
       "id": "just_wearing",
       "pattern": "[A] is just [B] wearing [C]",
-      "score": 96,
+      "score": 97,
       "intent": {
         "laughing": 2,
         "wholesomeChaos": 2
       },
       "slots": {
         "A": [
-          "a monday meeting",
-          "a family briefing",
-          "a lunch plan",
-          "a soft reminder",
-          "a group vote",
-          "a rainy chore",
-          "a polite no",
-          "a tiny promise",
-          "a hostel rule",
-          "a canteen rumor",
-          "a quiet notice",
-          "a sunday talk",
-          "a parcel note",
-          "a cousin invite",
-          "a winter memo",
-          "a dinner notice",
-          "a soft lecture",
-          "a group notice"
+          "a monday briefing",
+          "a family update",
+          "a lunch invitation",
+          "a soft complaint",
+          "a group decision",
+          "a rainy errand",
+          "a polite refusal",
+          "a hostel notice",
+          "a quiet roll call",
+          "a sunday lecture",
+          "a parcel update",
+          "a cousin invitation",
+          "a library fine",
+          "a surprise dawat",
+          "a late attendance",
+          "a gentle reminder",
+          "a tuesday reminder",
+          "a quiet errand"
         ],
         "B": [
-          "a sleepy kheer",
-          "a confused kulcha",
-          "a tired samovar",
-          "a dramatic pigeon",
-          "a bored remote",
-          "a sleepy pakora",
-          "a confused nihari",
-          "a tired scooter",
-          "a nervous barfi",
-          "a dramatic urn",
-          "a bored halwa",
-          "a sleepy tikka",
-          "a confused tawa",
-          "a tired blackboard",
-          "a sleepy sohan",
-          "a sleepy rabri",
-          "a confused papri",
-          "a tired muffler"
+          "a sleepy dumpling",
+          "a confused biscuit",
+          "a tired teapot",
+          "a dramatic goldfish",
+          "a bored stapler",
+          "a sleepy samosa",
+          "a confused paratha",
+          "a tired rickshaw",
+          "a nervous ladoo",
+          "a dramatic kettle",
+          "a bored jalebi",
+          "a confused tiffin",
+          "a tired chalkboard",
+          "a nervous lantern",
+          "a dramatic thermos",
+          "a bored cushion",
+          "a sleepy register",
+          "a sleepy biscuit tin"
         ],
         "C": [
-          "a silk waistcoat",
-          "a tiny cap",
-          "a paper badge",
-          "a borrowed shawl",
-          "a neat kurta",
-          "a soft chador",
-          "a paper crown",
-          "a tiny topi",
-          "a polite achkan",
-          "a cloth apron",
-          "a silver bangle",
-          "a paper sash",
-          "a soft muffler",
-          "a neat belt",
-          "a wool muffler",
-          "a tiny shawl",
-          "a soft jacket",
-          "a wool cap"
+          "a velvet waistcoat",
+          "a tiny fez",
+          "a paper medal",
+          "a borrowed dupatta",
+          "a neat waistcoat",
+          "a soft shawl",
+          "a paper crownlet",
+          "a tiny turban",
+          "a polite sherwani",
+          "a silver anklet",
+          "a paper sashlet",
+          "a neat waist belt",
+          "a quiet shawl",
+          "a little topi",
+          "a wool scarf",
+          "a paper hat",
+          "a tiny bow",
+          "a cloth belt"
         ]
       },
       "slotScores": {
@@ -674,73 +674,73 @@
       },
       "sources": [
         {
-          "postId": "2137661589276770741",
-          "url": "https://x.com/i/status/2137661589276770741",
-          "likes": 4849,
-          "reposts": 467
+          "postId": "2137688313758986719",
+          "url": "https://x.com/i/status/2137688313758986719",
+          "likes": 236,
+          "reposts": 4
         },
         {
-          "postId": "2137318609156489224",
-          "url": "https://x.com/i/status/2137318609156489224",
-          "likes": 222,
-          "reposts": 7
+          "postId": "2137539829147799622",
+          "url": "https://x.com/i/status/2137539829147799622",
+          "likes": 160,
+          "reposts": 5
         },
         {
-          "postId": "2137308841893052903",
-          "url": "https://x.com/i/status/2137308841893052903",
-          "likes": 67,
-          "reposts": 26
+          "postId": "2137383531173097894",
+          "url": "https://x.com/i/status/2137383531173097894",
+          "likes": 49,
+          "reposts": 15
         }
       ]
     },
     {
       "id": "no_thoughts",
       "pattern": "no thoughts just [A] and [B]",
-      "score": 96,
+      "score": 97,
       "intent": {
         "unbothered": 3,
         "unhinged": 1
       },
       "slots": {
         "A": [
-          "a quiet radio",
-          "soft quilts",
-          "a folded shawl",
-          "a warm cup",
-          "slow rain",
-          "a quiet lane",
-          "one clean cup",
-          "a quiet roof",
-          "a folded letter",
-          "a warm samovar",
-          "a brass diya",
-          "a clay bowl",
-          "a wool scarf",
-          "a quiet terrace",
-          "soft steam",
-          "a folded muffler",
-          "a clay kettle",
-          "warm doodh"
+          "a quiet fan",
+          "soft blankets",
+          "a folded sweater",
+          "a warm bowl",
+          "slow footsteps",
+          "a quiet courtyard",
+          "one clean mug",
+          "a quiet window",
+          "a folded note",
+          "a warm kettle",
+          "a brass lamp",
+          "a clay cup",
+          "a wool shawl",
+          "a quiet balcony",
+          "a steel tiffin",
+          "a cotton quilt",
+          "a wooden stool",
+          "a brass tray"
         ],
         "B": [
-          "a slow friday",
-          "a soft night",
-          "a dim lounge",
-          "a late brunch",
-          "a quiet doze",
-          "a slow stroll",
-          "a blank evening",
-          "a soft fog",
-          "a long yawn",
-          "a sleepy hour",
-          "a quiet close",
-          "a slow mist",
-          "a dim balcony",
-          "a late morning",
-          "a late dinner",
-          "a slow dusk",
-          "a warm supper",
-          "a quiet dawn"
+          "a slow sunday",
+          "a soft evening",
+          "a dim kitchen",
+          "a late breakfast",
+          "a quiet nap",
+          "a slow walk",
+          "a blank afternoon",
+          "a soft rain",
+          "a long stretch",
+          "a sleepy pause",
+          "a quiet ending",
+          "a slow drizzle",
+          "a dim veranda",
+          "a late sunrise walk",
+          "a quiet rooftop",
+          "a soft dusk",
+          "a slow ceiling fan",
+          "a warm courtyard"
         ]
       },
       "slotScores": {
@@ -829,93 +829,93 @@
       },
       "sources": [
         {
-          "postId": "2137661589276770741",
-          "url": "https://x.com/i/status/2137661589276770741",
-          "likes": 4849,
-          "reposts": 467
+          "postId": "2137688313758986719",
+          "url": "https://x.com/i/status/2137688313758986719",
+          "likes": 236,
+          "reposts": 4
         },
         {
-          "postId": "2137318609156489224",
-          "url": "https://x.com/i/status/2137318609156489224",
-          "likes": 222,
-          "reposts": 7
+          "postId": "2137539829147799622",
+          "url": "https://x.com/i/status/2137539829147799622",
+          "likes": 160,
+          "reposts": 5
         },
         {
-          "postId": "2137308841893052903",
-          "url": "https://x.com/i/status/2137308841893052903",
-          "likes": 67,
-          "reposts": 26
+          "postId": "2137383531173097894",
+          "url": "https://x.com/i/status/2137383531173097894",
+          "likes": 49,
+          "reposts": 15
         }
       ]
     },
     {
       "id": "what_if",
       "pattern": "what if [A] is just [B] wearing [C]",
-      "score": 96,
+      "score": 97,
       "intent": {
         "unhinged": 2,
         "laughing": 2
       },
       "slots": {
         "A": [
-          "a calendar ping",
-          "a shared list",
-          "a quiet alert",
-          "a monday note",
-          "a tiny due date",
-          "a grocery ping",
-          "a weekend text",
-          "a polite reminder",
-          "a study ping",
-          "a family note",
-          "a quiet update",
-          "a lunch reminder",
-          "a hostel ping",
-          "a canteen note",
-          "a winter note",
-          "a shared ping",
-          "a quiet memo",
-          "a chai note"
+          "a calendar alert",
+          "a shared checklist",
+          "a quiet ping",
+          "a monday memo",
+          "a tiny deadline",
+          "a shared grocery note",
+          "a weekend message",
+          "a polite nudge",
+          "a study reminder",
+          "a family ping",
+          "a quiet announcement",
+          "a lunch plan",
+          "a hostel notice",
+          "a canteen rumor",
+          "a parcel update",
+          "a library fine",
+          "a cousin invitation",
+          "a gentle reminder"
         ],
         "B": [
-          "a sleepy barfi",
-          "a confused kheer",
-          "a tired samovar",
-          "a dramatic pigeon",
-          "a bored remote",
-          "a sleepy tikka",
-          "a confused nihari",
-          "a tired scooter",
-          "a nervous kulcha",
-          "a dramatic urn",
-          "a bored halwa",
-          "a sleepy pakora",
-          "a confused tawa",
-          "a tired blackboard",
-          "a confused sohan",
-          "a sleepy rabri",
-          "a confused papri",
-          "a tired muffler"
+          "a sleepy biscuit",
+          "a confused dumpling",
+          "a tired teapot",
+          "a dramatic goldfish",
+          "a bored stapler",
+          "a sleepy samosa",
+          "a confused paratha",
+          "a tired rickshaw",
+          "a nervous ladoo",
+          "a dramatic kettle",
+          "a bored jalebi",
+          "a confused tiffin",
+          "a tired chalkboard",
+          "a nervous lantern",
+          "a dramatic thermos",
+          "a bored cushion",
+          "a sleepy register",
+          "a sleepy biscuit tin"
         ],
         "C": [
-          "a silk waistcoat",
-          "a tiny cap",
-          "a paper badge",
-          "a borrowed shawl",
-          "a neat kurta",
-          "a soft chador",
-          "a paper crown",
-          "a tiny topi",
-          "a polite achkan",
-          "a cloth apron",
-          "a silver bangle",
-          "a paper sash",
-          "a soft muffler",
-          "a neat belt",
-          "a wool muffler",
-          "a tiny shawl",
-          "a soft jacket",
-          "a wool cap"
+          "a velvet waistcoat",
+          "a tiny fez",
+          "a paper medal",
+          "a borrowed dupatta",
+          "a neat waistcoat",
+          "a soft shawl",
+          "a paper crownlet",
+          "a tiny turban",
+          "a polite sherwani",
+          "a silver anklet",
+          "a paper sashlet",
+          "a neat waist belt",
+          "a quiet shawl",
+          "a little topi",
+          "a wool scarf",
+          "a paper hat",
+          "a tiny bow",
+          "a cloth belt"
         ]
       },
       "slotScores": {
@@ -1044,29 +1044,29 @@
       },
       "sources": [
         {
-          "postId": "2137661589276770741",
-          "url": "https://x.com/i/status/2137661589276770741",
-          "likes": 4849,
-          "reposts": 467
+          "postId": "2137688313758986719",
+          "url": "https://x.com/i/status/2137688313758986719",
+          "likes": 236,
+          "reposts": 4
         },
         {
-          "postId": "2137318609156489224",
-          "url": "https://x.com/i/status/2137318609156489224",
-          "likes": 222,
-          "reposts": 7
+          "postId": "2137539829147799622",
+          "url": "https://x.com/i/status/2137539829147799622",
+          "likes": 160,
+          "reposts": 5
         },
         {
-          "postId": "2137308841893052903",
-          "url": "https://x.com/i/status/2137308841893052903",
-          "likes": 67,
-          "reposts": 26
+          "postId": "2137383531173097894",
+          "url": "https://x.com/i/status/2137383531173097894",
+          "likes": 49,
+          "reposts": 15
         }
       ]
     },
     {
       "id": "nobody_the_way",
       "pattern": "nobody [A] [B] the way i do",
-      "score": 96,
+      "score": 97,
       "intent": {
         "cringe": 2,
         "wholesomeChaos": 1,
@@ -1074,44 +1074,44 @@
       },
       "slots": {
         "A": [
-          "tidies",
-          "narrates",
-          "schedules",
-          "postpones",
-          "bookmarks",
-          "rehearses",
-          "catalogues",
-          "inventories",
-          "dramatizes",
-          "supervises",
-          "interrupts",
-          "applauds",
-          "negotiates",
-          "audits",
-          "toasts",
-          "slices",
-          "steeps",
-          "ladles"
+          "reorganizes",
+          "celebrates",
+          "reheats",
+          "renames",
+          "unwraps",
+          "misplaces",
+          "butters",
+          "stirs",
+          "stacks",
+          "marinates",
+          "defrosts",
+          "recounts",
+          "rescues",
+          "guards",
+          "salutes",
+          "polishes",
+          "collects",
+          "hides"
         ],
         "B": [
-          "the last samosa",
-          "the corner slice",
-          "a tiny mixtape",
-          "cold kulchas",
-          "rainy terraces",
-          "leftover halwa",
-          "a steel dabba",
-          "quiet lanes",
-          "a popcorn bowl",
-          "the good cup",
-          "midnight doodh patti",
-          "a folded razai",
-          "sunday nihari",
-          "the last jalebi",
-          "the last sohan",
-          "the corner kheer",
-          "a tiny kettle",
-          "cold papri"
+          "the last biscuit",
+          "the corner piece",
+          "a tiny playlist",
+          "cold parathas",
+          "rainy rooftops",
+          "leftover kheer",
+          "a steel tiffin",
+          "quiet verandas",
+          "a popped corn bowl",
+          "the good mug",
+          "midnight chai",
+          "a folded shawl",
+          "sunday leftovers",
+          "a clay cup",
+          "rainy balconies",
+          "the corner seat",
+          "a warm thermos",
+          "the last cookie"
         ]
       },
       "slotScores": {
@@ -1200,29 +1200,29 @@
       },
       "sources": [
         {
-          "postId": "2137661589276770741",
-          "url": "https://x.com/i/status/2137661589276770741",
-          "likes": 4849,
-          "reposts": 467
+          "postId": "2137688313758986719",
+          "url": "https://x.com/i/status/2137688313758986719",
+          "likes": 236,
+          "reposts": 4
         },
         {
-          "postId": "2137318609156489224",
-          "url": "https://x.com/i/status/2137318609156489224",
-          "likes": 222,
-          "reposts": 7
+          "postId": "2137539829147799622",
+          "url": "https://x.com/i/status/2137539829147799622",
+          "likes": 160,
+          "reposts": 5
         },
         {
-          "postId": "2137308841893052903",
-          "url": "https://x.com/i/status/2137308841893052903",
-          "likes": 67,
-          "reposts": 26
+          "postId": "2137383531173097894",
+          "url": "https://x.com/i/status/2137383531173097894",
+          "likes": 49,
+          "reposts": 15
         }
       ]
     },
     {
       "id": "without_wearing",
       "pattern": "[A] without [B] is just [C] wearing [D]",
-      "score": 96,
+      "score": 97,
       "intent": {
         "judgmental": 2,
         "cringe": 1,
@@ -1230,84 +1230,84 @@
       },
       "slots": {
         "A": [
-          "a study plan",
-          "a chore list",
-          "a fresh diary",
-          "a habit chart",
-          "a tidy desk",
-          "a morning chart",
-          "a savings box",
-          "a reading list",
-          "a packing chart",
-          "a hostel roster",
-          "a kitchen list",
-          "a laundry chart",
-          "a revision list",
-          "a bazaar chart",
-          "a winter diary",
-          "a chore diary",
-          "a fresh planner",
-          "a habit diary"
+          "a study chart",
+          "a chore rota",
+          "a fresh notebook",
+          "a habit list",
+          "a tidy shelf",
+          "a morning list",
+          "a savings jar",
+          "a reading plan",
+          "a packing list",
+          "a hostel timetable",
+          "a kitchen roster",
+          "a laundry rota",
+          "a revision chart",
+          "a bazaar list",
+          "a quiet timetable",
+          "a shelf plan",
+          "a snack roster",
+          "a weekend roster"
         ],
         "B": [
-          "a spare pen",
-          "a quiet kettle",
-          "a folded note",
-          "a second pen",
-          "a clean dabba",
-          "a spare cable",
-          "a warm scarf",
-          "a tiny diary",
-          "a spare bulb",
-          "a quiet corner",
-          "a second cup",
-          "a folded receipt",
-          "a spare key",
-          "a clean bowl",
-          "a spare cup",
-          "a quiet bulb",
-          "a folded muffler",
-          "a clean samovar"
+          "a quiet brass kettle",
+          "a folded list",
+          "a second pencil",
+          "a clean tiffin",
+          "a spare charger cable",
+          "a warm shawl",
+          "a tiny notebook",
+          "a quiet corner seat",
+          "a folded napkin note",
+          "a clean plate",
+          "a tiny alarm",
+          "a quiet bookmark",
+          "a second helping",
+          "a quiet lamp",
+          "a folded napkin",
+          "a clean spoon",
+          "a tiny bell",
+          "a spare coaster"
         ],
         "C": [
-          "a sleepy tikka",
-          "a confused kheer",
-          "a tired scooter",
-          "a nervous barfi",
-          "a dramatic urn",
-          "a bored halwa",
-          "a sleepy pakora",
-          "a confused dabba",
-          "a tired blackboard",
-          "a nervous diya",
-          "a dramatic flask",
-          "a bored pillow",
-          "a sleepy ledger",
-          "a confused spoon",
-          "a confused sohan",
-          "a nervous quilt",
-          "a dramatic pillow",
-          "a bored rabri"
+          "a sleepy samosa",
+          "a confused paratha",
+          "a tired rickshaw",
+          "a nervous ladoo",
+          "a dramatic kettle",
+          "a bored jalebi",
+          "a confused tiffin",
+          "a tired chalkboard",
+          "a nervous lantern",
+          "a dramatic thermos",
+          "a bored cushion",
+          "a sleepy register",
+          "a confused ladle",
+          "a tired lantern",
+          "a nervous tiffin",
+          "a dramatic samosa",
+          "a bored rickshaw",
+          "a sleepy teapot"
         ],
         "D": [
-          "a silk waistcoat",
-          "a tiny cap",
-          "a paper badge",
-          "a borrowed shawl",
-          "a neat kurta",
-          "a soft chador",
-          "a paper crown",
-          "a tiny topi",
-          "a polite achkan",
-          "a cloth apron",
-          "a silver bangle",
-          "a paper sash",
-          "a soft muffler",
-          "a neat belt",
-          "a wool muffler",
-          "a tiny shawl",
-          "a soft jacket",
-          "a wool cap"
+          "a velvet waistcoat",
+          "a tiny fez",
+          "a paper medal",
+          "a borrowed dupatta",
+          "a neat waistcoat",
+          "a soft shawl",
+          "a paper crownlet",
+          "a tiny turban",
+          "a polite sherwani",
+          "a silver anklet",
+          "a paper sashlet",
+          "a neat waist belt",
+          "a quiet shawl",
+          "a little topi",
+          "a wool scarf",
+          "a paper hat",
+          "a tiny bow",
+          "a cloth belt"
         ]
       },
       "slotScores": {
@@ -1476,29 +1476,29 @@
       },
       "sources": [
         {
-          "postId": "2137661589276770741",
-          "url": "https://x.com/i/status/2137661589276770741",
-          "likes": 4849,
-          "reposts": 467
+          "postId": "2137688313758986719",
+          "url": "https://x.com/i/status/2137688313758986719",
+          "likes": 236,
+          "reposts": 4
         },
         {
-          "postId": "2137318609156489224",
-          "url": "https://x.com/i/status/2137318609156489224",
-          "likes": 222,
-          "reposts": 7
+          "postId": "2137539829147799622",
+          "url": "https://x.com/i/status/2137539829147799622",
+          "likes": 160,
+          "reposts": 5
         },
         {
-          "postId": "2137308841893052903",
-          "url": "https://x.com/i/status/2137308841893052903",
-          "likes": 67,
-          "reposts": 26
+          "postId": "2137383531173097894",
+          "url": "https://x.com/i/status/2137383531173097894",
+          "likes": 49,
+          "reposts": 15
         }
       ]
     },
     {
       "id": "braincell_vacation",
       "pattern": "my last brain cell is [A] during [B]",
-      "score": 96,
+      "score": 97,
       "intent": {
         "unhinged": 2,
         "cringe": 1,
@@ -1506,44 +1506,44 @@
       },
       "slots": {
         "A": [
-          "lost in the laundry",
-          "gone for jalebi",
-          "daydreaming loudly",
-          "hiding behind a cup",
-          "napping in a drawer",
-          "hiding in the dabba",
-          "out buying barfi",
-          "lost near the kettle",
-          "napping under a razai",
-          "gone to find doodh patti",
-          "hiding in a slipper",
-          "out for a pakora",
-          "napping beside the fan",
-          "lost in the cupboard",
-          "gone for kheer",
-          "daydreaming quietly",
-          "napping in a shawl",
-          "hiding in the samovar"
+          "gone for biscuits",
+          "hiding behind a mug",
+          "hiding in the tiffin",
+          "out buying jalebi",
+          "napping under a shawl",
+          "gone to find chai",
+          "out for a samosa",
+          "gone on a biscuit run",
+          "hiding under a notebook",
+          "out counting spoons",
+          "napping in the tiffin",
+          "gone for soup",
+          "napping beside a lamp",
+          "hiding in a mitten",
+          "out looking for toast",
+          "lost behind the sofa",
+          "daydreaming at lunch",
+          "gone to boil water"
         ],
         "B": [
-          "a sudden test",
-          "a surprise guest",
-          "a quiet briefing",
-          "a late homework",
-          "a surprise reunion",
-          "a hostel check",
-          "a surprise dawat",
-          "a late arrival",
-          "a cousin quiz",
-          "a canteen rush",
-          "a surprise visit",
-          "a quiet viva",
-          "a late parcel",
-          "a sudden mehmaan",
-          "a surprise dinner",
-          "a late project",
-          "a surprise chai",
-          "a late visitor"
+          "a sudden quiz",
+          "a surprise visitor",
+          "a quiet meeting",
+          "a late assignment",
+          "a hostel roll call",
+          "a late attendance",
+          "a surprise inspection",
+          "a sudden dawat",
+          "a surprise roll call",
+          "a late bazaar trip",
+          "a sudden group project",
+          "a surprise phone call",
+          "a quiet deadline",
+          "a late family dinner",
+          "a sudden group chat",
+          "a surprise school run",
+          "a late train",
+          "a sudden visitor"
         ]
       },
       "slotScores": {
@@ -1632,30 +1632,30 @@
       },
       "sources": [
         {
-          "postId": "2137661589276770741",
-          "url": "https://x.com/i/status/2137661589276770741",
-          "likes": 4849,
-          "reposts": 467
+          "postId": "2137688313758986719",
+          "url": "https://x.com/i/status/2137688313758986719",
+          "likes": 236,
+          "reposts": 4
         },
         {
-          "postId": "2137318609156489224",
-          "url": "https://x.com/i/status/2137318609156489224",
-          "likes": 222,
-          "reposts": 7
+          "postId": "2137539829147799622",
+          "url": "https://x.com/i/status/2137539829147799622",
+          "likes": 160,
+          "reposts": 5
         },
         {
-          "postId": "2137308841893052903",
-          "url": "https://x.com/i/status/2137308841893052903",
-          "likes": 67,
-          "reposts": 26
+          "postId": "2137383531173097894",
+          "url": "https://x.com/i/status/2137383531173097894",
+          "likes": 49,
+          "reposts": 15
         }
       ]
     }
   ],
   "reactionsMeta": {
     "kind": "x_harvest",
-    "harvestedAt": "2026-12-29T17:03:26Z",
-    "verifiedAt": "2026-12-29T17:36:03Z"
+    "harvestedAt": "2026-12-29T17:56:46Z",
+    "verifiedAt": "2026-12-29T17:56:46Z"
   },
   "reactions": [
     {
@@ -1680,7 +1680,7 @@
         "impressions": 1051
       },
       "score": 87,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2137791621060264145",
@@ -1704,7 +1704,7 @@
         "impressions": 1517
       },
       "score": 90,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2136447393851666811",
@@ -1728,31 +1728,7 @@
         "unbothered": 3,
         "wholesomeChaos": 1
       },
-      "verifiedAt": "2026-12-29T17:03:26Z"
-    },
-    {
-      "id": "r_2089408890446209522",
-      "postId": "2089408890446209522",
-      "postUrl": "https://x.com/i/status/2089408890446209522",
-      "mediaUrl": "https://video.twimg.com/amplify_video/2089408876965666817/vid/avc1/440x270/luFDLDcX-KCvXMqj.mp4",
-      "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2089408876965666817/img/HReFDmECmjIMMbk1.jpg",
-      "mediaType": "video",
-      "durationMs": 4180,
-      "width": 440,
-      "height": 270,
-      "metrics": {
-        "likes": 716,
-        "reposts": 109,
-        "quotes": 0,
-        "replies": 0,
-        "impressions": 28376
-      },
-      "score": 74,
-      "intent": {
-        "shocking": 3,
-        "cursed": 1
-      },
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2135395467098021935",
@@ -1776,7 +1752,7 @@
         "impressions": 840897
       },
       "score": 100,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2135350336374088151",
@@ -1800,7 +1776,7 @@
         "impressions": 7862
       },
       "score": 88,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2136461744021418338",
@@ -1824,7 +1800,7 @@
         "impressions": 11738
       },
       "score": 94,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2136427151742394542",
@@ -1849,7 +1825,7 @@
         "impressions": 29283
       },
       "score": 96,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2135540357928567085",
@@ -1873,7 +1849,7 @@
         "impressions": 3065
       },
       "score": 84,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2136285794536943853",
@@ -1898,7 +1874,7 @@
         "impressions": 275036
       },
       "score": 98,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2018442346564649363",
@@ -1922,7 +1898,7 @@
         "impressions": 1055
       },
       "score": 90,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2121850299799523831",
@@ -1946,7 +1922,7 @@
         "impressions": 3423
       },
       "score": 93,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2136909819403792615",
@@ -1970,7 +1946,7 @@
         "impressions": 565
       },
       "score": 78,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2137237501961998548",
@@ -1994,7 +1970,7 @@
         "impressions": 418
       },
       "score": 74,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2062161319349141990",
@@ -2019,7 +1995,7 @@
         "impressions": 22247
       },
       "score": 92,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
       "id": "r_2027532337135632750",
@@ -2043,56 +2019,81 @@
         "impressions": 438
       },
       "score": 77,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "verifiedAt": "2026-12-29T17:56:46Z"
     },
     {
-      "id": "r_2092811639242252313",
-      "postId": "2092811639242252313",
-      "postUrl": "https://x.com/i/status/2092811639242252313",
-      "mediaUrl": "https://video.twimg.com/amplify_video/2092811472464125952/vid/avc1/480x270/UTk4mmHgP6-bKRhG.mp4?tag=14",
-      "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2092811472464125952/img/bvF33s1qkBSOFlU9.jpg",
+      "id": "r_2136607242312880574",
+      "postId": "2136607242312880574",
+      "postUrl": "https://x.com/i/status/2136607242312880574",
+      "mediaUrl": "https://video.twimg.com/amplify_video/2136417791750066176/vid/avc1/292x270/tVHVb5v6KXMW3vxk.mp4",
+      "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2136417791750066176/img/KITk5ZW05vUEgsbD.jpg",
       "mediaType": "video",
-      "durationMs": 3287,
-      "width": 480,
+      "durationMs": 2407,
+      "width": 292,
       "height": 270,
-      "intent": {
-        "judgmental": 3,
-        "unbothered": 2
-      },
-      "metrics": {
-        "likes": 1,
-        "reposts": 0,
-        "quotes": 0,
-        "replies": 0,
-        "impressions": 302
-      },
-      "score": 64,
-      "verifiedAt": "2026-12-29T17:03:26Z"
-    },
-    {
-      "id": "r_2019115789685780839",
-      "postId": "2019115789685780839",
-      "postUrl": "https://x.com/i/status/2019115789685780839",
-      "mediaUrl": "https://video.twimg.com/tweet_video/HAH4Kt9W0AAP3JJ.mp4",
-      "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HAH4Kt9W0AAP3JJ.jpg",
-      "mediaType": "animated_gif",
-      "durationMs": 1700,
-      "width": 540,
-      "height": 450,
       "intent": {
         "judgmental": 2,
         "unbothered": 2,
-        "laughing": 1
+        "cringe": 1
       },
       "metrics": {
-        "likes": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "replies": 0,
-        "impressions": 5
+        "likes": 3425,
+        "reposts": 249,
+        "quotes": 4,
+        "replies": 5,
+        "impressions": 24646
       },
-      "score": 14,
-      "verifiedAt": "2026-12-29T17:03:26Z"
+      "score": 96,
+      "verifiedAt": "2026-12-29T17:56:46Z"
+    },
+    {
+      "id": "r_2135826438456824172",
+      "postId": "2135826438456824172",
+      "postUrl": "https://x.com/i/status/2135826438456824172",
+      "mediaUrl": "https://video.twimg.com/tweet_video/HaP6x47XIAE0gu6.mp4",
+      "previewUrl": "https://pbs.twimg.com/tweet_video_thumb/HaP6x47XIAE0gu6.jpg",
+      "mediaType": "animated_gif",
+      "durationMs": 1020,
+      "width": 500,
+      "height": 498,
+      "intent": {
+        "laughing": 3,
+        "wholesomeChaos": 1
+      },
+      "metrics": {
+        "likes": 36,
+        "reposts": 2,
+        "quotes": 1,
+        "replies": 1,
+        "impressions": 555
+      },
+      "score": 48,
+      "verifiedAt": "2026-12-29T17:56:46Z"
+    },
+    {
+      "id": "r_2136159036068229385",
+      "postId": "2136159036068229385",
+      "postUrl": "https://x.com/i/status/2136159036068229385",
+      "mediaUrl": "https://video.twimg.com/amplify_video/2136146648409460736/vid/avc1/482x270/JP8_peRW6GzKnWYa.mp4",
+      "previewUrl": "https://pbs.twimg.com/amplify_video_thumb/2136146648409460736/img/PgQTrK3U_5rukw7-.jpg",
+      "mediaType": "video",
+      "durationMs": 4960,
+      "width": 482,
+      "height": 270,
+      "intent": {
+        "judgmental": 3,
+        "unbothered": 1,
+        "cringe": 1
+      },
+      "metrics": {
+        "likes": 145,
+        "reposts": 12,
+        "quotes": 0,
+        "replies": 1,
+        "impressions": 1944
+      },
+      "score": 72,
+      "verifiedAt": "2026-12-29T17:56:46Z"
     }
   ]
 }
