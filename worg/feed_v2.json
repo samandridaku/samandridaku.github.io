@@ -1,15 +1,15 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 2,
-  "generatedAt": "2026-12-29T14:19:28Z",
-  "expiresAt": "2026-12-29T14:39:28Z",
+  "version": 3,
+  "generatedAt": "2026-12-29T14:39:03Z",
+  "expiresAt": "2026-12-29T14:59:03Z",
   "refreshIntervalMinutes": 20,
   "source": {
     "kind": "x_harvest",
-    "harvestedAt": "2026-12-29T14:19:28Z",
-    "postsConsidered": 214,
-    "postsUsed": 18
+    "harvestedAt": "2026-12-29T14:39:03Z",
+    "postsConsidered": 211,
+    "postsUsed": 16
   },
   "modes": [
     {
@@ -308,15 +308,15 @@
                 "economy",
                 "ecosystem",
                 "legal system",
-                "culture"
+                "night shift"
               ],
               "scores": [
-                76,
-                46,
-                59,
-                67,
-                53,
-                85
+                74,
+                61,
+                66,
+                70,
+                58,
+                64
               ]
             }
           ],
@@ -758,6 +758,134 @@
             "laughing": 2,
             "unhinged": 2,
             "cringe": 1
+          }
+        },
+        {
+          "id": "sp_group_boom",
+          "text": "the group chat stays quiet for three days and then explodes at 1am with a meme nobody asked for",
+          "pattern": "the [A] stays quiet for [B] and then explodes at [C] with a meme nobody asked for",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "group chat",
+                "family chat",
+                "office chat",
+                "cousins chat",
+                "class group"
+              ],
+              "scores": [
+                78,
+                70,
+                70,
+                70,
+                70
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "three days",
+                "two days",
+                "a whole week",
+                "four days",
+                "five days"
+              ],
+              "scores": [
+                78,
+                70,
+                70,
+                70,
+                70
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "1am",
+                "2am",
+                "midnight",
+                "3am",
+                "dawn"
+              ],
+              "scores": [
+                78,
+                70,
+                70,
+                70,
+                70
+              ]
+            }
+          ],
+          "score": 86,
+          "intent": {
+            "unhinged": 2,
+            "laughing": 3,
+            "wholesomeChaos": 1
+          }
+        },
+        {
+          "id": "sp_brain_coffee",
+          "text": "my brain at 2am planning to rebuild my entire life before coffee",
+          "pattern": "my brain at [A] planning to [B] before [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "2am",
+                "3am",
+                "1am",
+                "midnight",
+                "4am"
+              ],
+              "scores": [
+                78,
+                70,
+                70,
+                70,
+                70
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "rebuild my entire life",
+                "fix every problem",
+                "start a new routine",
+                "rewrite my personality",
+                "organize everything"
+              ],
+              "scores": [
+                78,
+                70,
+                70,
+                70,
+                70
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "coffee",
+                "breakfast",
+                "sunrise",
+                "noon",
+                "lunch"
+              ],
+              "scores": [
+                78,
+                70,
+                70,
+                70,
+                70
+              ]
+            }
+          ],
+          "score": 64,
+          "intent": {
+            "unhinged": 2,
+            "cringe": 1,
+            "laughing": 2
           }
         }
       ],
@@ -1211,11 +1339,11 @@
               "key": "A",
               "alternatives": [
                 "offer",
-                "deal",
-                "proposal",
-                "sandwich",
-                "playlist",
-                "group chat invite"
+                "opportunity",
+                "invitation",
+                "omelette",
+                "ultimatum",
+                "olive branch"
               ],
               "scores": [
                 88,
@@ -1319,14 +1447,14 @@
                 "side-eyeing",
                 "judging",
                 "screenshotting",
-                "unfollowing"
+                "waving at"
               ],
               "scores": [
                 80,
                 54,
                 77,
                 65,
-                75
+                55
               ]
             },
             {
@@ -1528,10 +1656,10 @@
               "key": "A",
               "alternatives": [
                 "mama",
-                "my therapist",
-                "the group chat",
+                "therapist",
+                "group chat",
                 "grandma",
-                "my landlord"
+                "landlord"
               ],
               "scores": [
                 79,
@@ -1549,7 +1677,7 @@
                 "mismatched socks",
                 "unopened emails",
                 "mystery snacks",
-                "group projects"
+                "odd socks"
               ],
               "scores": [
                 79,
@@ -1557,7 +1685,7 @@
                 68,
                 67,
                 84,
-                65
+                52
               ]
             }
           ],
@@ -1709,7 +1837,7 @@
                 "question",
                 "chore",
                 "bill",
-                "awkward silence",
+                "weird silence",
                 "group project"
               ],
               "scores": [
@@ -1988,6 +2116,57 @@
           "credit": {
             "title": "Game of Thrones",
             "year": 2011
+          }
+        },
+        {
+          "id": "mv_animalcrackers",
+          "text": "one morning i shot an elephant in my pajamas",
+          "pattern": "one morning i shot an [A] in my [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "elephant",
+                "ostrich",
+                "iguana",
+                "owl",
+                "otter"
+              ],
+              "scores": [
+                78,
+                70,
+                70,
+                70,
+                70
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "pajamas",
+                "slippers",
+                "bathrobe",
+                "hoodie",
+                "socks"
+              ],
+              "scores": [
+                78,
+                70,
+                70,
+                70,
+                70
+              ]
+            }
+          ],
+          "score": 80,
+          "intent": {
+            "laughing": 3,
+            "unhinged": 1,
+            "wholesomeChaos": 1
+          },
+          "credit": {
+            "title": "Animal Crackers",
+            "year": 1930
           }
         }
       ],
@@ -2858,14 +3037,14 @@
                 "triple",
                 "four times",
                 "whatever he wants",
-                "a small fortune"
+                "a holiday rate"
               ],
               "scores": [
                 76,
                 48,
                 58,
                 84,
-                61
+                58
               ]
             }
           ],
@@ -2905,14 +3084,14 @@
                 "hair dryer",
                 "phone charger",
                 "bathroom",
-                "mirror"
+                "comb"
               ],
               "scores": [
                 83,
                 78,
                 60,
                 70,
-                69
+                50
               ]
             },
             {
@@ -3016,7 +3195,7 @@
                 "samosa",
                 "pakora",
                 "jalebi",
-                "gol gappay",
+                "gol gappa",
                 "biscuit",
                 "spring roll"
               ],
@@ -3053,14 +3232,14 @@
                 "doodh patti",
                 "lassi",
                 "chai",
-                "rooh afza"
+                "sweet lassi"
               ],
               "scores": [
                 72,
                 82,
                 66,
                 87,
-                80
+                60
               ]
             }
           ],
@@ -3247,6 +3426,68 @@
             "unhinged": 2,
             "laughing": 3,
             "wholesomeChaos": 1
+          }
+        },
+        {
+          "id": "ds_five_minutes",
+          "text": "every family says they are leaving in five minutes and then takes an hour",
+          "pattern": "every [A] says they are leaving in [B] and then takes [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "family",
+                "shaadi family",
+                "desi family",
+                "joint family",
+                "mehmaan family"
+              ],
+              "scores": [
+                78,
+                70,
+                70,
+                70,
+                70
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "five minutes",
+                "two minutes",
+                "ten minutes",
+                "a minute"
+              ],
+              "scores": [
+                78,
+                70,
+                70,
+                70
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "an hour",
+                "half a day",
+                "forever",
+                "three hours",
+                "the whole evening"
+              ],
+              "scores": [
+                78,
+                70,
+                70,
+                70,
+                70
+              ]
+            }
+          ],
+          "score": 70,
+          "intent": {
+            "laughing": 3,
+            "wholesomeChaos": 2,
+            "cringe": 1
           }
         }
       ],
