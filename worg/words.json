@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "version": 34,
-  "generatedAt": "2026-12-29T19:17:15Z",
-  "expiresAt": "2026-12-29T19:37:15Z",
+  "version": 35,
+  "generatedAt": "2026-12-29T20:01:38Z",
+  "expiresAt": "2026-12-29T20:21:38Z",
   "refreshIntervalMinutes": 20,
   "source": {
     "kind": "x_harvest",
-    "harvestedAt": "2026-12-29T19:17:15Z",
-    "postsConsidered": 199,
-    "postsUsed": 199
+    "harvestedAt": "2026-12-29T20:01:38Z",
+    "postsConsidered": 50,
+    "postsUsed": 8
   },
   "rating": {
     "scale": "shitpostScore1to10",
@@ -63,19 +63,19 @@
           "cake enthusiasts",
           "pretentious foodies",
           "morning people",
-          "chai loyalists",
-          "snooze professionals",
-          "quiet rebels",
-          "snack philosophers",
-          "weekend hermits",
-          "playlist curators",
-          "fridge inspectors",
-          "group chat lurkers",
-          "nap strategists",
-          "toast enthusiasts",
-          "rainy day readers",
-          "kettle whisperers",
-          "sofa diplomats"
+          "blanket critics",
+          "midnight bakers",
+          "window shoppers",
+          "receipt collectors",
+          "balcony gardeners",
+          "bus stop poets",
+          "leftover experts",
+          "calendar doodlers",
+          "quiet overthinkers",
+          "sock detectives",
+          "tea philosophers",
+          "couch historians",
+          "snack diplomats"
         ],
         "B": [
           "cake for breakfast",
@@ -83,19 +83,19 @@
           "dry oats",
           "banana sushi",
           "sushi",
-          "leftover biryani",
-          "toast with jam",
-          "butter biscuits",
-          "peanut butter toast",
-          "garlic yogurt",
-          "cold paratha",
-          "spicy omelette",
-          "aloo paratha",
-          "cardamom tea",
-          "butter croissant",
-          "jam sandwiches",
-          "masala omelette",
-          "coconut biscuits"
+          "midnight cereal",
+          "cold pizza crust",
+          "mango lassi",
+          "cheese toast",
+          "spicy noodles",
+          "butter naan",
+          "date biscuits",
+          "lemon cake",
+          "fried eggs",
+          "honey porridge",
+          "masala fries",
+          "plain yogurt",
+          "cinnamon toast"
         ],
         "C": [
           "absolutely feral",
@@ -103,19 +103,19 @@
           "living the dream",
           "dangerous before noon",
           "quietly chaotic evil",
-          "secretly legendary",
-          "chaos with manners",
-          "dangerously calm",
-          "a whole mood",
-          "born ready",
-          "mildly suspicious",
-          "elite snackers",
-          "soft villains",
-          "certified legends",
-          "oddly wise",
-          "tiny anarchists",
-          "snack royalty",
-          "politely unhinged"
+          "secretly iconic",
+          "calmly chaotic",
+          "oddly prepared",
+          "quietly elite",
+          "mildly legendary",
+          "softly dramatic",
+          "basically royalty",
+          "harmlessly strange",
+          "deeply snackwise",
+          "politely chaotic",
+          "tiny masterminds",
+          "unexpected heroes",
+          "gently unstoppable"
         ]
       },
       "slotScores": {
@@ -250,22 +250,22 @@
       },
       "sources": [
         {
-          "postId": "2137534954779161062",
-          "url": "https://x.com/i/status/2137534954779161062",
-          "likes": 41,
-          "reposts": 2
+          "postId": "2137561815068336584",
+          "url": "https://x.com/i/status/2137561815068336584",
+          "likes": 0,
+          "reposts": 0
         },
         {
-          "postId": "2137844673876008993",
-          "url": "https://x.com/i/status/2137844673876008993",
-          "likes": 55,
-          "reposts": 3
+          "postId": "2137944853871013941",
+          "url": "https://x.com/i/status/2137944853871013941",
+          "likes": 2,
+          "reposts": 0
         },
         {
-          "postId": "2137767749568909778",
-          "url": "https://x.com/i/status/2137767749568909778",
-          "likes": 38,
-          "reposts": 4
+          "postId": "2137515095806923096",
+          "url": "https://x.com/i/status/2137515095806923096",
+          "likes": 0,
+          "reposts": 0
         }
       ]
     },
@@ -284,19 +284,19 @@
           "the pizza delivery guy",
           "a random pigeon",
           "customer service",
-          "my alarm clock",
-          "a polite stranger",
-          "my younger cousin",
-          "the snack vendor",
-          "my reflection",
-          "a tired librarian",
-          "the kettle",
-          "a bored security guard",
-          "my house keys",
-          "the microwave",
-          "a sleepy receptionist",
-          "the parking uncle",
-          "my old notebook"
+          "my houseplant",
+          "a sleepy cashier",
+          "the night guard",
+          "my old diary",
+          "a confused pigeon",
+          "the lift operator",
+          "my childhood photo",
+          "a patient waiter",
+          "the bus conductor",
+          "my spare keys",
+          "a quiet neighbor",
+          "the fruit seller",
+          "my desk lamp"
         ],
         "B": [
           "saving souvenir tickets",
@@ -304,19 +304,19 @@
           "remaking my duvet",
           "naming my houseplant",
           "eating cake for breakfast",
-          "canceling brunch",
-          "saving screenshots",
-          "whispering to plants",
-          "collecting receipts",
-          "avoiding phone calls",
-          "rewatching cartoons",
-          "naming my plants",
-          "buying extra candles",
-          "organizing cables",
-          "talking to the kettle",
-          "planning naps",
-          "alphabetizing receipts",
-          "saving hotel soap"
+          "saving leftovers",
+          "hiding snacks",
+          "skipping reunions",
+          "collecting mugs",
+          "avoiding small talk",
+          "rewatching sitcoms",
+          "naming clouds",
+          "buying extra napkins",
+          "sorting buttons",
+          "talking to plants",
+          "planning weekends",
+          "labeling jars",
+          "keeping receipts"
         ],
         "C": [
           "basic self defense",
@@ -324,19 +324,19 @@
           "my retirement plan",
           "an investment",
           "pure strategy",
-          "a financial plan",
-          "advanced strategy",
-          "completely reasonable",
-          "quiet rebellion",
-          "harmless chaos",
-          "a survival tactic",
-          "good judgment",
-          "modern art",
-          "preventive napping",
-          "applied laziness",
+          "a life skill",
+          "serious research",
+          "perfectly normal",
+          "quiet genius",
+          "harmless planning",
+          "a coping method",
+          "solid reasoning",
+          "modern folklore",
+          "preventive resting",
+          "applied patience",
           "social strategy",
-          "gentle defiance",
-          "domestic science"
+          "gentle protest",
+          "domestic logic"
         ]
       },
       "slotScores": {
@@ -469,21 +469,21 @@
       },
       "sources": [
         {
-          "postId": "2137537793236606980",
-          "url": "https://x.com/i/status/2137537793236606980",
-          "likes": 69,
-          "reposts": 7
-        },
-        {
-          "postId": "2137735097805894001",
-          "url": "https://x.com/i/status/2137735097805894001",
-          "likes": 4,
+          "postId": "2137848741562565098",
+          "url": "https://x.com/i/status/2137848741562565098",
+          "likes": 0,
           "reposts": 0
         },
         {
-          "postId": "2137573455646294445",
-          "url": "https://x.com/i/status/2137573455646294445",
-          "likes": 1,
+          "postId": "2137308841893052903",
+          "url": "https://x.com/i/status/2137308841893052903",
+          "likes": 67,
+          "reposts": 26
+        },
+        {
+          "postId": "2137336911144329512",
+          "url": "https://x.com/i/status/2137336911144329512",
+          "likes": 0,
           "reposts": 0
         }
       ]
@@ -503,19 +503,19 @@
           "friday evening",
           "group therapy",
           "a team meeting",
-          "the morning meeting",
-          "payday",
-          "a rainy sunday",
-          "the school run",
-          "the wedding season",
-          "new year eve",
-          "a delayed train",
-          "the office party",
-          "the parent meeting",
-          "the electricity bill",
-          "the annual checkup",
-          "a cousin's birthday",
-          "the semester results"
+          "the sunday market",
+          "exam week",
+          "a cousin visit",
+          "the power cut",
+          "winter mornings",
+          "the office lunch",
+          "a family dinner",
+          "the last lecture",
+          "payday eve",
+          "a rainy commute",
+          "the wedding lunch",
+          "new year plans",
+          "the grocery queue"
         ],
         "B": [
           "a grumpy raccoon",
@@ -523,19 +523,19 @@
           "a nervous pancake",
           "an overdressed egg",
           "a confused duck",
-          "a sleepy koala",
-          "a bored cactus",
-          "a suspicious owl",
-          "a grumpy dumpling",
-          "a tired robot",
-          "a fancy goose",
-          "a shy mushroom",
-          "a loud teapot",
-          "a sleepy panda",
-          "a nervous noodle",
-          "a dramatic toaster",
-          "a polite goblin",
-          "a sleepy pickle"
+          "a sleepy otter",
+          "a nervous teapot",
+          "a dramatic pigeon",
+          "a polite raccoon",
+          "a bored potato",
+          "a tiny wizard",
+          "a grumpy muffin",
+          "a fancy penguin",
+          "a shy lantern",
+          "a loud cupcake",
+          "a sleepy dumpling",
+          "a nervous spoon",
+          "a dramatic cactus"
         ],
         "C": [
           "oversized sunglasses",
@@ -543,19 +543,19 @@
           "boxing gloves",
           "oversized glasses",
           "a batman mask",
-          "fuzzy socks",
-          "party glasses",
-          "a silk scarf",
-          "a flower crown",
-          "striped pajamas",
-          "a tiny apron",
-          "sparkly sandals",
-          "a knitted vest",
-          "a linen jacket",
-          "a woolen cap",
-          "a satin ribbon",
-          "a denim jacket",
-          "a plaid scarf"
+          "a wool scarf",
+          "party shoes",
+          "a silk tie",
+          "a flower pin",
+          "striped socks",
+          "a tiny cape",
+          "sparkly boots",
+          "a knitted hat",
+          "a linen shirt",
+          "a woolen shawl",
+          "a satin bow",
+          "a denim vest",
+          "a plaid jacket"
         ]
       },
       "slotScores": {
@@ -688,21 +688,21 @@
       },
       "sources": [
         {
-          "postId": "2137296579933651079",
-          "url": "https://x.com/i/status/2137296579933651079",
-          "likes": 18,
+          "postId": "2137310648661061881",
+          "url": "https://x.com/i/status/2137310648661061881",
+          "likes": 4,
           "reposts": 0
         },
         {
-          "postId": "2137611860434468989",
-          "url": "https://x.com/i/status/2137611860434468989",
-          "likes": 25,
+          "postId": "2137787882064785491",
+          "url": "https://x.com/i/status/2137787882064785491",
+          "likes": 0,
           "reposts": 0
         },
         {
-          "postId": "2137556757086175485",
-          "url": "https://x.com/i/status/2137556757086175485",
-          "likes": 14,
+          "postId": "2137561815068336584",
+          "url": "https://x.com/i/status/2137561815068336584",
+          "likes": 0,
           "reposts": 0
         }
       ]
@@ -722,19 +722,19 @@
           "complete nothingness",
           "confetti in my hair",
           "cold samosa",
-          "fresh socks",
-          "one perfect samosa",
-          "late night chai",
-          "a clean desk",
-          "a sunny corner",
-          "a borrowed hoodie",
-          "soft slippers",
-          "one ripe mango",
-          "a tiny lamp",
-          "a glass of lassi",
-          "a soft rug",
-          "the blue mug",
-          "a rainy playlist"
+          "warm toast",
+          "one quiet song",
+          "cold lemonade",
+          "a soft pillow",
+          "sunny windows",
+          "a borrowed book",
+          "clean sheets",
+          "one sweet mango",
+          "a tiny candle",
+          "a cup of soup",
+          "a wool rug",
+          "the green mug",
+          "a slow playlist"
         ],
         "B": [
           "pure delusion",
@@ -742,18 +742,19 @@
           "the sound of rain",
           "zero ambition",
           "a second dessert",
-          "mild chaos",
-          "gentle rain",
-          "snack diplomacy",
-          "peaceful silence",
-          "one good song",
-          "happy accidents",
+          "small joys",
+          "soft thunder",
+          "snack peace",
+          "quiet mornings",
+          "one good nap",
+          "happy crumbs",
           "calm nonsense",
-          "low volume",
-          "a locked diary",
-          "one clean sock",
-          "a paused show",
-          "tiny celebrations"
+          "low chatter",
+          "a closed book",
+          "one warm sock",
+          "a paused film",
+          "tiny wins",
+          "a slow evening"
         ]
       },
       "slotScores": {
@@ -778,6 +779,7 @@
           45
         ],
         "B": [
+          45,
           45,
           45,
           45,
@@ -837,27 +839,28 @@
           {},
           {},
           {},
+          {},
           {}
         ]
       },
       "sources": [
         {
-          "postId": "2137308841893052903",
-          "url": "https://x.com/i/status/2137308841893052903",
-          "likes": 67,
-          "reposts": 26
+          "postId": "2137944853871013941",
+          "url": "https://x.com/i/status/2137944853871013941",
+          "likes": 2,
+          "reposts": 0
         },
         {
-          "postId": "2137943224945631267",
-          "url": "https://x.com/i/status/2137943224945631267",
-          "likes": 8,
-          "reposts": 5
+          "postId": "2137515095806923096",
+          "url": "https://x.com/i/status/2137515095806923096",
+          "likes": 0,
+          "reposts": 0
         },
         {
-          "postId": "2137972663796531367",
-          "url": "https://x.com/i/status/2137972663796531367",
-          "likes": 3,
-          "reposts": 3
+          "postId": "2137848741562565098",
+          "url": "https://x.com/i/status/2137848741562565098",
+          "likes": 0,
+          "reposts": 0
         }
       ]
     },
@@ -876,19 +879,19 @@
           "a calendar invitation",
           "self improvement",
           "procrastination",
-          "a neighborhood cricket match",
-          "the monthly grocery run",
-          "a surprise cake cutting",
-          "the last metro",
-          "a school reunion",
-          "the quarterly review",
-          "the morning meeting",
-          "payday",
-          "a rainy sunday",
-          "the school run",
-          "the wedding season",
-          "a delayed train",
-          "the office party"
+          "the evening bazaar",
+          "a surprise quiz",
+          "the last bus",
+          "a school function",
+          "the monthly bills",
+          "a rainy picnic",
+          "the office lunch",
+          "exam results",
+          "a cousin wedding",
+          "the morning queue",
+          "winter break",
+          "the family lunch",
+          "a delayed bus"
         ],
         "B": [
           "an anxious dumpling",
@@ -896,19 +899,19 @@
           "an overdressed sock",
           "a dramatic penguin",
           "a bossy teapot",
-          "a tiny accountant",
-          "a bored flamingo",
-          "a sleepy koala",
-          "a bored cactus",
-          "a suspicious owl",
-          "a grumpy dumpling",
-          "a tired robot",
-          "a fancy goose",
-          "a shy mushroom",
-          "a loud teapot",
-          "a sleepy panda",
-          "a nervous noodle",
-          "a polite goblin"
+          "a sleepy otter",
+          "a nervous teapot",
+          "a dramatic pigeon",
+          "a polite raccoon",
+          "a bored potato",
+          "a tiny wizard",
+          "a grumpy muffin",
+          "a fancy penguin",
+          "a shy lantern",
+          "a loud cupcake",
+          "a sleepy dumpling",
+          "a nervous spoon",
+          "a dramatic cactus"
         ],
         "C": [
           "a fancy monocle",
@@ -916,19 +919,19 @@
           "a superhero cape",
           "a glittery tiara",
           "a tiny tuxedo",
-          "a cotton shawl",
-          "a beaded necklace",
-          "a felt hat",
-          "a quilted vest",
-          "a checkered scarf",
-          "a velvet scarf",
-          "fuzzy socks",
-          "party glasses",
-          "a silk scarf",
-          "a flower crown",
-          "striped pajamas",
-          "a tiny apron",
-          "sparkly sandals"
+          "a wool scarf",
+          "party shoes",
+          "a silk tie",
+          "a flower pin",
+          "striped socks",
+          "a tiny cape",
+          "sparkly boots",
+          "a knitted hat",
+          "a linen shirt",
+          "a woolen shawl",
+          "a satin bow",
+          "a denim vest",
+          "a plaid jacket"
         ]
       },
       "slotScores": {
@@ -1061,21 +1064,21 @@
       },
       "sources": [
         {
-          "postId": "2137808764728398135",
-          "url": "https://x.com/i/status/2137808764728398135",
-          "likes": 670,
-          "reposts": 93
+          "postId": "2137308841893052903",
+          "url": "https://x.com/i/status/2137308841893052903",
+          "likes": 67,
+          "reposts": 26
         },
         {
-          "postId": "2137345654334562524",
-          "url": "https://x.com/i/status/2137345654334562524",
-          "likes": 41,
+          "postId": "2137336911144329512",
+          "url": "https://x.com/i/status/2137336911144329512",
+          "likes": 0,
           "reposts": 0
         },
         {
-          "postId": "2137928347175030940",
-          "url": "https://x.com/i/status/2137928347175030940",
-          "likes": 2,
+          "postId": "2137310648661061881",
+          "url": "https://x.com/i/status/2137310648661061881",
+          "likes": 4,
           "reposts": 0
         }
       ]
@@ -1096,19 +1099,19 @@
           "forgives",
           "analyses",
           "craves",
-          "questions",
+          "notices",
+          "collects",
+          "saves",
+          "plans",
+          "counts",
+          "sorts",
+          "folds",
+          "labels",
           "remembers",
-          "judges",
-          "repeats",
-          "borrows",
-          "returns",
-          "measures",
-          "translates",
-          "decorates",
-          "photographs",
-          "irons",
-          "overpacks",
-          "rewraps"
+          "compares",
+          "organizes",
+          "protects",
+          "rescues"
         ],
         "B": [
           "awkward memories",
@@ -1116,19 +1119,19 @@
           "my secret playlist",
           "expired resolutions",
           "weekend plans",
-          "rainy sundays",
-          "my nap schedule",
-          "forgotten passwords",
-          "quiet mornings",
-          "awkward silences",
-          "my comfort show",
-          "tiny victories",
-          "the spare charger",
-          "birthday candles",
-          "old tickets",
-          "my lucky socks",
+          "rainy evenings",
+          "my snack drawer",
+          "lost receipts",
           "quiet compliments",
-          "the spare keys"
+          "awkward pauses",
+          "my comfort playlist",
+          "small victories",
+          "the spare mug",
+          "birthday leftovers",
+          "old notebooks",
+          "my lucky pen",
+          "quiet mornings",
+          "the spare blanket"
         ]
       },
       "slotScores": {
@@ -1221,21 +1224,21 @@
       },
       "sources": [
         {
-          "postId": "2137650882078490923",
-          "url": "https://x.com/i/status/2137650882078490923",
-          "likes": 12,
-          "reposts": 5
-        },
-        {
-          "postId": "2137626184053661882",
-          "url": "https://x.com/i/status/2137626184053661882",
-          "likes": 21,
+          "postId": "2137787882064785491",
+          "url": "https://x.com/i/status/2137787882064785491",
+          "likes": 0,
           "reposts": 0
         },
         {
-          "postId": "2137930300063883440",
-          "url": "https://x.com/i/status/2137930300063883440",
-          "likes": 23,
+          "postId": "2137561815068336584",
+          "url": "https://x.com/i/status/2137561815068336584",
+          "likes": 0,
+          "reposts": 0
+        },
+        {
+          "postId": "2137944853871013941",
+          "url": "https://x.com/i/status/2137944853871013941",
+          "likes": 2,
           "reposts": 0
         }
       ]
@@ -1256,19 +1259,19 @@
           "independence",
           "creativity",
           "friendship",
-          "a vacation",
-          "a reunion",
-          "kindness",
-          "comfort",
-          "progress",
-          "a celebration",
-          "a promise",
+          "a holiday",
+          "a reunion dinner",
+          "patience",
+          "comfort food",
+          "progress reports",
+          "a birthday",
+          "a promise ring",
           "good manners",
-          "a schedule",
-          "a tradition",
-          "a hobby night",
-          "a family recipe",
-          "a rainy afternoon"
+          "a timetable",
+          "a family ritual",
+          "a hobby class",
+          "a secret recipe",
+          "a rainy sunday"
         ],
         "B": [
           "free food",
@@ -1276,19 +1279,19 @@
           "warm clothes",
           "a sense of humor",
           "an exit strategy",
-          "good coffee",
-          "an exit plan",
-          "honest friends",
-          "a calendar",
-          "spare change",
-          "a good excuse",
-          "quiet time",
-          "clean laundry",
-          "a phone charger",
+          "warm tea",
+          "an exit route",
+          "honest advice",
+          "a notebook",
+          "loose change",
+          "a backup plan",
+          "quiet company",
+          "clean socks",
+          "a spare charger",
           "a decent excuse",
-          "morning tea",
-          "a spare pillow",
-          "one butter toast"
+          "morning coffee",
+          "a spare blanket",
+          "one butter biscuit"
         ],
         "C": [
           "a dramatic duck",
@@ -1296,19 +1299,19 @@
           "a nervous raccoon",
           "an overdressed dumpling",
           "a smug goblin",
-          "a dramatic toaster",
-          "a sleepy pickle",
-          "a tiny accountant",
-          "a bored flamingo",
-          "a sleepy koala",
-          "a bored cactus",
-          "a suspicious owl",
-          "a grumpy dumpling",
-          "a tired robot",
-          "a fancy goose",
-          "a shy mushroom",
-          "a loud teapot",
-          "a nervous noodle"
+          "a sleepy otter",
+          "a nervous teapot",
+          "a dramatic pigeon",
+          "a polite raccoon",
+          "a bored potato",
+          "a tiny wizard",
+          "a grumpy muffin",
+          "a fancy penguin",
+          "a shy lantern",
+          "a loud cupcake",
+          "a sleepy dumpling",
+          "a nervous spoon",
+          "a dramatic cactus"
         ],
         "D": [
           "a three piece suit",
@@ -1316,19 +1319,19 @@
           "an expensive scarf",
           "fancy pajamas",
           "a very serious hat",
-          "a knitted vest",
-          "a linen jacket",
-          "a woolen cap",
-          "a satin ribbon",
-          "a denim jacket",
-          "a plaid scarf",
-          "a cotton shawl",
-          "a beaded necklace",
-          "a felt hat",
-          "a quilted vest",
-          "a checkered scarf",
-          "a velvet scarf",
-          "sparkly sandals"
+          "a wool scarf",
+          "party shoes",
+          "a silk tie",
+          "a flower pin",
+          "striped socks",
+          "a tiny cape",
+          "sparkly boots",
+          "a knitted hat",
+          "a linen shirt",
+          "a woolen shawl",
+          "a satin bow",
+          "a denim vest",
+          "a plaid jacket"
         ]
       },
       "slotScores": {
@@ -1503,22 +1506,22 @@
       },
       "sources": [
         {
-          "postId": "2137921461465596359",
-          "url": "https://x.com/i/status/2137921461465596359",
+          "postId": "2137515095806923096",
+          "url": "https://x.com/i/status/2137515095806923096",
           "likes": 0,
           "reposts": 0
         },
         {
-          "postId": "2137803409965134124",
-          "url": "https://x.com/i/status/2137803409965134124",
+          "postId": "2137848741562565098",
+          "url": "https://x.com/i/status/2137848741562565098",
           "likes": 0,
           "reposts": 0
         },
         {
-          "postId": "2137458543381098705",
-          "url": "https://x.com/i/status/2137458543381098705",
-          "likes": 196,
-          "reposts": 18
+          "postId": "2137308841893052903",
+          "url": "https://x.com/i/status/2137308841893052903",
+          "likes": 67,
+          "reposts": 26
         }
       ]
     },
@@ -1538,19 +1541,19 @@
           "dancing with a raccoon",
           "ordering another dessert",
           "playing dead",
-          "hiding behind the sofa",
-          "ordering room service",
-          "pretending to be offline",
-          "taking a long lunch",
-          "writing a polite excuse",
-          "napping under a blanket",
-          "looking for the exit",
-          "sending a vacation photo",
-          "muting the conversation",
-          "asking for a snack break",
-          "buffering dramatically",
-          "leaving a sticky note",
-          "calling in sick"
+          "hiding in the pantry",
+          "ordering extra fries",
+          "pretending to nap",
+          "taking a slow walk",
+          "writing a tiny note",
+          "napping on the rug",
+          "looking for snacks",
+          "sending a sleepy photo",
+          "muting the group chat",
+          "asking for more tea",
+          "buffering politely",
+          "leaving a doodle",
+          "calling it a night"
         ],
         "B": [
           "a grocery run",
@@ -1558,19 +1561,19 @@
           "an awkward silence",
           "the morning commute",
           "holiday traffic",
-          "the family reunion",
-          "an awkward introduction",
-          "the dinner speech",
-          "a delayed flight",
-          "a dentist appointment",
-          "the parent teacher meeting",
-          "the wedding rehearsal",
-          "a surprise viva",
-          "the electricity bill talk",
-          "a cousin's engagement",
-          "the annual sports day",
-          "a long visa interview",
-          "the school prize ceremony"
+          "the family lunch",
+          "an awkward hello",
+          "the dinner toast",
+          "a delayed train",
+          "a dentist visit",
+          "the parent meeting",
+          "the wedding lunch",
+          "a surprise test",
+          "the bill discussion",
+          "a cousin wedding",
+          "the annual picnic",
+          "a long interview",
+          "the school function"
         ]
       },
       "slotScores": {
@@ -1668,21 +1671,21 @@
       },
       "sources": [
         {
-          "postId": "2137554845636714972",
-          "url": "https://x.com/i/status/2137554845636714972",
-          "likes": 14,
+          "postId": "2137336911144329512",
+          "url": "https://x.com/i/status/2137336911144329512",
+          "likes": 0,
           "reposts": 0
         },
         {
-          "postId": "2137545448516632693",
-          "url": "https://x.com/i/status/2137545448516632693",
-          "likes": 7,
+          "postId": "2137310648661061881",
+          "url": "https://x.com/i/status/2137310648661061881",
+          "likes": 4,
           "reposts": 0
         },
         {
-          "postId": "2137695713798807958",
-          "url": "https://x.com/i/status/2137695713798807958",
-          "likes": 5,
+          "postId": "2137787882064785491",
+          "url": "https://x.com/i/status/2137787882064785491",
+          "likes": 0,
           "reposts": 0
         }
       ]
@@ -1691,7 +1694,7 @@
   "reactionsMeta": {
     "kind": "x_harvest",
     "harvestedAt": "2026-12-29T18:53:52Z",
-    "verifiedAt": "2026-12-29T19:17:16Z"
+    "verifiedAt": "2026-12-29T20:01:38Z"
   },
   "reactions": [
     {
