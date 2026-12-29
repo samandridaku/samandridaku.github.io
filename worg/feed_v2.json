@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 20,
-  "generatedAt": "2026-12-29T21:08:38Z",
-  "expiresAt": "2026-12-29T22:08:38Z",
+  "version": 21,
+  "generatedAt": "2026-12-29T22:08:38Z",
+  "expiresAt": "2026-12-29T23:08:38Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-29T21:08:38Z",
-    "postsConsidered": 558,
+    "harvestedAt": "2026-12-29T22:08:38Z",
+    "postsConsidered": 486,
     "postsUsed": 62,
     "pipeline": "v5"
   },
@@ -169,56 +169,6 @@
           "evergreen": true
         },
         {
-          "id": "sp_x2082590982969970692",
-          "text": "We only rate dogs. This is a bed bug. She's very cute, and we actually wouldn't mind an infestation of this particular bed bug. But please only send dogs. Thank you... 12/10",
-          "pattern": "We only rate dogs. This is a [A]. She's very cute, and we actually wouldn't mind an [B] of this particular bed bug. But please only send dogs. Thank you... 12/10",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "bed bug",
-                "house cat",
-                "pigeon",
-                "hamster",
-                "goldfish"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "infestation",
-                "outbreak",
-                "invasion",
-                "colony",
-                "swarm"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 62,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2082590982969970692",
-          "postedAt": "2026-07-29T22:15:57.000Z",
-          "evergreen": true
-        },
-        {
           "id": "sp_x2082867533577670888",
           "text": "This is Fenrir. He has not yet been successful in cuddling with the cat. But thinks if he goes slow enough she might not notice. 13/10",
           "pattern": "This is Fenrir. He has not yet been successful in [A]. But thinks if he goes [B] she might not notice. 13/10",
@@ -266,56 +216,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2082867533577670888",
           "postedAt": "2026-07-30T16:34:52.000Z",
-          "evergreen": true
-        },
-        {
-          "id": "sp_x2082217338548765183",
-          "text": "We only rate dogs. This is a very fast tater tot. Please stay out of the way as he clearly has places to be, and only send dogs. Thank you... 12/10",
-          "pattern": "We only rate dogs. This is a very fast [A]. Please stay out of the way as he clearly has [B], and only send dogs. Thank you... 12/10",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "tater tot",
-                "meatball",
-                "potato",
-                "dumpling",
-                "nugget"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "places to be",
-                "a meeting",
-                "somewhere important",
-                "a schedule",
-                "plans"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 67,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2082217338548765183",
-          "postedAt": "2026-07-28T21:31:13.000Z",
           "evergreen": true
         },
         {
@@ -969,6 +869,106 @@
           "sourcePostId": "2125644123692818655",
           "postedAt": "2026-11-25T17:33:46.000Z",
           "evergreen": true
+        },
+        {
+          "id": "sp_x2115590155168006478",
+          "text": "i love toddler halloween bc wdym u are pants",
+          "pattern": "i love [A] halloween bc wdym u are [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "toddler",
+                "kid",
+                "baby",
+                "preschool"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "pants",
+                "a ghost",
+                "a pumpkin",
+                "pajamas",
+                "a costume"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 67,
+          "intent": {
+            "laughing": 3,
+            "unhinged": 2,
+            "wholesomeChaos": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2115590155168006478",
+          "postedAt": "2026-10-28T23:42:53.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "sp_x2118753413789823481",
+          "text": "the people who are already playing holiday music 100% never worked in retail btw",
+          "pattern": "the people who are already playing [A] 100% never worked in [B] btw",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "holiday music",
+                "christmas songs",
+                "festive music",
+                "carols",
+                "seasonal music"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "retail",
+                "a shop",
+                "customer service",
+                "a store",
+                "sales"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 63,
+          "intent": {
+            "laughing": 3,
+            "judgmental": 2,
+            "unbothered": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2118753413789823481",
+          "postedAt": "2026-11-06T17:12:33.000Z",
+          "evergreen": true
         }
       ],
       "reactions": [
@@ -994,7 +994,7 @@
             "impressions": 1051
           },
           "score": 87,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2137791621060264145",
@@ -1018,7 +1018,7 @@
             "impressions": 1517
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136447393851666811",
@@ -1042,7 +1042,7 @@
             "unbothered": 3,
             "wholesomeChaos": 1
           },
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2135395467098021935",
@@ -1066,7 +1066,7 @@
             "impressions": 840897
           },
           "score": 100,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2135350336374088151",
@@ -1090,7 +1090,7 @@
             "impressions": 7862
           },
           "score": 88,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136427151742394542",
@@ -1115,7 +1115,7 @@
             "impressions": 29283
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2135540357928567085",
@@ -1139,7 +1139,7 @@
             "impressions": 3065
           },
           "score": 84,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136285794536943853",
@@ -1164,7 +1164,7 @@
             "impressions": 275036
           },
           "score": 98,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2018442346564649363",
@@ -1188,7 +1188,7 @@
             "impressions": 1055
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136909819403792615",
@@ -1212,7 +1212,7 @@
             "impressions": 565
           },
           "score": 78,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2137237501961998548",
@@ -1236,7 +1236,7 @@
             "impressions": 418
           },
           "score": 74,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2027532337135632750",
@@ -1260,7 +1260,7 @@
             "impressions": 438
           },
           "score": 77,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136607242312880574",
@@ -1285,7 +1285,7 @@
             "impressions": 24646
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136159036068229385",
@@ -1310,7 +1310,7 @@
             "impressions": 1944
           },
           "score": 72,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2127537427967320426",
@@ -1335,7 +1335,7 @@
             "impressions": 5942
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2111044387215913175",
@@ -1360,7 +1360,7 @@
             "impressions": 585
           },
           "score": 65,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2112127455670538618",
@@ -1384,7 +1384,7 @@
             "impressions": 851
           },
           "score": 80,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2098993890842021894",
@@ -1408,7 +1408,7 @@
             "impressions": 4135
           },
           "score": 94,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2112993978719338950",
@@ -1432,7 +1432,7 @@
             "impressions": 1154
           },
           "score": 82,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2064999275730268298",
@@ -1457,7 +1457,7 @@
             "impressions": 1970
           },
           "score": 78,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         }
       ]
     },
@@ -1788,114 +1788,6 @@
           "credit": {
             "title": "House",
             "year": 2004
-          }
-        },
-        {
-          "id": "mv_x2124906139905413415",
-          "text": "\"but you double dipped the microchip\"",
-          "pattern": "\"but you [A] the [B]\"",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "double dipped",
-                "triple dipped",
-                "licked",
-                "dunked",
-                "nibbled"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "microchip",
-                "chip",
-                "cracker",
-                "pretzel",
-                "nacho"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 25,
-          "intent": {
-            "laughing": 2,
-            "wholesomeChaos": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2124906139905413415",
-          "postedAt": "2026-11-23T16:41:17.000Z",
-          "evergreen": true,
-          "credit": {
-            "title": "Seinfeld",
-            "year": 1989
-          }
-        },
-        {
-          "id": "mv_x2115492553634304347",
-          "text": "Dont be surprised if Bee Movie (2007) becomes the Best Picture front runner soon. I think people are seriously underestimating how much this movie is going to connect with audiences including academy voters",
-          "pattern": "Dont be surprised if [A] (2007) becomes the [B] front runner soon. I think people are seriously underestimating how much this movie is going to connect with audiences including academy voters",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "Bee Movie",
-                "Cars 2",
-                "Cats",
-                "the emoji movie",
-                "Sharknado"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "Best Picture",
-                "Best Director",
-                "Best Screenplay",
-                "Oscar",
-                "front runner"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 25,
-          "intent": {
-            "laughing": 2,
-            "wholesomeChaos": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2115492553634304347",
-          "postedAt": "2026-10-28T17:15:03.000Z",
-          "evergreen": true,
-          "credit": {
-            "title": "Bee Movie",
-            "year": 2007
           }
         },
         {
@@ -2383,6 +2275,113 @@
             "title": "Seinfeld",
             "year": 1989
           }
+        },
+        {
+          "id": "mv_x1859388948268900487",
+          "text": "The one you call Milhouse is gone.",
+          "pattern": "The one you call [A] is [B].",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "Milhouse",
+                "Bart",
+                "Nelson",
+                "Ralph"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "gone",
+                "missing",
+                "away",
+                "lost",
+                "elsewhere"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 62,
+          "intent": {
+            "laughing": 2,
+            "unhinged": 1,
+            "shocking": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "1859388948268900487",
+          "postedAt": "2024-11-21T00:10:45.000Z",
+          "evergreen": true,
+          "credit": {
+            "title": "The Simpsons",
+            "year": 1989
+          }
+        },
+        {
+          "id": "mv_x1865807240742998456",
+          "text": "But from now on, you better save your lovin' for the couch cushions.",
+          "pattern": "But from now on, you better save your [A] for the [B].",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "lovin'",
+                "love",
+                "affection",
+                "kisses",
+                "hugs"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "couch cushions",
+                "sofa cushions",
+                "throw pillows",
+                "couch",
+                "armchair"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 58,
+          "intent": {
+            "laughing": 3,
+            "unhinged": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "1865807240742998456",
+          "postedAt": "2024-12-08T17:14:45.000Z",
+          "evergreen": true,
+          "credit": {
+            "title": "The Simpsons",
+            "year": 1989
+          }
         }
       ],
       "reactions": [
@@ -2408,7 +2407,7 @@
             "impressions": 1051
           },
           "score": 87,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2137791621060264145",
@@ -2432,7 +2431,7 @@
             "impressions": 1517
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136447393851666811",
@@ -2456,7 +2455,7 @@
             "unbothered": 3,
             "wholesomeChaos": 1
           },
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2135395467098021935",
@@ -2480,7 +2479,7 @@
             "impressions": 840897
           },
           "score": 100,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2135350336374088151",
@@ -2504,7 +2503,7 @@
             "impressions": 7862
           },
           "score": 88,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136427151742394542",
@@ -2529,7 +2528,7 @@
             "impressions": 29283
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2135540357928567085",
@@ -2553,7 +2552,7 @@
             "impressions": 3065
           },
           "score": 84,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136285794536943853",
@@ -2578,7 +2577,7 @@
             "impressions": 275036
           },
           "score": 98,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2018442346564649363",
@@ -2602,7 +2601,7 @@
             "impressions": 1055
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136909819403792615",
@@ -2626,7 +2625,7 @@
             "impressions": 565
           },
           "score": 78,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2137237501961998548",
@@ -2650,7 +2649,7 @@
             "impressions": 418
           },
           "score": 74,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2027532337135632750",
@@ -2674,7 +2673,7 @@
             "impressions": 438
           },
           "score": 77,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136607242312880574",
@@ -2699,7 +2698,7 @@
             "impressions": 24646
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136159036068229385",
@@ -2724,7 +2723,7 @@
             "impressions": 1944
           },
           "score": 72,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2127537427967320426",
@@ -2749,7 +2748,7 @@
             "impressions": 5942
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2111044387215913175",
@@ -2774,7 +2773,7 @@
             "impressions": 585
           },
           "score": 65,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2112127455670538618",
@@ -2798,7 +2797,7 @@
             "impressions": 851
           },
           "score": 80,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2098993890842021894",
@@ -2822,7 +2821,7 @@
             "impressions": 4135
           },
           "score": 94,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2112993978719338950",
@@ -2846,7 +2845,7 @@
             "impressions": 1154
           },
           "score": 82,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2064999275730268298",
@@ -2871,7 +2870,7 @@
             "impressions": 1970
           },
           "score": 78,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         }
       ]
     },
@@ -3027,56 +3026,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2137870613830402306",
           "postedAt": "2026-12-29T11:17:28.000Z",
-          "evergreen": false
-        },
-        {
-          "id": "ds_x2137835277267730563",
-          "text": "a first date is just a snowman wearing rain boots",
-          "pattern": "a [A] is just a [B] wearing rain boots",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "first date",
-                "blind date",
-                "second date",
-                "family dinner",
-                "date night"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "snowman",
-                "pigeon",
-                "penguin",
-                "scarecrow",
-                "duck"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 42,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137835277267730563",
-          "postedAt": "2026-12-29T08:57:03.000Z",
           "evergreen": false
         },
         {
@@ -3930,56 +3879,6 @@
           "evergreen": true
         },
         {
-          "id": "ds_x2133614331304849917",
-          "text": "Bro u look like u listen to Urdu Jazz",
-          "pattern": "[A] u look like u listen to [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "Bro",
-                "Bhai",
-                "Yaar",
-                "Dude",
-                "Sir"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "Urdu Jazz",
-                "ghazals",
-                "qawwali",
-                "sad urdu songs",
-                "old coke studio"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 39,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2133614331304849917",
-          "postedAt": "2026-12-17T17:24:31.000Z",
-          "evergreen": true
-        },
-        {
           "id": "ds_x2112220511048798378",
           "text": "just had someone tell their kid \"uncle ne daantna hai \" while pointing at me moment, at a mall. this is it for me, i guess.",
           "pattern": "just had someone tell their kid \"[A] ne daantna hai \" while pointing at me moment, at a [B]. this is it for me, i guess.",
@@ -4195,6 +4094,104 @@
           "sourcePostId": "2132898752373342483",
           "postedAt": "2026-12-15T18:01:04.000Z",
           "evergreen": true
+        },
+        {
+          "id": "ds_x2137651660998803541",
+          "text": "flirting with a pakistani girl by telling her im her cousin",
+          "pattern": "flirting with a [A] girl by telling her im her [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "pakistani",
+                "desi",
+                "lahori",
+                "punjabi"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "cousin",
+                "bhai",
+                "rishtedar",
+                "chacha",
+                "mamu"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 94,
+          "intent": {
+            "laughing": 3,
+            "unhinged": 2,
+            "cringe": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2137651660998803541",
+          "postedAt": "2026-12-28T20:47:26.000Z",
+          "evergreen": false
+        },
+        {
+          "id": "ds_x2137651444652421148",
+          "text": "thought me and this girl were playing eye tag but she was just cross-eyed",
+          "pattern": "thought me and this girl were playing [A] but she was just [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "eye tag",
+                "footsie",
+                "peekaboo",
+                "catch"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "cross-eyed",
+                "sleepy",
+                "distracted",
+                "looking away",
+                "bored"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 52,
+          "intent": {
+            "laughing": 3,
+            "cringe": 1,
+            "unhinged": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2137651444652421148",
+          "postedAt": "2026-12-28T20:46:34.000Z",
+          "evergreen": false
         }
       ],
       "reactions": [
@@ -4220,7 +4217,7 @@
             "impressions": 1051
           },
           "score": 87,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2137791621060264145",
@@ -4244,7 +4241,7 @@
             "impressions": 1517
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136447393851666811",
@@ -4268,7 +4265,7 @@
             "unbothered": 3,
             "wholesomeChaos": 1
           },
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2135395467098021935",
@@ -4292,7 +4289,7 @@
             "impressions": 840897
           },
           "score": 100,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2135350336374088151",
@@ -4316,7 +4313,7 @@
             "impressions": 7862
           },
           "score": 88,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136427151742394542",
@@ -4341,7 +4338,7 @@
             "impressions": 29283
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2135540357928567085",
@@ -4365,7 +4362,7 @@
             "impressions": 3065
           },
           "score": 84,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136285794536943853",
@@ -4390,7 +4387,7 @@
             "impressions": 275036
           },
           "score": 98,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2018442346564649363",
@@ -4414,7 +4411,7 @@
             "impressions": 1055
           },
           "score": 90,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136909819403792615",
@@ -4438,7 +4435,7 @@
             "impressions": 565
           },
           "score": 78,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2137237501961998548",
@@ -4462,7 +4459,7 @@
             "impressions": 418
           },
           "score": 74,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2027532337135632750",
@@ -4486,7 +4483,7 @@
             "impressions": 438
           },
           "score": 77,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136607242312880574",
@@ -4511,7 +4508,7 @@
             "impressions": 24646
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2136159036068229385",
@@ -4536,7 +4533,7 @@
             "impressions": 1944
           },
           "score": 72,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2127537427967320426",
@@ -4561,7 +4558,7 @@
             "impressions": 5942
           },
           "score": 96,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2111044387215913175",
@@ -4586,7 +4583,7 @@
             "impressions": 585
           },
           "score": 65,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2112127455670538618",
@@ -4610,7 +4607,7 @@
             "impressions": 851
           },
           "score": 80,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2098993890842021894",
@@ -4634,7 +4631,7 @@
             "impressions": 4135
           },
           "score": 94,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2112993978719338950",
@@ -4658,7 +4655,7 @@
             "impressions": 1154
           },
           "score": 82,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         },
         {
           "id": "r_2064999275730268298",
@@ -4683,7 +4680,7 @@
             "impressions": 1970
           },
           "score": 78,
-          "verifiedAt": "2026-12-29T19:17:16Z"
+          "verifiedAt": "2026-12-29T22:08:38Z"
         }
       ]
     }
