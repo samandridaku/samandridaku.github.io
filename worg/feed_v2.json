@@ -1,167 +1,21 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 5,
-  "generatedAt": "2026-12-29T15:17:50Z",
-  "expiresAt": "2026-12-29T15:37:50Z",
+  "version": 6,
+  "generatedAt": "2026-12-29T15:40:07Z",
+  "expiresAt": "2026-12-29T16:00:07Z",
   "refreshIntervalMinutes": 20,
   "source": {
     "kind": "x_harvest",
-    "harvestedAt": "2026-12-29T15:15:22Z",
-    "postsConsidered": 198,
-    "postsUsed": 22
+    "harvestedAt": "2026-12-29T15:37:00Z",
+    "postsConsidered": 199,
+    "postsUsed": 24
   },
   "modes": [
     {
       "id": "shitpost",
       "label": "Shitposting",
       "posts": [
-        {
-          "id": "sp_nobody_asked",
-          "text": "nobody asked but my villain origin story is running out of oat milk",
-          "pattern": "nobody asked but my [A] is running out of [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "villain origin story",
-                "toxic trait",
-                "roman empire",
-                "13th reason",
-                "character arc",
-                "final form"
-              ],
-              "scores": [
-                72,
-                53,
-                83,
-                44,
-                89,
-                72
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "oat milk",
-                "phone battery",
-                "patience",
-                "clean socks",
-                "motivation",
-                "data"
-              ],
-              "scores": [
-                72,
-                87,
-                51,
-                40,
-                42,
-                58
-              ]
-            }
-          ],
-          "score": 72,
-          "intent": {
-            "unhinged": 3,
-            "unbothered": 2,
-            "laughing": 1
-          }
-        },
-        {
-          "id": "sp_therapist",
-          "text": "my therapist says i use humor to cope and honestly she is so real for that",
-          "pattern": "my therapist says i use [A] to cope and honestly she is so [B] for that",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "humor",
-                "sarcasm",
-                "snacks",
-                "online shopping",
-                "memes",
-                "denial"
-              ],
-              "scores": [
-                66,
-                66,
-                39,
-                83,
-                55,
-                79
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "real",
-                "brave",
-                "correct",
-                "valid",
-                "iconic"
-              ],
-              "scores": [
-                66,
-                50,
-                50,
-                66,
-                81
-              ]
-            }
-          ],
-          "score": 66,
-          "intent": {
-            "laughing": 2,
-            "unbothered": 2,
-            "wholesomeChaos": 1
-          }
-        },
-        {
-          "id": "sp_alarm",
-          "text": "me pretending i did not hear my alarm for the fourth time this morning",
-          "pattern": "me pretending i did not hear my [A] for the [B] time this morning",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "alarm",
-                "boss calling",
-                "group chat",
-                "doorbell",
-                "responsibility"
-              ],
-              "scores": [
-                70,
-                64,
-                58,
-                36,
-                41
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "fourth",
-                "fifth",
-                "sixth",
-                "ninth",
-                "hundredth"
-              ],
-              "scores": [
-                70,
-                60,
-                63,
-                76,
-                59
-              ]
-            }
-          ],
-          "score": 70,
-          "intent": {
-            "unbothered": 3,
-            "laughing": 2
-          }
-        },
         {
           "id": "sp_brain",
           "text": "my brain at 3am deciding now is the perfect time to remember that embarrassing thing from 2014",
@@ -279,55 +133,6 @@
           }
         },
         {
-          "id": "sp_laundry",
-          "text": "the laundry pile has developed its own government and i respect its authority",
-          "pattern": "the [A] has developed its own [B] and i respect its authority",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "laundry pile",
-                "dish pile",
-                "unread inbox",
-                "sock drawer",
-                "group project"
-              ],
-              "scores": [
-                76,
-                87,
-                38,
-                40,
-                53
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "government",
-                "religion",
-                "economy",
-                "ecosystem",
-                "legal system",
-                "fan club"
-              ],
-              "scores": [
-                74,
-                71,
-                68,
-                65,
-                62,
-                59
-              ]
-            }
-          ],
-          "score": 76,
-          "intent": {
-            "unhinged": 3,
-            "laughing": 2,
-            "wholesomeChaos": 1
-          }
-        },
-        {
           "id": "sp_group_chat",
           "text": "the group chat is quiet which means someone is typing something unforgivable",
           "pattern": "the [A] is quiet which means someone is typing something [B]",
@@ -374,100 +179,6 @@
             "shocking": 2,
             "laughing": 2,
             "unhinged": 2
-          }
-        },
-        {
-          "id": "sp_adulting",
-          "text": "adulting is just googling how to do things and then not doing them",
-          "pattern": "adulting is just [A] how to do things and then [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "googling",
-                "saving tutorials about",
-                "searching tutorials about",
-                "watching videos on",
-                "bookmarking threads on"
-              ],
-              "scores": [
-                64,
-                38,
-                50,
-                50,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "not doing them",
-                "taking a nap",
-                "ordering takeout",
-                "forgetting them",
-                "doing them wrong"
-              ],
-              "scores": [
-                64,
-                90,
-                69,
-                75,
-                68
-              ]
-            }
-          ],
-          "score": 64,
-          "intent": {
-            "unbothered": 3,
-            "laughing": 2
-          }
-        },
-        {
-          "id": "sp_plans",
-          "text": "cancelled plans are the best plans and i will not be taking questions",
-          "pattern": "[A] are the best plans and i will not be [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "cancelled plans",
-                "solo plans",
-                "nap plans",
-                "leftover plans",
-                "no plans",
-                "rain checks"
-              ],
-              "scores": [
-                67,
-                69,
-                67,
-                37,
-                77,
-                67
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "taking questions",
-                "debating this",
-                "explaining myself",
-                "apologizing",
-                "changing my mind"
-              ],
-              "scores": [
-                67,
-                80,
-                35,
-                49,
-                55
-              ]
-            }
-          ],
-          "score": 67,
-          "intent": {
-            "unbothered": 4,
-            "laughing": 1
           }
         },
         {
@@ -1019,6 +730,336 @@
             "cringe": 1,
             "unbothered": 1
           }
+        },
+        {
+          "id": "sp_mirror",
+          "text": "me walking past a mirror and getting jumpscared by my own posture",
+          "pattern": "me walking past a [A] and getting jumpscared by my own [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "mirror",
+                "window",
+                "shop glass",
+                "phone camera",
+                "dark screen"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "posture",
+                "reflection",
+                "bedhead",
+                "expression",
+                "silhouette"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            }
+          ],
+          "score": 62,
+          "intent": {
+            "laughing": 2,
+            "cringe": 2,
+            "shocking": 1
+          }
+        },
+        {
+          "id": "sp_plant",
+          "text": "i bought a plant to feel responsible and now we are both struggling",
+          "pattern": "i bought a [A] to feel [B] and now we are both [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "plant",
+                "succulent",
+                "herb",
+                "cactus",
+                "fern"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "responsible",
+                "adult",
+                "calm",
+                "organized",
+                "grounded"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "struggling",
+                "wilting",
+                "confused",
+                "tired",
+                "dramatic"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            }
+          ],
+          "score": 60,
+          "intent": {
+            "laughing": 2,
+            "wholesomeChaos": 2,
+            "cringe": 1
+          }
+        },
+        {
+          "id": "sp_episode",
+          "text": "i said one more episode and that was three hours ago",
+          "pattern": "i said one more [A] and that was [B] ago",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "episode",
+                "chapter",
+                "snack",
+                "song",
+                "round"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "three hours",
+                "two hours",
+                "half the night",
+                "four hours",
+                "five hours"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            }
+          ],
+          "score": 68,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 2,
+            "cringe": 1
+          }
+        },
+        {
+          "id": "sp_waiter",
+          "text": "pov: the waiter asks if everything is fine and i nod with my mouth full",
+          "pattern": "pov: the [A] asks if everything is [B] and i nod with my mouth [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "waiter",
+                "cashier",
+                "barista",
+                "host",
+                "aunt"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "fine",
+                "okay",
+                "good",
+                "alright",
+                "delicious"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "full",
+                "busy",
+                "stuffed",
+                "occupied"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48
+              ]
+            }
+          ],
+          "score": 64,
+          "intent": {
+            "laughing": 3,
+            "cringe": 2
+          }
+        },
+        {
+          "id": "sp_snooze",
+          "text": "i set five alarms and still slept through the morning i planned",
+          "pattern": "i set [A] alarms and still slept through the [B] i planned",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "five",
+                "six",
+                "eight",
+                "ten",
+                "twelve"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "morning",
+                "workout",
+                "early start",
+                "quiet hour",
+                "sunrise"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            }
+          ],
+          "score": 66,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 2,
+            "cringe": 1
+          }
+        },
+        {
+          "id": "sp_snacks",
+          "text": "hiding snacks in my room like they are state secrets",
+          "pattern": "hiding [A] in my [B] like they are [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "snacks",
+                "leftovers",
+                "chocolates",
+                "biscuits",
+                "chips"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "room",
+                "closet",
+                "desk drawer",
+                "backpack",
+                "sock drawer"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "state secrets",
+                "treasure",
+                "evidence",
+                "family heirlooms",
+                "contraband"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            }
+          ],
+          "score": 63,
+          "intent": {
+            "laughing": 2,
+            "unhinged": 1,
+            "wholesomeChaos": 2
+          }
         }
       ],
       "reactions": [
@@ -1521,7 +1562,7 @@
               "key": "A",
               "alternatives": [
                 "force",
-                "wifi",
+                "the internet",
                 "aux cord",
                 "playlist",
                 "snacks",
@@ -1644,7 +1685,7 @@
                 "truth",
                 "group chat",
                 "receipts",
-                "wifi bill",
+                "phone bill",
                 "family reunion",
                 "spoilers"
               ],
@@ -2032,7 +2073,7 @@
               "key": "C",
               "alternatives": [
                 "pick ourselves up",
-                "blame the wifi",
+                "blame the alarm",
                 "order food",
                 "start again",
                 "take a nap",
@@ -2129,320 +2170,324 @@
           }
         },
         {
-          "id": "mv_breakingbad",
-          "text": "i am the one who knocks",
-          "pattern": "i am [A] who [B]",
+          "id": "mv_godfather2",
+          "text": "keep your friends close, but your enemies closer",
+          "pattern": "keep your [A] close, but your [B] closer",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "the one",
-                "the guy",
-                "the legend",
-                "the menace"
-              ],
-              "scores": [
-                87,
-                38,
-                68,
-                74
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "knocks",
+                "friends",
+                "allies",
+                "cousins",
                 "snacks",
-                "pays the wifi bill",
-                "replies at 3am",
-                "brings dessert",
-                "skips intros"
+                "secrets",
+                "neighbors"
               ],
               "scores": [
-                87,
-                57,
-                42,
-                38,
-                49,
-                49
-              ]
-            }
-          ],
-          "score": 87,
-          "intent": {
-            "unbothered": 3,
-            "shocking": 2,
-            "unhinged": 1
-          },
-          "credit": {
-            "title": "Breaking Bad",
-            "year": 2011
-          }
-        },
-        {
-          "id": "mv_got",
-          "text": "when you play the game of thrones, you win or you die",
-          "pattern": "when you play the [A], you [B] or you [C]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "game of thrones",
-                "group chat",
-                "office politics",
-                "family ludo",
-                "ranked match",
-                "rishta game"
-              ],
-              "scores": [
-                83,
-                59,
-                57,
-                46,
-                60,
-                67
+                72,
+                50,
+                50,
+                50,
+                50,
+                50
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "win",
-                "slay",
-                "survive",
-                "ghost everyone"
+                "enemies",
+                "rivals",
+                "deadlines",
+                "group chats",
+                "in-laws",
+                "alarms"
               ],
               "scores": [
-                83,
-                85,
-                74,
-                86
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "die",
-                "rage quit",
-                "cry",
-                "log off",
-                "lose followers"
-              ],
-              "scores": [
-                83,
-                56,
-                88,
-                65,
-                64
-              ]
-            }
-          ],
-          "score": 83,
-          "intent": {
-            "shocking": 2,
-            "unbothered": 2,
-            "judgmental": 1
-          },
-          "credit": {
-            "title": "Game of Thrones",
-            "year": 2011
-          }
-        },
-        {
-          "id": "mv_animalcrackers",
-          "text": "one morning i shot an elephant in my pajamas",
-          "pattern": "one morning i shot an [A] in my [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "elephant",
-                "ostrich",
-                "iguana",
-                "owl",
-                "otter"
-              ],
-              "scores": [
-                78,
-                70,
-                70,
-                70,
-                70
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "pajamas",
-                "slippers",
-                "bathrobe",
-                "hoodie",
-                "socks"
-              ],
-              "scores": [
-                78,
-                70,
-                70,
-                70,
-                70
+                72,
+                50,
+                50,
+                50,
+                50,
+                50
               ]
             }
           ],
           "score": 80,
           "intent": {
-            "laughing": 3,
-            "unhinged": 1,
-            "wholesomeChaos": 1
+            "judgmental": 2,
+            "unbothered": 2,
+            "laughing": 1
           },
           "credit": {
-            "title": "Animal Crackers",
-            "year": 1930
+            "title": "The Godfather Part II",
+            "year": 1974
           }
         },
         {
-          "id": "mv_terminator",
-          "text": "i'll be back",
-          "pattern": "[A]'ll be [B]",
+          "id": "mv_odds",
+          "text": "may the odds be ever in your favor",
+          "pattern": "may the [A] be ever in your [B]",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "i",
-                "we",
-                "you",
-                "they"
+                "odds",
+                "stars",
+                "snacks",
+                "plans",
+                "weather"
               ],
               "scores": [
-                86,
-                72,
-                68,
-                64
+                70,
+                48,
+                48,
+                48,
+                48
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "back",
-                "online",
-                "late",
-                "there",
-                "ready",
-                "fine"
+                "favor",
+                "corner",
+                "calendar",
+                "pocket",
+                "group chat"
               ],
               "scores": [
-                86,
-                74,
                 70,
-                66,
-                62,
-                58
+                48,
+                48,
+                48,
+                48
               ]
             }
           ],
-          "score": 86,
+          "score": 78,
           "intent": {
-            "unbothered": 3,
-            "shocking": 2
-          },
-          "credit": {
-            "title": "The Terminator",
-            "year": 1984
-          }
-        },
-        {
-          "id": "mv_harrymetsally",
-          "text": "i'll have what she's having",
-          "pattern": "i'll have what [A] [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "she's",
-                "he's",
-                "they're",
-                "we're"
-              ],
-              "scores": [
-                70,
-                55,
-                55,
-                55
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "having",
-                "ordering",
-                "hiding",
-                "recommending"
-              ],
-              "scores": [
-                70,
-                55,
-                55,
-                55
-              ]
-            }
-          ],
-          "score": 74,
-          "intent": {
-            "laughing": 3,
+            "wholesomeChaos": 2,
+            "laughing": 1,
             "unbothered": 1
           },
           "credit": {
-            "title": "When Harry Met Sally",
-            "year": 1989
+            "title": "The Hunger Games",
+            "year": 2012
           }
         },
         {
-          "id": "mv_jurassic",
-          "text": "life finds a way",
-          "pattern": "[A] finds a [B]",
+          "id": "mv_home",
+          "text": "there's no place like home",
+          "pattern": "there's no [A] like [B]",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "life",
+                "place",
+                "feeling",
+                "snack",
+                "nap",
                 "chaos",
-                "monday",
-                "the group chat",
-                "a snack"
+                "plan"
               ],
               "scores": [
-                70,
-                55,
-                55,
-                55,
-                55
+                72,
+                50,
+                50,
+                50,
+                50,
+                50
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "way",
-                "snack",
-                "loophole",
-                "shortcut",
-                "nap"
+                "home",
+                "bed",
+                "chai",
+                "the couch",
+                "ammi's kitchen",
+                "a quiet room"
               ],
               "scores": [
-                70,
-                55,
-                55,
-                55,
-                55
+                72,
+                50,
+                50,
+                50,
+                50,
+                50
               ]
             }
           ],
-          "score": 70,
+          "score": 77,
           "intent": {
-            "unbothered": 2,
+            "wholesomeChaos": 3,
+            "laughing": 1
+          },
+          "credit": {
+            "title": "The Wizard of Oz",
+            "year": 1939
+          }
+        },
+        {
+          "id": "mv_titanic",
+          "text": "i'm the king of the world",
+          "pattern": "i'm the [A] of the [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "king",
+                "queen",
+                "boss",
+                "captain",
+                "mayor",
+                "legend"
+              ],
+              "scores": [
+                72,
+                50,
+                50,
+                50,
+                50,
+                50
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "world",
+                "group chat",
+                "kitchen",
+                "couch",
+                "snack table",
+                "family"
+              ],
+              "scores": [
+                72,
+                50,
+                50,
+                50,
+                50,
+                50
+              ]
+            }
+          ],
+          "score": 79,
+          "intent": {
             "laughing": 2,
+            "unbothered": 2,
             "wholesomeChaos": 1
           },
           "credit": {
-            "title": "Jurassic Park",
-            "year": 1993
+            "title": "Titanic",
+            "year": 1997
+          }
+        },
+        {
+          "id": "mv_taxi",
+          "text": "you talkin' to me?",
+          "pattern": "you [A] to [B]?",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "talkin'",
+                "talking",
+                "whispering",
+                "yelling",
+                "shouting"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "me",
+                "us",
+                "the mirror",
+                "yourself",
+                "the group chat"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            }
+          ],
+          "score": 84,
+          "intent": {
+            "judgmental": 2,
+            "shocking": 2,
+            "unbothered": 1
+          },
+          "credit": {
+            "title": "Taxi Driver",
+            "year": 1976
+          }
+        },
+        {
+          "id": "mv_power",
+          "text": "with great power comes great responsibility",
+          "pattern": "with great [A] comes great [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "power",
+                "snacks",
+                "luck",
+                "plans",
+                "confidence",
+                "chai"
+              ],
+              "scores": [
+                72,
+                50,
+                50,
+                50,
+                50,
+                50
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "responsibility",
+                "naps",
+                "snacking",
+                "laundry",
+                "overthinking",
+                "group chat duty"
+              ],
+              "scores": [
+                72,
+                50,
+                50,
+                50,
+                50,
+                50
+              ]
+            }
+          ],
+          "score": 81,
+          "intent": {
+            "laughing": 2,
+            "judgmental": 1,
+            "wholesomeChaos": 1
+          },
+          "credit": {
+            "title": "Spider-Man",
+            "year": 2002
           }
         }
       ],
@@ -3458,71 +3503,6 @@
           }
         },
         {
-          "id": "ds_samosa",
-          "text": "just one samosa turning into a full plate and a cold drink",
-          "pattern": "just one [A] turning into a [B] and a [C]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "samosa",
-                "pakora",
-                "jalebi",
-                "gol gappa",
-                "biscuit",
-                "spring roll"
-              ],
-              "scores": [
-                72,
-                44,
-                37,
-                80,
-                59,
-                50
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "full plate",
-                "whole dozen",
-                "family pack",
-                "second round",
-                "party platter"
-              ],
-              "scores": [
-                72,
-                53,
-                81,
-                48,
-                82
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "cold drink",
-                "doodh patti",
-                "lassi",
-                "chai",
-                "kashmiri chai"
-              ],
-              "scores": [
-                72,
-                69,
-                66,
-                63,
-                60
-              ]
-            }
-          ],
-          "score": 72,
-          "intent": {
-            "wholesomeChaos": 3,
-            "laughing": 3
-          }
-        },
-        {
           "id": "ds_cousin",
           "text": "that one cousin who knows every family secret before the family does",
           "pattern": "that one [A] who knows every [B] before the [C] does",
@@ -3591,46 +3571,226 @@
           }
         },
         {
-          "id": "ds_fog",
-          "text": "winter fog showing up exactly when i finally leave the house",
-          "pattern": "[A] showing up exactly when i finally [B]",
+          "id": "ds_bazaar",
+          "text": "going to the bazaar for one thing and coming back with twelve",
+          "pattern": "going to the [A] for one thing and coming back with [B]",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "winter fog",
-                "load shedding",
-                "the rain",
-                "a power cut",
-                "the cold wind"
+                "bazaar",
+                "market",
+                "store",
+                "dukan",
+                "mall"
               ],
               "scores": [
                 70,
-                67,
-                64,
-                61,
-                58
+                48,
+                48,
+                48,
+                48
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "leave the house",
-                "start the day",
-                "reach the stop",
-                "find my shoes",
-                "step outside"
+                "twelve",
+                "ten",
+                "twenty",
+                "a dozen",
+                "half the shop"
               ],
               "scores": [
                 70,
-                67,
-                64,
-                61,
-                58
+                48,
+                48,
+                48,
+                48
               ]
             }
           ],
-          "score": 62,
+          "score": 66,
+          "intent": {
+            "laughing": 3,
+            "wholesomeChaos": 2
+          }
+        },
+        {
+          "id": "ds_gossip",
+          "text": "after the shaadi the family gossip starts before the shoes come off",
+          "pattern": "after the [A] the family [B] starts before the shoes come [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "shaadi",
+                "dawat",
+                "walima",
+                "mehndi",
+                "eid dinner"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "gossip",
+                "debrief",
+                "commentary",
+                "review",
+                "catch-up"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "off",
+                "loose",
+                "undone",
+                "out"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48
+              ]
+            }
+          ],
+          "score": 64,
+          "intent": {
+            "laughing": 3,
+            "judgmental": 1,
+            "cringe": 1
+          }
+        },
+        {
+          "id": "ds_cups",
+          "text": "mehmaan arriving and the good cups appearing from the top shelf",
+          "pattern": "[A] arriving and the good [B] appearing from the [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "mehmaan",
+                "relatives",
+                "khala",
+                "guests",
+                "padosi"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "cups",
+                "plates",
+                "spoons",
+                "glasses",
+                "bowls"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "top shelf",
+                "back cupboard",
+                "locked cabinet",
+                "high shelf"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48
+              ]
+            }
+          ],
+          "score": 68,
+          "intent": {
+            "laughing": 2,
+            "wholesomeChaos": 2
+          }
+        },
+        {
+          "id": "ds_geyser",
+          "text": "the geyser giving up exactly when the water finally gets warm",
+          "pattern": "the [A] giving up exactly when the [B] finally gets [C]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "geyser",
+                "heater",
+                "tap",
+                "shower"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "water",
+                "bath",
+                "shower",
+                "bucket"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48
+              ]
+            },
+            {
+              "key": "C",
+              "alternatives": [
+                "warm",
+                "hot",
+                "bearable",
+                "perfect"
+              ],
+              "scores": [
+                70,
+                48,
+                48,
+                48
+              ]
+            }
+          ],
+          "score": 60,
           "intent": {
             "laughing": 2,
             "cringe": 1,
@@ -3638,250 +3798,107 @@
           }
         },
         {
-          "id": "ds_roman_urdu",
-          "text": "garmi itni hai ke pankha bhi resign karne ka soch raha hai",
-          "pattern": "[A] itni hai ke [B] bhi [C] ka soch raha hai",
+          "id": "ds_doodh",
+          "text": "the doodh wala ringing the bell right in the middle of my nap",
+          "pattern": "the [A] ringing the bell right in the middle of my [B]",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "garmi",
-                "sardi",
-                "humidity",
-                "load shedding",
-                "traffic"
+                "doodh wala",
+                "sabzi wala",
+                "kabari wala",
+                "press wala",
+                "bread wala"
               ],
               "scores": [
-                75,
-                75,
-                69,
-                50,
-                55
+                70,
+                48,
+                48,
+                48,
+                48
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "pankha",
-                "ac",
-                "fridge",
-                "cooler",
-                "ups"
+                "nap",
+                "call",
+                "drama",
+                "shower",
+                "study session"
               ],
               "scores": [
-                75,
-                46,
-                45,
-                72,
-                54
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "resign karne",
-                "chutti lene",
-                "bhaag jane",
-                "rona",
-                "strike karne"
-              ],
-              "scores": [
-                75,
-                47,
-                55,
-                44,
-                69
+                70,
+                48,
+                48,
+                48,
+                48
               ]
             }
           ],
-          "score": 75,
-          "intent": {
-            "unhinged": 2,
-            "laughing": 3,
-            "wholesomeChaos": 1
-          }
-        },
-        {
-          "id": "ds_five_minutes",
-          "text": "every family says they are leaving in five minutes and then takes an hour",
-          "pattern": "every [A] says they are leaving in [B] and then takes [C]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "family",
-                "shaadi family",
-                "desi family",
-                "joint family",
-                "mehmaan family"
-              ],
-              "scores": [
-                78,
-                70,
-                70,
-                70,
-                70
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "five minutes",
-                "two minutes",
-                "ten minutes",
-                "a minute"
-              ],
-              "scores": [
-                78,
-                70,
-                70,
-                70
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "an hour",
-                "half a day",
-                "forever",
-                "three hours",
-                "the whole evening"
-              ],
-              "scores": [
-                78,
-                70,
-                70,
-                70,
-                70
-              ]
-            }
-          ],
-          "score": 70,
+          "score": 62,
           "intent": {
             "laughing": 3,
-            "wholesomeChaos": 2,
             "cringe": 1
           }
         },
         {
-          "id": "ds_sweater",
-          "text": "padosi aunty judging my sweater like it is a weather report",
-          "pattern": "[A] judging my [B] like it is a [C]",
+          "id": "ds_biscuit",
+          "text": "dunking one biscuit in chai and losing the whole snack",
+          "pattern": "dunking one [A] in [B] and losing the whole [C]",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "padosi aunty",
-                "khala",
-                "dadi",
-                "neighbour aunty",
-                "rishta auntie"
+                "biscuit",
+                "rusk",
+                "cookie",
+                "cake piece",
+                "toast"
               ],
               "scores": [
                 70,
-                55,
-                55,
-                55,
-                55
+                48,
+                48,
+                48,
+                48
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "sweater",
-                "hoodie",
-                "shawl",
-                "jacket",
-                "muffler"
+                "chai",
+                "doodh patti",
+                "karak chai",
+                "milk"
               ],
               "scores": [
                 70,
-                55,
-                55,
-                55,
-                55
+                48,
+                48,
+                48
               ]
             },
             {
               "key": "C",
               "alternatives": [
-                "weather report",
-                "fashion show",
-                "family scandal",
-                "exam result",
-                "personal attack"
+                "snack",
+                "treat",
+                "bite",
+                "piece"
               ],
               "scores": [
                 70,
-                55,
-                55,
-                55,
-                55
+                48,
+                48,
+                48
               ]
             }
           ],
-          "score": 64,
+          "score": 61,
           "intent": {
-            "laughing": 2,
-            "judgmental": 2,
-            "cringe": 1
-          }
-        },
-        {
-          "id": "ds_mehndi",
-          "text": "mehndi chipping off before the shaadi pictures are even done",
-          "pattern": "[A] chipping off before the [B] pictures are even [C]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "mehndi",
-                "nail polish",
-                "eyeliner",
-                "lipstick"
-              ],
-              "scores": [
-                70,
-                55,
-                55,
-                55
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "shaadi",
-                "mehndi",
-                "eid",
-                "walima"
-              ],
-              "scores": [
-                70,
-                55,
-                55,
-                55
-              ]
-            },
-            {
-              "key": "C",
-              "alternatives": [
-                "done",
-                "taken",
-                "posted",
-                "ready"
-              ],
-              "scores": [
-                70,
-                55,
-                55,
-                55
-              ]
-            }
-          ],
-          "score": 55,
-          "intent": {
-            "cringe": 2,
-            "laughing": 2,
+            "laughing": 3,
             "wholesomeChaos": 1
           }
         }
