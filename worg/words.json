@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "version": 28,
-  "generatedAt": "2026-12-29T17:21:03Z",
-  "expiresAt": "2026-12-29T17:41:03Z",
+  "version": 29,
+  "generatedAt": "2026-12-29T17:36:03Z",
+  "expiresAt": "2026-12-29T17:56:03Z",
   "refreshIntervalMinutes": 20,
   "source": {
     "kind": "x_harvest",
-    "harvestedAt": "2026-12-29T17:18:58.839Z",
+    "harvestedAt": "2026-12-29T17:32:38.234Z",
     "postsConsidered": 199,
     "postsUsed": 199
   },
@@ -51,7 +51,7 @@
     {
       "id": "eat_are",
       "pattern": "[A] who eat [B] are [C]",
-      "score": 97,
+      "score": 96,
       "intent": {
         "judgmental": 3,
         "unhinged": 1
@@ -72,10 +72,10 @@
           "daal archivists",
           "raita diplomats",
           "lassi captains",
-          "apricot poets",
-          "walnut clerks",
-          "pomegranate captains",
-          "fig judges"
+          "suji poets",
+          "sohan clerks",
+          "kheer captains",
+          "rabri judges"
         ],
         "B": [
           "warm custard",
@@ -92,10 +92,10 @@
           "cheese paratha",
           "aloo samosa",
           "chicken tikka",
-          "warm apricot jam",
-          "cold peach slices",
-          "spicy olive oil",
-          "sweet date paste"
+          "warm suji halwa",
+          "soft sohan",
+          "crisp papri",
+          "sweet rabri"
         ],
         "C": [
           "a quiet legend",
@@ -112,10 +112,10 @@
           "the quiet host",
           "a polite storm",
           "built for chai",
-          "a quiet champion",
-          "built for thirds",
-          "oddly official",
-          "secretly rehearsed"
+          "a quiet supper",
+          "built for winters",
+          "oddly cozy",
+          "the chai council"
         ]
       },
       "slotScores": {
@@ -244,29 +244,29 @@
       },
       "sources": [
         {
-          "postId": "2137925059087933822",
-          "url": "https://x.com/i/status/2137925059087933822",
-          "likes": 505,
-          "reposts": 21
+          "postId": "2137661589276770741",
+          "url": "https://x.com/i/status/2137661589276770741",
+          "likes": 4849,
+          "reposts": 467
         },
         {
-          "postId": "2137298506834469005",
-          "url": "https://x.com/i/status/2137298506834469005",
-          "likes": 350,
-          "reposts": 15
+          "postId": "2137318609156489224",
+          "url": "https://x.com/i/status/2137318609156489224",
+          "likes": 222,
+          "reposts": 7
         },
         {
-          "postId": "2137777709346676765",
-          "url": "https://x.com/i/status/2137777709346676765",
-          "likes": 16,
-          "reposts": 13
+          "postId": "2137308841893052903",
+          "url": "https://x.com/i/status/2137308841893052903",
+          "likes": 67,
+          "reposts": 26
         }
       ]
     },
     {
       "id": "me_explaining",
       "pattern": "me explaining to [A] why [B] is [C]",
-      "score": 97,
+      "score": 96,
       "intent": {
         "cringe": 2,
         "unhinged": 1
@@ -287,10 +287,10 @@
           "the bus uncle",
           "a curious auntie",
           "the reception uncle",
-          "the fruit uncle",
-          "a sleepy baker",
-          "the corner baker",
-          "the hostel uncle"
+          "the chai wala",
+          "a sleepy cousin",
+          "the corner uncle",
+          "the tuck uncle"
         ],
         "B": [
           "saving the last samosa",
@@ -307,10 +307,10 @@
           "making paratha at midnight",
           "hiding eid envelopes",
           "counting leftover fries",
-          "saving the last apricot",
-          "labeling the spice tins",
-          "hiding the spare quilt",
-          "rewatching one episode"
+          "saving the last sohan",
+          "labeling the razai pile",
+          "hiding the spare muffler",
+          "sorting winter socks"
         ],
         "C": [
           "a family tradition",
@@ -327,10 +327,10 @@
           "basic manners",
           "a sensible ritual",
           "a tiny festival",
-          "a winter habit",
-          "deeply ordinary",
-          "a small custom",
-          "basically polite"
+          "personal planning",
+          "a quiet victory",
+          "a family custom",
+          "oddly responsible"
         ]
       },
       "slotScores": {
@@ -459,29 +459,29 @@
       },
       "sources": [
         {
-          "postId": "2137925059087933822",
-          "url": "https://x.com/i/status/2137925059087933822",
-          "likes": 505,
-          "reposts": 21
+          "postId": "2137661589276770741",
+          "url": "https://x.com/i/status/2137661589276770741",
+          "likes": 4849,
+          "reposts": 467
         },
         {
-          "postId": "2137298506834469005",
-          "url": "https://x.com/i/status/2137298506834469005",
-          "likes": 350,
-          "reposts": 15
+          "postId": "2137318609156489224",
+          "url": "https://x.com/i/status/2137318609156489224",
+          "likes": 222,
+          "reposts": 7
         },
         {
-          "postId": "2137777709346676765",
-          "url": "https://x.com/i/status/2137777709346676765",
-          "likes": 16,
-          "reposts": 13
+          "postId": "2137308841893052903",
+          "url": "https://x.com/i/status/2137308841893052903",
+          "likes": 67,
+          "reposts": 26
         }
       ]
     },
     {
       "id": "just_wearing",
       "pattern": "[A] is just [B] wearing [C]",
-      "score": 97,
+      "score": 96,
       "intent": {
         "laughing": 2,
         "wholesomeChaos": 2
@@ -502,10 +502,10 @@
           "a sunday talk",
           "a parcel note",
           "a cousin invite",
-          "a winter briefing",
-          "a family reminder",
-          "a lunch notice",
-          "a soft notice"
+          "a winter memo",
+          "a dinner notice",
+          "a soft lecture",
+          "a group notice"
         ],
         "B": [
           "a sleepy kheer",
@@ -522,10 +522,10 @@
           "a sleepy tikka",
           "a confused tawa",
           "a tired blackboard",
-          "a sleepy apricot",
-          "a confused peach",
-          "a dramatic quilt",
-          "a sleepy date"
+          "a sleepy sohan",
+          "a sleepy rabri",
+          "a confused papri",
+          "a tired muffler"
         ],
         "C": [
           "a silk waistcoat",
@@ -542,10 +542,10 @@
           "a paper sash",
           "a soft muffler",
           "a neat belt",
-          "a wool coat",
-          "a tiny sweater",
-          "a neat sweater",
-          "a polite coat"
+          "a wool muffler",
+          "a tiny shawl",
+          "a soft jacket",
+          "a wool cap"
         ]
       },
       "slotScores": {
@@ -674,29 +674,29 @@
       },
       "sources": [
         {
-          "postId": "2137925059087933822",
-          "url": "https://x.com/i/status/2137925059087933822",
-          "likes": 505,
-          "reposts": 21
+          "postId": "2137661589276770741",
+          "url": "https://x.com/i/status/2137661589276770741",
+          "likes": 4849,
+          "reposts": 467
         },
         {
-          "postId": "2137298506834469005",
-          "url": "https://x.com/i/status/2137298506834469005",
-          "likes": 350,
-          "reposts": 15
+          "postId": "2137318609156489224",
+          "url": "https://x.com/i/status/2137318609156489224",
+          "likes": 222,
+          "reposts": 7
         },
         {
-          "postId": "2137777709346676765",
-          "url": "https://x.com/i/status/2137777709346676765",
-          "likes": 16,
-          "reposts": 13
+          "postId": "2137308841893052903",
+          "url": "https://x.com/i/status/2137308841893052903",
+          "likes": 67,
+          "reposts": 26
         }
       ]
     },
     {
       "id": "no_thoughts",
       "pattern": "no thoughts just [A] and [B]",
-      "score": 97,
+      "score": 96,
       "intent": {
         "unbothered": 3,
         "unhinged": 1
@@ -717,10 +717,10 @@
           "a clay bowl",
           "a wool scarf",
           "a quiet terrace",
-          "a warm quilt",
-          "soft drizzle",
-          "a folded coat",
-          "a clay mug"
+          "soft steam",
+          "a folded muffler",
+          "a clay kettle",
+          "warm doodh"
         ],
         "B": [
           "a slow friday",
@@ -737,10 +737,10 @@
           "a slow mist",
           "a dim balcony",
           "a late morning",
-          "a late supper",
-          "a blank morning",
-          "a soft drizzle",
-          "a sleepy dusk"
+          "a late dinner",
+          "a slow dusk",
+          "a warm supper",
+          "a quiet dawn"
         ]
       },
       "slotScores": {
@@ -829,29 +829,29 @@
       },
       "sources": [
         {
-          "postId": "2137925059087933822",
-          "url": "https://x.com/i/status/2137925059087933822",
-          "likes": 505,
-          "reposts": 21
+          "postId": "2137661589276770741",
+          "url": "https://x.com/i/status/2137661589276770741",
+          "likes": 4849,
+          "reposts": 467
         },
         {
-          "postId": "2137298506834469005",
-          "url": "https://x.com/i/status/2137298506834469005",
-          "likes": 350,
-          "reposts": 15
+          "postId": "2137318609156489224",
+          "url": "https://x.com/i/status/2137318609156489224",
+          "likes": 222,
+          "reposts": 7
         },
         {
-          "postId": "2137777709346676765",
-          "url": "https://x.com/i/status/2137777709346676765",
-          "likes": 16,
-          "reposts": 13
+          "postId": "2137308841893052903",
+          "url": "https://x.com/i/status/2137308841893052903",
+          "likes": 67,
+          "reposts": 26
         }
       ]
     },
     {
       "id": "what_if",
       "pattern": "what if [A] is just [B] wearing [C]",
-      "score": 97,
+      "score": 96,
       "intent": {
         "unhinged": 2,
         "laughing": 2
@@ -872,10 +872,10 @@
           "a lunch reminder",
           "a hostel ping",
           "a canteen note",
-          "a tiny notice",
-          "a canteen notice",
-          "a sunday notice",
-          "a parcel reminder"
+          "a winter note",
+          "a shared ping",
+          "a quiet memo",
+          "a chai note"
         ],
         "B": [
           "a sleepy barfi",
@@ -892,10 +892,10 @@
           "a sleepy pakora",
           "a confused tawa",
           "a tired blackboard",
-          "a dramatic lamp",
-          "a bored pudding",
-          "a sleepy cherry",
-          "a confused toast"
+          "a confused sohan",
+          "a sleepy rabri",
+          "a confused papri",
+          "a tired muffler"
         ],
         "C": [
           "a silk waistcoat",
@@ -912,10 +912,10 @@
           "a paper sash",
           "a soft muffler",
           "a neat belt",
-          "a soft coat",
-          "a neat scarf",
-          "a tiny muffler",
-          "a quiet coat"
+          "a wool muffler",
+          "a tiny shawl",
+          "a soft jacket",
+          "a wool cap"
         ]
       },
       "slotScores": {
@@ -1044,29 +1044,29 @@
       },
       "sources": [
         {
-          "postId": "2137925059087933822",
-          "url": "https://x.com/i/status/2137925059087933822",
-          "likes": 505,
-          "reposts": 21
+          "postId": "2137661589276770741",
+          "url": "https://x.com/i/status/2137661589276770741",
+          "likes": 4849,
+          "reposts": 467
         },
         {
-          "postId": "2137298506834469005",
-          "url": "https://x.com/i/status/2137298506834469005",
-          "likes": 350,
-          "reposts": 15
+          "postId": "2137318609156489224",
+          "url": "https://x.com/i/status/2137318609156489224",
+          "likes": 222,
+          "reposts": 7
         },
         {
-          "postId": "2137777709346676765",
-          "url": "https://x.com/i/status/2137777709346676765",
-          "likes": 16,
-          "reposts": 13
+          "postId": "2137308841893052903",
+          "url": "https://x.com/i/status/2137308841893052903",
+          "likes": 67,
+          "reposts": 26
         }
       ]
     },
     {
       "id": "nobody_the_way",
       "pattern": "nobody [A] [B] the way i do",
-      "score": 97,
+      "score": 96,
       "intent": {
         "cringe": 2,
         "wholesomeChaos": 1,
@@ -1088,10 +1088,10 @@
           "applauds",
           "negotiates",
           "audits",
-          "saves",
-          "brews",
-          "warms",
-          "shares"
+          "toasts",
+          "slices",
+          "steeps",
+          "ladles"
         ],
         "B": [
           "the last samosa",
@@ -1108,10 +1108,10 @@
           "a folded razai",
           "sunday nihari",
           "the last jalebi",
-          "the last apricot",
-          "the corner peach",
-          "a tiny teapot",
-          "cold dates"
+          "the last sohan",
+          "the corner kheer",
+          "a tiny kettle",
+          "cold papri"
         ]
       },
       "slotScores": {
@@ -1200,29 +1200,29 @@
       },
       "sources": [
         {
-          "postId": "2137925059087933822",
-          "url": "https://x.com/i/status/2137925059087933822",
-          "likes": 505,
-          "reposts": 21
+          "postId": "2137661589276770741",
+          "url": "https://x.com/i/status/2137661589276770741",
+          "likes": 4849,
+          "reposts": 467
         },
         {
-          "postId": "2137298506834469005",
-          "url": "https://x.com/i/status/2137298506834469005",
-          "likes": 350,
-          "reposts": 15
+          "postId": "2137318609156489224",
+          "url": "https://x.com/i/status/2137318609156489224",
+          "likes": 222,
+          "reposts": 7
         },
         {
-          "postId": "2137777709346676765",
-          "url": "https://x.com/i/status/2137777709346676765",
-          "likes": 16,
-          "reposts": 13
+          "postId": "2137308841893052903",
+          "url": "https://x.com/i/status/2137308841893052903",
+          "likes": 67,
+          "reposts": 26
         }
       ]
     },
     {
       "id": "without_wearing",
       "pattern": "[A] without [B] is just [C] wearing [D]",
-      "score": 97,
+      "score": 96,
       "intent": {
         "judgmental": 2,
         "cringe": 1,
@@ -1244,10 +1244,10 @@
           "a laundry chart",
           "a revision list",
           "a bazaar chart",
-          "a reading chart",
-          "a hostel list",
-          "a kitchen chart",
-          "a laundry list"
+          "a winter diary",
+          "a chore diary",
+          "a fresh planner",
+          "a habit diary"
         ],
         "B": [
           "a spare pen",
@@ -1264,10 +1264,10 @@
           "a folded receipt",
           "a spare key",
           "a clean bowl",
-          "a spare mug",
-          "a second mug",
-          "a clean kettle",
-          "a spare spoon"
+          "a spare cup",
+          "a quiet bulb",
+          "a folded muffler",
+          "a clean samovar"
         ],
         "C": [
           "a sleepy tikka",
@@ -1284,10 +1284,10 @@
           "a bored pillow",
           "a sleepy ledger",
           "a confused spoon",
-          "a bored quilt",
-          "a sleepy grape",
-          "a dramatic lamp",
-          "a confused toast"
+          "a confused sohan",
+          "a nervous quilt",
+          "a dramatic pillow",
+          "a bored rabri"
         ],
         "D": [
           "a silk waistcoat",
@@ -1304,10 +1304,10 @@
           "a paper sash",
           "a soft muffler",
           "a neat belt",
-          "a wool coat",
-          "a tiny sweater",
-          "a neat sweater",
-          "a polite coat"
+          "a wool muffler",
+          "a tiny shawl",
+          "a soft jacket",
+          "a wool cap"
         ]
       },
       "slotScores": {
@@ -1476,29 +1476,29 @@
       },
       "sources": [
         {
-          "postId": "2137925059087933822",
-          "url": "https://x.com/i/status/2137925059087933822",
-          "likes": 505,
-          "reposts": 21
+          "postId": "2137661589276770741",
+          "url": "https://x.com/i/status/2137661589276770741",
+          "likes": 4849,
+          "reposts": 467
         },
         {
-          "postId": "2137298506834469005",
-          "url": "https://x.com/i/status/2137298506834469005",
-          "likes": 350,
-          "reposts": 15
+          "postId": "2137318609156489224",
+          "url": "https://x.com/i/status/2137318609156489224",
+          "likes": 222,
+          "reposts": 7
         },
         {
-          "postId": "2137777709346676765",
-          "url": "https://x.com/i/status/2137777709346676765",
-          "likes": 16,
-          "reposts": 13
+          "postId": "2137308841893052903",
+          "url": "https://x.com/i/status/2137308841893052903",
+          "likes": 67,
+          "reposts": 26
         }
       ]
     },
     {
       "id": "braincell_vacation",
       "pattern": "my last brain cell is [A] during [B]",
-      "score": 97,
+      "score": 96,
       "intent": {
         "unhinged": 2,
         "cringe": 1,
@@ -1520,10 +1520,10 @@
           "out for a pakora",
           "napping beside the fan",
           "lost in the cupboard",
-          "lost in the quilt",
-          "gone for apricots",
-          "daydreaming softly",
-          "napping in a slipper"
+          "gone for kheer",
+          "daydreaming quietly",
+          "napping in a shawl",
+          "hiding in the samovar"
         ],
         "B": [
           "a sudden test",
@@ -1540,10 +1540,10 @@
           "a quiet viva",
           "a late parcel",
           "a sudden mehmaan",
-          "a surprise lunch",
-          "a quiet lecture",
-          "a surprise supper",
-          "a late guest"
+          "a surprise dinner",
+          "a late project",
+          "a surprise chai",
+          "a late visitor"
         ]
       },
       "slotScores": {
@@ -1632,22 +1632,22 @@
       },
       "sources": [
         {
-          "postId": "2137925059087933822",
-          "url": "https://x.com/i/status/2137925059087933822",
-          "likes": 505,
-          "reposts": 21
+          "postId": "2137661589276770741",
+          "url": "https://x.com/i/status/2137661589276770741",
+          "likes": 4849,
+          "reposts": 467
         },
         {
-          "postId": "2137298506834469005",
-          "url": "https://x.com/i/status/2137298506834469005",
-          "likes": 350,
-          "reposts": 15
+          "postId": "2137318609156489224",
+          "url": "https://x.com/i/status/2137318609156489224",
+          "likes": 222,
+          "reposts": 7
         },
         {
-          "postId": "2137777709346676765",
-          "url": "https://x.com/i/status/2137777709346676765",
-          "likes": 16,
-          "reposts": 13
+          "postId": "2137308841893052903",
+          "url": "https://x.com/i/status/2137308841893052903",
+          "likes": 67,
+          "reposts": 26
         }
       ]
     }
@@ -1655,7 +1655,7 @@
   "reactionsMeta": {
     "kind": "x_harvest",
     "harvestedAt": "2026-12-29T17:03:26Z",
-    "verifiedAt": "2026-12-29T17:21:03Z"
+    "verifiedAt": "2026-12-29T17:36:03Z"
   },
   "reactions": [
     {
