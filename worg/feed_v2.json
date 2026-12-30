@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 37,
-  "generatedAt": "2026-12-30T14:06:06Z",
-  "expiresAt": "2026-12-30T15:06:06Z",
+  "version": 38,
+  "generatedAt": "2026-12-30T15:10:27Z",
+  "expiresAt": "2026-12-30T16:10:27Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-30T14:06:06Z",
-    "postsConsidered": 604,
+    "harvestedAt": "2026-12-30T15:10:27Z",
+    "postsConsidered": 645,
     "postsUsed": 64,
     "pipeline": "v5"
   },
@@ -4109,57 +4109,6 @@
           "evergreen": true
         },
         {
-          "id": "ds_x2138196651504476610",
-          "text": "why do grooms start acting funny when their brides are crying right beside them on rukhsati",
-          "pattern": "why do [A] start acting funny when their brides are crying right beside them on [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "grooms",
-                "dulhas",
-                "husbands",
-                "the grooms",
-                "newlyweds"
-              ],
-              "scores": [
-                54,
-                48,
-                42,
-                36,
-                30
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "rukhsati",
-                "the rukhsati",
-                "nikkah",
-                "the wedding",
-                "baraat"
-              ],
-              "scores": [
-                54,
-                48,
-                42,
-                36,
-                30
-              ]
-            }
-          ],
-          "score": 54,
-          "intent": {
-            "laughing": 2,
-            "cringe": 1,
-            "judgmental": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2138196651504476610",
-          "postedAt": "2026-12-30T08:53:02.000Z",
-          "evergreen": false
-        },
-        {
           "id": "ds_x1922324654678532305",
           "text": "Jab se nuclear radiation leak hui hai, sirf beef biryani khaanay ka dil kar raha hai.",
           "pattern": "Jab se nuclear radiation leak hui hai, sirf [A] [B] ka dil kar raha hai.",
@@ -4261,55 +4210,106 @@
           "evergreen": true
         },
         {
-          "id": "ds_x2137923903842631978",
-          "text": "Pipal da per hovy Te gany da ras hovy Je mera vas hovy Teri maa meri sas hovy",
-          "pattern": "[A] da per hovy Te [B] da ras hovy Je mera vas hovy Teri maa meri sas hovy",
+          "id": "ds_x2128180658740879685",
+          "text": "Lagay ga lagnay laga hai magar lagay ga nahi",
+          "pattern": "Lagay ga [A] hai [B] lagay ga nahi",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "Pipal",
-                "Bohar",
-                "Amb",
-                "Neem",
-                "Kikar"
+                "lagnay laga",
+                "hone laga",
+                "aane laga",
+                "dikhnay laga",
+                "shuru hua"
               ],
               "scores": [
+                78,
                 70,
-                64,
-                58,
-                52,
-                48
+                66,
+                62,
+                58
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "gany",
-                "ganney",
-                "kamad",
-                "ganna",
-                "ras"
+                "magar",
+                "lekin",
+                "par",
+                "phir bhi",
+                "aur"
               ],
               "scores": [
-                70,
-                64,
-                58,
-                52,
-                48
+                78,
+                72,
+                68,
+                62,
+                56
               ]
             }
           ],
-          "score": 52,
+          "score": 56,
           "intent": {
             "laughing": 2,
-            "wholesomeChaos": 2,
-            "cringe": 1
+            "unhinged": 1,
+            "unbothered": 1
           },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137923903842631978",
-          "postedAt": "2026-12-29T14:49:14.000Z",
-          "evergreen": false
+          "sourceKind": "evergreen",
+          "sourcePostId": "2128180658740879685",
+          "postedAt": "2026-12-02T17:33:03.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "ds_x2020050625481044071",
+          "text": "Pakistan cricket team one minute down, next minute further down.",
+          "pattern": "Pakistan cricket team [A] down, next minute [B] down.",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "one minute",
+                "a moment",
+                "one over",
+                "one ball",
+                "one wicket"
+              ],
+              "scores": [
+                76,
+                70,
+                66,
+                62,
+                58
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "further",
+                "even more",
+                "deeper",
+                "lower",
+                "still more"
+              ],
+              "scores": [
+                76,
+                70,
+                66,
+                62,
+                58
+              ]
+            }
+          ],
+          "score": 56,
+          "intent": {
+            "laughing": 2,
+            "judgmental": 1,
+            "unbothered": 1
+          },
+          "sourceKind": "evergreen",
+          "sourcePostId": "2020050625481044071",
+          "postedAt": "2026-02-07T08:22:54.000Z",
+          "evergreen": true
         }
       ],
       "reactions": [
