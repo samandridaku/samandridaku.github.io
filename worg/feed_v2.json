@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 24,
-  "generatedAt": "2026-12-30T01:08:28Z",
-  "expiresAt": "2026-12-30T02:08:28Z",
+  "version": 25,
+  "generatedAt": "2026-12-30T02:08:47Z",
+  "expiresAt": "2026-12-30T03:08:47Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-30T01:08:28Z",
-    "postsConsidered": 547,
+    "harvestedAt": "2026-12-30T02:08:47Z",
+    "postsConsidered": 509,
     "postsUsed": 64,
     "pipeline": "v5"
   },
@@ -217,56 +217,6 @@
           "sourcePostId": "2137020691174273112",
           "postedAt": "2026-12-27T03:00:11.000Z",
           "evergreen": true
-        },
-        {
-          "id": "sp_x2137444370466943303",
-          "text": "I don't think the opening scene of Saving Private Ryan is as hard to watch as everyone says. It's just an old man walking through a cemetery?? Not that scary to me...",
-          "pattern": "I don't think the opening scene of [A] is as hard to watch as everyone says. It's just an [B]?? Not that scary to me...",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "Saving Private Ryan",
-                "the movie",
-                "that war movie",
-                "the film",
-                "that scene"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "old man walking through a cemetery",
-                "old man looking at graves",
-                "quiet walk",
-                "man reading headstones",
-                "slow walk"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 50,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137444370466943303",
-          "postedAt": "2026-12-28T07:03:44.000Z",
-          "evergreen": false
         },
         {
           "id": "sp_x2136263115738071497",
@@ -872,56 +822,6 @@
           "evergreen": true
         },
         {
-          "id": "sp_x2132867621049565429",
-          "text": "my holiday wish list: - freezer beef - student loan forgiveness - socks",
-          "pattern": "my holiday wish list: - [A] - student loan forgiveness - [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "freezer beef",
-                "a quiet week",
-                "more naps",
-                "hot soup",
-                "new socks"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "socks",
-                "tea",
-                "a blanket",
-                "slippers",
-                "biscuits"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 55,
-          "intent": {
-            "laughing": 2,
-            "unbothered": 2
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2132867621049565429",
-          "postedAt": "2026-12-15T15:57:22.000Z",
-          "evergreen": false
-        },
-        {
           "id": "sp_x2134331888060027031",
           "text": "My enlightenment is real and true while yours is just a burst blood vessel in your brain",
           "pattern": "My [A] is real and true while yours is just a [B] in your brain",
@@ -1021,6 +921,106 @@
           "sourcePostId": "2137741682921926680",
           "postedAt": "2026-12-29T02:45:09.000Z",
           "evergreen": false
+        },
+        {
+          "id": "sp_x2135433275720306927",
+          "text": "You need to make yourself a little bit more confusing",
+          "pattern": "You need to [A] yourself a little bit more [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "make",
+                "keep",
+                "leave",
+                "find",
+                "see"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "confusing",
+                "mysterious",
+                "puzzling",
+                "vague",
+                "strange"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 79,
+          "intent": {
+            "laughing": 2,
+            "unhinged": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2135433275720306927",
+          "postedAt": "2026-12-22T17:52:22.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "sp_x1842300794034614453",
+          "text": "I grew up in raccoon leg and then moved to moose neck",
+          "pattern": "I grew up in [A] leg and then moved to [B] neck",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "raccoon",
+                "opossum",
+                "badger",
+                "squirrel",
+                "beaver"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "moose",
+                "goose",
+                "horse",
+                "elk",
+                "owl"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 58,
+          "intent": {
+            "laughing": 2,
+            "unhinged": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "1842300794034614453",
+          "postedAt": "2024-10-04T20:28:32.000Z",
+          "evergreen": true
         }
       ],
       "reactions": [
@@ -2222,114 +2222,6 @@
           }
         },
         {
-          "id": "mv_x2115184494282191151",
-          "text": "I don't like the idea of Milhouse having two spaghetti meals in one day.",
-          "pattern": "I don't like the idea of [A] having two [B] in one day.",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "Milhouse",
-                "Bart",
-                "Homer",
-                "Nelson",
-                "Ralph"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "spaghetti meals",
-                "desserts",
-                "naps",
-                "lunches",
-                "snacks"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 57,
-          "intent": {
-            "judgmental": 2,
-            "laughing": 2
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2115184494282191151",
-          "postedAt": "2026-10-27T20:50:56.000Z",
-          "evergreen": false,
-          "credit": {
-            "title": "The Simpsons",
-            "year": 1989
-          }
-        },
-        {
-          "id": "mv_x1787849291777679416",
-          "text": "♪ His Leftorium is an emporium of WOE! ♫",
-          "pattern": "♪ His [A] is an emporium of [B]! ♫",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "Leftorium",
-                "shop",
-                "store",
-                "boutique",
-                "little shop"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "WOE",
-                "gloom",
-                "sadness",
-                "despair",
-                "misery"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 54,
-          "intent": {
-            "laughing": 2,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "1787849291777679416",
-          "postedAt": "2024-05-07T14:17:42.000Z",
-          "evergreen": true,
-          "credit": {
-            "title": "The Simpsons",
-            "year": 1989
-          }
-        },
-        {
           "id": "mv_x2116622679235346791",
           "text": "You give me fever.",
           "pattern": "You [A] me [B].",
@@ -2431,6 +2323,114 @@
           "sourceKind": "x_post",
           "sourcePostId": "2071652986258878622",
           "postedAt": "2026-06-29T17:52:16.000Z",
+          "evergreen": true,
+          "credit": {
+            "title": "The Simpsons",
+            "year": 1989
+          }
+        },
+        {
+          "id": "mv_x2015560981561135489",
+          "text": "As I once said at the Battle of Khe Sanh, I surrender.",
+          "pattern": "As I once said at the [A], I [B].",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "Battle of Khe Sanh",
+                "school play",
+                "family dinner",
+                "office meeting",
+                "talent show"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "surrender",
+                "agree",
+                "decline",
+                "panic",
+                "leave"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 60,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2015560981561135489",
+          "postedAt": "2026-01-25T23:02:39.000Z",
+          "evergreen": true,
+          "credit": {
+            "title": "The Simpsons",
+            "year": 1989
+          }
+        },
+        {
+          "id": "mv_x1914319701439640020",
+          "text": "I guess you'd like some kind of commentary or perspective. I don't have any, but I'd like you to remember you're watching Channel 6: the one that doesn't cut away when somebody dies.",
+          "pattern": "I guess you'd like some kind of [A] or [B]. I don't have any, but I'd like you to remember you're watching Channel 6: the one that doesn't cut away when somebody dies.",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "commentary",
+                "opinion",
+                "recap",
+                "analysis",
+                "review"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "perspective",
+                "context",
+                "insight",
+                "summary",
+                "take"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 60,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "1914319701439640020",
+          "postedAt": "2025-04-21T14:05:57.000Z",
           "evergreen": true,
           "credit": {
             "title": "The Simpsons",
@@ -3030,106 +3030,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2137836398635880827",
           "postedAt": "2026-12-29T09:01:31.000Z",
-          "evergreen": false
-        },
-        {
-          "id": "ds_x2137870613830402306",
-          "text": "nobody counts gas station snacks the way i do",
-          "pattern": "nobody counts [A] the way [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "gas station snacks",
-                "airport snacks",
-                "petrol pump snacks",
-                "highway snacks",
-                "corner shop snacks"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "i do",
-                "my mom does",
-                "accountants do",
-                "my cousin does",
-                "anyone does"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 53,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137870613830402306",
-          "postedAt": "2026-12-29T11:17:28.000Z",
-          "evergreen": false
-        },
-        {
-          "id": "ds_x2137834903555240166",
-          "text": "short people who eat beans are a liability",
-          "pattern": "[A] who eat [B] are a liability",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "short people",
-                "tall people",
-                "quiet people",
-                "loud people",
-                "morning people"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "beans",
-                "daal",
-                "chickpeas",
-                "lentils",
-                "rajma"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 54,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137834903555240166",
-          "postedAt": "2026-12-29T08:55:34.000Z",
           "evergreen": false
         },
         {
@@ -4296,6 +4196,106 @@
           "sourcePostId": "2137488650845683836",
           "postedAt": "2026-12-28T09:59:41.000Z",
           "evergreen": false
+        },
+        {
+          "id": "ds_x2119353698061353149",
+          "text": "my 3 year old saying “what is good about life?”, over me not buying him frozen yogurt. And following it up with “only sweet things are good about life”. Eh kehra philosopher jamm ditta ay.",
+          "pattern": "my [A] year old saying “what is good about life?”, over me not buying him [B]. And following it up with “only sweet things are good about life”. Eh kehra philosopher jamm ditta ay.",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "3",
+                "4",
+                "5",
+                "2",
+                "6"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "frozen yogurt",
+                "ice cream",
+                "candy",
+                "chocolate",
+                "cake"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 77,
+          "intent": {
+            "laughing": 2,
+            "wholesomeChaos": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2119353698061353149",
+          "postedAt": "2026-11-08T08:57:51.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "ds_x2136464121612878309",
+          "text": "card py 40% off hai on so many good places lekin janay ky liye dost ni hain",
+          "pattern": "card py [A] off hai on so many good places lekin janay ky liye [B] ni hain",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "40%",
+                "50%",
+                "30%",
+                "20%",
+                "60%"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "dost",
+                "log",
+                "koi",
+                "bhai",
+                "yaar"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 58,
+          "intent": {
+            "laughing": 2,
+            "cringe": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2136464121612878309",
+          "postedAt": "2026-12-25T14:08:34.000Z",
+          "evergreen": true
         }
       ],
       "reactions": [
