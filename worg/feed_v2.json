@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 28,
-  "generatedAt": "2026-12-30T05:03:38Z",
-  "expiresAt": "2026-12-30T06:03:38Z",
+  "version": 29,
+  "generatedAt": "2026-12-30T06:02:23Z",
+  "expiresAt": "2026-12-30T07:02:23Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-30T05:03:38Z",
-    "postsConsidered": 594,
+    "harvestedAt": "2026-12-30T06:02:23Z",
+    "postsConsidered": 529,
     "postsUsed": 64,
     "pipeline": "v5"
   },
@@ -874,57 +874,6 @@
           "evergreen": true
         },
         {
-          "id": "sp_x1855517884581044557",
-          "text": "being too much and then regretting it is goth",
-          "pattern": "being [A] and then regretting it is [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "too much",
-                "too loud",
-                "too honest",
-                "too intense",
-                "too dramatic"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "goth",
-                "a lifestyle",
-                "an art form",
-                "a personality",
-                "very me"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 62,
-          "intent": {
-            "laughing": 2,
-            "cringe": 1,
-            "unbothered": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "1855517884581044557",
-          "postedAt": "2024-11-10T07:48:32.000Z",
-          "evergreen": true
-        },
-        {
           "id": "sp_x2137785799152377860",
           "text": "When I say \"I don't like you\" I mean you as a species, but also the specific individual reading this (i.e. you).",
           "pattern": "When I say \"I don't like you\" I mean you as a [A], but also the [B] reading this (i.e. you).",
@@ -976,55 +925,106 @@
           "evergreen": false
         },
         {
-          "id": "sp_x1851713674680906214",
-          "text": "i only love my bed and my bed",
-          "pattern": "i only love my [A] and my [B]",
+          "id": "sp_x2129621953031880965",
+          "text": "calories don’t count during this month btw",
+          "pattern": "[A] don’t count during [B] btw",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "bed",
-                "pillow",
-                "blanket",
-                "couch",
-                "mattress"
+                "calories",
+                "snacks",
+                "desserts",
+                "biscuits",
+                "treats"
               ],
               "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
+                78,
+                72,
+                66,
+                60,
+                54
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "bed",
-                "duvet",
-                "nap",
-                "quilt",
-                "comforter"
+                "this month",
+                "the holidays",
+                "December",
+                "the weekend",
+                "exam week"
               ],
               "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
+                78,
+                72,
+                66,
+                60,
+                54
               ]
             }
           ],
-          "score": 62,
+          "score": 63,
           "intent": {
-            "laughing": 2,
-            "unbothered": 3,
+            "laughing": 3,
+            "unbothered": 2,
             "wholesomeChaos": 1
           },
-          "sourceKind": "x_post",
-          "sourcePostId": "1851713674680906214",
-          "postedAt": "2024-10-30T19:51:57.000Z",
+          "sourceKind": "evergreen",
+          "sourcePostId": "2129621953031880965",
+          "postedAt": "2026-12-06T17:00:14.000Z",
           "evergreen": true
+        },
+        {
+          "id": "sp_x2137956941800378674",
+          "text": "what day is it? what time is it? why am i hungry again?",
+          "pattern": "what [A] is it? what [B] is it? why am i hungry again?",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "day",
+                "date",
+                "month",
+                "year",
+                "weekday"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "time",
+                "hour",
+                "minute",
+                "moment",
+                "date"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            }
+          ],
+          "score": 52,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 2,
+            "cringe": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2137956941800378674",
+          "postedAt": "2026-12-29T17:00:30.000Z",
+          "evergreen": false
         }
       ],
       "reactions": [
@@ -2387,57 +2387,57 @@
           }
         },
         {
-          "id": "mv_x1882167327468458179",
-          "text": "America needs the wisdom of Herman's Head now more than ever.",
-          "pattern": "[A] needs the wisdom of [B] now more than ever.",
+          "id": "mv_x1650548344979349504",
+          "text": "Haven’t seen this many anchormen drop since Channel 4 News took on the Evening News Team in a San Diego alley.",
+          "pattern": "Haven’t seen this many [A] drop since Channel 4 News took on the [B] in a San Diego alley.",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "America",
-                "This town",
-                "The office",
-                "My family",
-                "Springfield"
+                "anchormen",
+                "reporters",
+                "anchors",
+                "newsmen",
+                "hosts"
               ],
               "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
+                78,
+                72,
+                66,
+                60,
+                54
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "Herman's Head",
-                "a good nap",
-                "Grampa",
-                "the lunch lady",
-                "a fortune cookie"
+                "Evening News Team",
+                "morning crew",
+                "sports desk",
+                "weather team",
+                "local news"
               ],
               "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
+                78,
+                72,
+                66,
+                60,
+                54
               ]
             }
           ],
-          "score": 54,
+          "score": 62,
           "intent": {
-            "laughing": 2,
-            "unbothered": 1
+            "laughing": 3,
+            "unhinged": 1
           },
-          "sourceKind": "x_post",
-          "sourcePostId": "1882167327468458179",
-          "postedAt": "2025-01-22T20:43:54.000Z",
+          "sourceKind": "evergreen",
+          "sourcePostId": "1650548344979349504",
+          "postedAt": "2023-04-24T17:12:45.000Z",
           "evergreen": true,
           "credit": {
-            "title": "The Simpsons",
-            "year": 1989
+            "title": "Ted Lasso",
+            "year": 2020
           }
         }
       ],
@@ -3801,106 +3801,6 @@
           "evergreen": true
         },
         {
-          "id": "ds_x2137984801789317151",
-          "text": "My phone at 18% if you even care",
-          "pattern": "My phone at [A] if you even [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "18%",
-                "12%",
-                "9%",
-                "5%",
-                "3%"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "care",
-                "notice",
-                "ask",
-                "wonder",
-                "mind"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 67,
-          "intent": {
-            "unbothered": 2,
-            "laughing": 2
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137984801789317151",
-          "postedAt": "2026-12-29T18:51:13.000Z",
-          "evergreen": false
-        },
-        {
-          "id": "ds_x2137550666302116132",
-          "text": "There's cold air coming in my room I have no idea",
-          "pattern": "There's [A] coming in my room I have no [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "cold air",
-                "a draft",
-                "winter air",
-                "cold wind",
-                "a chill"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "idea",
-                "clue",
-                "explanation",
-                "answer",
-                "theory"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 71,
-          "intent": {
-            "laughing": 2,
-            "unbothered": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137550666302116132",
-          "postedAt": "2026-12-28T14:06:07.000Z",
-          "evergreen": false
-        },
-        {
           "id": "ds_x2137851111872909710",
           "text": "When your family asks if you want to eat but you say no and then they all be feasting",
           "pattern": "When your family asks if you want to [A] but you say no and then they all be [B]",
@@ -4301,6 +4201,107 @@
           "sourcePostId": "2021233905689334098",
           "postedAt": "2026-02-10T14:44:50.000Z",
           "evergreen": true
+        },
+        {
+          "id": "ds_x2020023524740755708",
+          "text": "ICC pays so much money to Wa$im bhai to read the scorecard.",
+          "pattern": "ICC pays so much [A] to Wa$im bhai to read the [B].",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "money",
+                "cash",
+                "salary",
+                "fees",
+                "a fortune"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "scorecard",
+                "scoreboard",
+                "scores",
+                "card",
+                "sheet"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            }
+          ],
+          "score": 82,
+          "intent": {
+            "laughing": 3,
+            "judgmental": 1
+          },
+          "sourceKind": "evergreen",
+          "sourcePostId": "2020023524740755708",
+          "postedAt": "2026-02-07T06:35:13.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "ds_x2137654214985666608",
+          "text": "marrying a somali girl so i can get one step closer to fulfilling my childhood dream of becoming the pirate king",
+          "pattern": "marrying a [A] so i can get one step closer to fulfilling my childhood dream of becoming the [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "somali girl",
+                "sailor",
+                "captain",
+                "pirate",
+                "neighbor"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "pirate king",
+                "pirate captain",
+                "sea captain",
+                "pirate lord",
+                "king of pirates"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            }
+          ],
+          "score": 51,
+          "intent": {
+            "laughing": 3,
+            "unhinged": 2,
+            "wholesomeChaos": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2137654214985666608",
+          "postedAt": "2026-12-28T20:57:35.000Z",
+          "evergreen": false
         }
       ],
       "reactions": [
