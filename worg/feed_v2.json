@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 22,
-  "generatedAt": "2026-12-29T23:01:05Z",
-  "expiresAt": "2026-12-30T00:01:05Z",
+  "version": 23,
+  "generatedAt": "2026-12-30T00:08:15Z",
+  "expiresAt": "2026-12-30T01:08:15Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-29T23:01:05Z",
-    "postsConsidered": 569,
+    "harvestedAt": "2026-12-30T00:08:15Z",
+    "postsConsidered": 509,
     "postsUsed": 64,
     "pipeline": "v5"
   },
@@ -119,56 +119,6 @@
           "evergreen": true
         },
         {
-          "id": "sp_x2082965264375935185",
-          "text": "This is Hunter. He came very close to having an entire thought. Ended up being a false alarm. 13/10",
-          "pattern": "This is Hunter. He came very close to having an [A]. Ended up being a [B]. 13/10",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "entire thought",
-                "complete thought",
-                "full idea",
-                "real opinion",
-                "plan"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "false alarm",
-                "mix-up",
-                "misunderstanding",
-                "coincidence",
-                "glitch"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 67,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2082965264375935185",
-          "postedAt": "2026-07-30T23:03:13.000Z",
-          "evergreen": true
-        },
-        {
           "id": "sp_x2082867533577670888",
           "text": "This is Fenrir. He has not yet been successful in cuddling with the cat. But thinks if he goes slow enough she might not notice. 13/10",
           "pattern": "This is Fenrir. He has not yet been successful in [A]. But thinks if he goes [B] she might not notice. 13/10",
@@ -216,56 +166,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2082867533577670888",
           "postedAt": "2026-07-30T16:34:52.000Z",
-          "evergreen": true
-        },
-        {
-          "id": "sp_x2081796185174487346",
-          "text": "This is Gamja. She doesn't need any of your lunch, it's fine... Will just starve over here in the corner instead. 13/10",
-          "pattern": "This is Gamja. She doesn't need any of your [A], it's fine... Will just [B] over here in the corner instead. 13/10",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "lunch",
-                "sandwich",
-                "snack",
-                "dinner",
-                "crisps"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "starve",
-                "waste away",
-                "perish",
-                "fade away",
-                "suffer"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 61,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2081796185174487346",
-          "postedAt": "2026-07-27T17:37:43.000Z",
           "evergreen": true
         },
         {
@@ -1018,6 +918,107 @@
           "sourceKind": "x_post",
           "sourcePostId": "2135790153050251350",
           "postedAt": "2026-12-23T17:30:28.000Z",
+          "evergreen": false
+        },
+        {
+          "id": "sp_x2130675580555416023",
+          "text": "should we do lobster salad for €19.99 or €29.99?",
+          "pattern": "should we do [A] for [B] or €29.99?",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "lobster salad",
+                "the soup",
+                "a side salad",
+                "the sandwich",
+                "extra legroom"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "€19.99",
+                "€14.99",
+                "€9.99",
+                "€24.99",
+                "€17.99"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 62,
+          "intent": {
+            "laughing": 2,
+            "judgmental": 1,
+            "unbothered": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2130675580555416023",
+          "postedAt": "2026-12-09T14:46:59.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "sp_x2132867621049565429",
+          "text": "my holiday wish list: - freezer beef - student loan forgiveness - socks",
+          "pattern": "my holiday wish list: - [A] - student loan forgiveness - [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "freezer beef",
+                "a quiet week",
+                "more naps",
+                "hot soup",
+                "new socks"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "socks",
+                "tea",
+                "a blanket",
+                "slippers",
+                "biscuits"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 55,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 2
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2132867621049565429",
+          "postedAt": "2026-12-15T15:57:22.000Z",
           "evergreen": false
         }
       ],
@@ -1787,114 +1788,6 @@
           }
         },
         {
-          "id": "mv_x2025972000297021494",
-          "text": "Well, as the tree said to the lumberjack, I'm stumped.",
-          "pattern": "Well, as the [A] said to the lumberjack, I'm [B].",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "tree",
-                "oak",
-                "log",
-                "pine",
-                "sapling"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "stumped",
-                "barking mad",
-                "rooted",
-                "sappy",
-                "lost for words"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 42,
-          "intent": {
-            "laughing": 2,
-            "wholesomeChaos": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2025972000297021494",
-          "postedAt": "2026-02-23T16:32:20.000Z",
-          "evergreen": true,
-          "credit": {
-            "title": "The Simpsons",
-            "year": 1989
-          }
-        },
-        {
-          "id": "mv_x2027437153253527752",
-          "text": "I want answers now or I want them eventually!",
-          "pattern": "I want [A] now or I want them [B]!",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "answers",
-                "results",
-                "explanations",
-                "updates",
-                "details"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "eventually",
-                "someday",
-                "later",
-                "next week",
-                "whenever"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 42,
-          "intent": {
-            "laughing": 2,
-            "wholesomeChaos": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2027437153253527752",
-          "postedAt": "2026-02-27T17:34:19.000Z",
-          "evergreen": true,
-          "credit": {
-            "title": "The Simpsons",
-            "year": 1989
-          }
-        },
-        {
           "id": "mv_x2031823747171168417",
           "text": "I am not a number! I am a man! And don't you ever — oh, wait. I'm Number Five.",
           "pattern": "I am not a [A]! I am a [B]! And don't you ever — oh, wait. I'm Number Five.",
@@ -2432,6 +2325,114 @@
           "evergreen": true,
           "credit": {
             "title": "Seinfeld",
+            "year": 1989
+          }
+        },
+        {
+          "id": "mv_x2115184494282191151",
+          "text": "I don't like the idea of Milhouse having two spaghetti meals in one day.",
+          "pattern": "I don't like the idea of [A] having two [B] in one day.",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "Milhouse",
+                "Bart",
+                "Homer",
+                "Nelson",
+                "Ralph"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "spaghetti meals",
+                "desserts",
+                "naps",
+                "lunches",
+                "snacks"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 57,
+          "intent": {
+            "judgmental": 2,
+            "laughing": 2
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2115184494282191151",
+          "postedAt": "2026-10-27T20:50:56.000Z",
+          "evergreen": false,
+          "credit": {
+            "title": "The Simpsons",
+            "year": 1989
+          }
+        },
+        {
+          "id": "mv_x1787849291777679416",
+          "text": "♪ His Leftorium is an emporium of WOE! ♫",
+          "pattern": "♪ His [A] is an emporium of [B]! ♫",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "Leftorium",
+                "shop",
+                "store",
+                "boutique",
+                "little shop"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "WOE",
+                "gloom",
+                "sadness",
+                "despair",
+                "misery"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 54,
+          "intent": {
+            "laughing": 2,
+            "unhinged": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "1787849291777679416",
+          "postedAt": "2024-05-07T14:17:42.000Z",
+          "evergreen": true,
+          "credit": {
+            "title": "The Simpsons",
             "year": 1989
           }
         }
@@ -3281,56 +3282,6 @@
           "evergreen": false
         },
         {
-          "id": "ds_x2137308420156092916",
-          "text": "They should change the name Islamabad to Llamabad just because",
-          "pattern": "They should change the name [A] to [B] just because",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "Islamabad",
-                "Lahore",
-                "Karachi",
-                "Multan",
-                "Peshawar"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "Llamabad",
-                "Lahoreabad",
-                "Islamabird",
-                "Llama town",
-                "Alpacaabad"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 46,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137308420156092916",
-          "postedAt": "2026-12-27T22:03:31.000Z",
-          "evergreen": false
-        },
-        {
           "id": "ds_x2137843631298056587",
           "text": "Never wear your idgaf outfit on a crisp tuesday afternoon",
           "pattern": "Never wear your [A] on a crisp [B]",
@@ -3378,56 +3329,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2137843631298056587",
           "postedAt": "2026-12-29T09:30:15.000Z",
-          "evergreen": false
-        },
-        {
-          "id": "ds_x2137844017157325089",
-          "text": "Swap your earrings with a jet engine and you get a EAROPLANE",
-          "pattern": "Swap your [A] with a [B] and you get a EAROPLANE",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "earrings",
-                "bangles",
-                "sunglasses",
-                "slippers",
-                "watch"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "jet engine",
-                "rocket",
-                "helicopter",
-                "turbine",
-                "propeller"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 46,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137844017157325089",
-          "postedAt": "2026-12-29T09:31:47.000Z",
           "evergreen": false
         },
         {
@@ -4294,6 +4195,106 @@
           "sourcePostId": "2106003246972383416",
           "postedAt": "2026-10-02T12:47:56.000Z",
           "evergreen": true
+        },
+        {
+          "id": "ds_x2137984801789317151",
+          "text": "My phone at 18% if you even care",
+          "pattern": "My phone at [A] if you even [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "18%",
+                "12%",
+                "9%",
+                "5%",
+                "3%"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "care",
+                "notice",
+                "ask",
+                "wonder",
+                "mind"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 67,
+          "intent": {
+            "unbothered": 2,
+            "laughing": 2
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2137984801789317151",
+          "postedAt": "2026-12-29T18:51:13.000Z",
+          "evergreen": false
+        },
+        {
+          "id": "ds_x2137550666302116132",
+          "text": "There's cold air coming in my room I have no idea",
+          "pattern": "There's [A] coming in my room I have no [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "cold air",
+                "a draft",
+                "winter air",
+                "cold wind",
+                "a chill"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "idea",
+                "clue",
+                "explanation",
+                "answer",
+                "theory"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 71,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2137550666302116132",
+          "postedAt": "2026-12-28T14:06:07.000Z",
+          "evergreen": false
         }
       ],
       "reactions": [
