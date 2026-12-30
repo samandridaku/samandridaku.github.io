@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 25,
-  "generatedAt": "2026-12-30T02:08:47Z",
-  "expiresAt": "2026-12-30T03:08:47Z",
+  "version": 26,
+  "generatedAt": "2026-12-30T03:06:11Z",
+  "expiresAt": "2026-12-30T04:06:11Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-30T02:08:47Z",
-    "postsConsidered": 509,
+    "harvestedAt": "2026-12-30T03:06:11Z",
+    "postsConsidered": 564,
     "postsUsed": 64,
     "pipeline": "v5"
   },
@@ -266,106 +266,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2136263115738071497",
           "postedAt": "2026-12-25T00:49:51.000Z",
-          "evergreen": true
-        },
-        {
-          "id": "sp_x2124201864900076027",
-          "text": "I just moved aside and said “sorry, after you” to my reflection in some automatic doors. Peak Britishness achieved.",
-          "pattern": "I just moved aside and said “sorry, after you” to my reflection in some [A]. [B] achieved.",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "automatic doors",
-                "shop window",
-                "mirror",
-                "glass door",
-                "revolving door"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "Peak Britishness",
-                "Peak politeness",
-                "Peak awkwardness",
-                "Peak manners",
-                "Peak British"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 52,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2124201864900076027",
-          "postedAt": "2026-11-21T18:02:45.000Z",
-          "evergreen": true
-        },
-        {
-          "id": "sp_x2121684417957777632",
-          "text": "It’s quite thrilling when your birthday is so close you start to see it on “use by” dates on food packaging.",
-          "pattern": "It’s quite thrilling when your [A] is so close you start to see it on “[B]” dates on food packaging.",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "birthday",
-                "anniversary",
-                "holiday",
-                "payday",
-                "big day"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "use by",
-                "best before",
-                "sell by",
-                "expiry",
-                "best before end"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 51,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2121684417957777632",
-          "postedAt": "2026-11-14T19:19:18.000Z",
           "evergreen": true
         },
         {
@@ -1020,6 +920,108 @@
           "sourceKind": "x_post",
           "sourcePostId": "1842300794034614453",
           "postedAt": "2024-10-04T20:28:32.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "sp_x2121343555964702977",
+          "text": "Guide to eating fewer biscuits: 1. Only eat one biscuit 2. Don't have another biscuit 3. Okay just one more 4. Stop now, restrain yourself 5. A short time passes 6. You've eaten all the biscuits",
+          "pattern": "Guide to eating fewer biscuits: 1. Only eat one biscuit 2. Don't have another biscuit 3. [A] 4. Stop now, restrain yourself 5. [B] 6. You've eaten all the biscuits",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "Okay just one more",
+                "Fine, a small one",
+                "Maybe just half",
+                "One more won't hurt",
+                "Okay, a tiny one"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "A short time passes",
+                "Four minutes pass",
+                "The kettle boils",
+                "You blink twice",
+                "An advert break ends"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 55,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 1,
+            "wholesomeChaos": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2121343555964702977",
+          "postedAt": "2026-11-13T20:44:51.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "sp_x2136619628298395759",
+          "text": "I know you like it when I read your mind",
+          "pattern": "I know you [A] when I [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "like it",
+                "love it",
+                "hate it",
+                "get nervous",
+                "go quiet"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "read your mind",
+                "finish your sentences",
+                "guess your order",
+                "hum your ringtone",
+                "steal your fries"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 82,
+          "intent": {
+            "unhinged": 2,
+            "laughing": 1,
+            "cursed": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2136619628298395759",
+          "postedAt": "2026-12-26T00:26:30.000Z",
           "evergreen": true
         }
       ],
@@ -2167,61 +2169,6 @@
           }
         },
         {
-          "id": "mv_x1949911498664607972",
-          "text": "have a friend in nyc - 5'5\", bald, stocky, lives at home with his parents. Accidentally murdered his fiancee. Legit cannot find a gf. Feel for him. These types of guys used to clean up with women.",
-          "pattern": "have a friend in [A] - 5'5\", bald, stocky, lives [B]. Accidentally murdered his fiancee. Legit cannot find a gf. Feel for him. These types of guys used to clean up with women.",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "nyc",
-                "queens",
-                "the city",
-                "manhattan",
-                "new york"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "at home with his parents",
-                "with his mom and dad",
-                "in his parents' house",
-                "above his parents",
-                "with his folks"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 60,
-          "intent": {
-            "cursed": 2,
-            "unhinged": 2,
-            "laughing": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "1949911498664607972",
-          "postedAt": "2025-07-28T19:15:03.000Z",
-          "evergreen": true,
-          "credit": {
-            "title": "Seinfeld",
-            "year": 1989
-          }
-        },
-        {
           "id": "mv_x2116622679235346791",
           "text": "You give me fever.",
           "pattern": "You [A] me [B].",
@@ -2431,6 +2378,60 @@
           "sourceKind": "x_post",
           "sourcePostId": "1914319701439640020",
           "postedAt": "2025-04-21T14:05:57.000Z",
+          "evergreen": true,
+          "credit": {
+            "title": "The Simpsons",
+            "year": 1989
+          }
+        },
+        {
+          "id": "mv_x1882167327468458179",
+          "text": "America needs the wisdom of Herman's Head now more than ever.",
+          "pattern": "[A] needs the wisdom of [B] now more than ever.",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "America",
+                "This town",
+                "The office",
+                "My family",
+                "Springfield"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "Herman's Head",
+                "a good nap",
+                "Grampa",
+                "the lunch lady",
+                "a fortune cookie"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 54,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "1882167327468458179",
+          "postedAt": "2025-01-22T20:43:54.000Z",
           "evergreen": true,
           "credit": {
             "title": "The Simpsons",
@@ -2983,56 +2984,6 @@
           "evergreen": false
         },
         {
-          "id": "ds_x2137836398635880827",
-          "text": "ngas who yawn at the bus stop should get free pancakes",
-          "pattern": "[A] who yawn at the [B] should get free pancakes",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "ngas",
-                "people",
-                "guys",
-                "folks",
-                "legends"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "bus stop",
-                "train station",
-                "traffic light",
-                "chai stall",
-                "school gate"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 50,
-          "intent": {
-            "laughing": 3,
-            "wholesomeChaos": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137836398635880827",
-          "postedAt": "2026-12-29T09:01:31.000Z",
-          "evergreen": false
-        },
-        {
           "id": "ds_x2137653127914586446",
           "text": "i may be alone in bed but the promise of breakfast keeps me warm",
           "pattern": "i may be [A] but the promise of [B] keeps me warm",
@@ -3380,56 +3331,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2134982798553514438",
           "postedAt": "2026-12-21T12:02:19.000Z",
-          "evergreen": true
-        },
-        {
-          "id": "ds_x2136086151111045138",
-          "text": "I have tasted love, I have tasted friendship i highly recommend thandi coke with biryani",
-          "pattern": "I have tasted [A], I have tasted friendship i highly recommend [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "love",
-                "joy",
-                "peace",
-                "happiness",
-                "romance"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "thandi coke with biryani",
-                "chai with paratha",
-                "cold pepsi with nihari",
-                "lassi with biryani",
-                "chai with samosa"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 47,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2136086151111045138",
-          "postedAt": "2026-12-24T13:06:39.000Z",
           "evergreen": true
         },
         {
@@ -4295,6 +4196,106 @@
           "sourceKind": "x_post",
           "sourcePostId": "2136464121612878309",
           "postedAt": "2026-12-25T14:08:34.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "ds_x1677617761030397952",
+          "text": "ordered a beanbag, now i'll procrastinate but on a different level.",
+          "pattern": "ordered [A], now i'll [B] but on a different level.",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "a beanbag",
+                "a hammock",
+                "a recliner",
+                "a floor cushion",
+                "a charpai"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "procrastinate",
+                "nap",
+                "overthink",
+                "scroll",
+                "sulk"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 55,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 2
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "1677617761030397952",
+          "postedAt": "2023-07-08T09:56:57.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "ds_x2136920786900500817",
+          "text": "why do i feel so thirsty after a shower",
+          "pattern": "why do i feel so [A] after [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "thirsty",
+                "hungry",
+                "sleepy",
+                "philosophical",
+                "dramatic"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "a shower",
+                "a nap",
+                "chai",
+                "a long call",
+                "an exam"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 55,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2136920786900500817",
+          "postedAt": "2026-12-26T20:23:12.000Z",
           "evergreen": true
         }
       ],
