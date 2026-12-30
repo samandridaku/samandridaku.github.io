@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 27,
-  "generatedAt": "2026-12-30T04:06:37Z",
-  "expiresAt": "2026-12-30T05:06:37Z",
+  "version": 28,
+  "generatedAt": "2026-12-30T05:03:38Z",
+  "expiresAt": "2026-12-30T06:03:38Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-30T04:06:37Z",
-    "postsConsidered": 532,
+    "harvestedAt": "2026-12-30T05:03:38Z",
+    "postsConsidered": 594,
     "postsUsed": 64,
     "pipeline": "v5"
   },
@@ -66,56 +66,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2135909039657853377",
           "postedAt": "2026-12-24T01:22:52.000Z",
-          "evergreen": true
-        },
-        {
-          "id": "sp_x2135408871157923921",
-          "text": "Christmas would be a lot less stressful if we just called it “roast dinner and telly day”",
-          "pattern": "[A] would be a lot less stressful if we just called it “[B]”",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "Christmas",
-                "The holidays",
-                "New year",
-                "Winter break",
-                "Boxing day"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "roast dinner and telly day",
-                "soup and slippers day",
-                "leftovers and naps day",
-                "tea and biscuits day",
-                "quiet jumper day"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 55,
-          "intent": {
-            "laughing": 3,
-            "wholesomeChaos": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2135408871157923921",
-          "postedAt": "2026-12-22T16:15:23.000Z",
           "evergreen": true
         },
         {
@@ -822,57 +772,6 @@
           "evergreen": true
         },
         {
-          "id": "sp_x2121343555964702977",
-          "text": "Guide to eating fewer biscuits: 1. Only eat one biscuit 2. Don't have another biscuit 3. Okay just one more 4. Stop now, restrain yourself 5. A short time passes 6. You've eaten all the biscuits",
-          "pattern": "Guide to eating fewer biscuits: 1. Only eat one biscuit 2. Don't have another biscuit 3. [A] 4. Stop now, restrain yourself 5. [B] 6. You've eaten all the biscuits",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "Okay just one more",
-                "Fine, a small one",
-                "Maybe just half",
-                "One more won't hurt",
-                "Okay, a tiny one"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "A short time passes",
-                "Four minutes pass",
-                "The kettle boils",
-                "You blink twice",
-                "An advert break ends"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 55,
-          "intent": {
-            "laughing": 2,
-            "unbothered": 1,
-            "wholesomeChaos": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2121343555964702977",
-          "postedAt": "2026-11-13T20:44:51.000Z",
-          "evergreen": true
-        },
-        {
           "id": "sp_x2136619628298395759",
           "text": "I know you like it when I read your mind",
           "pattern": "I know you [A] when I [B]",
@@ -1023,6 +922,108 @@
           "sourceKind": "x_post",
           "sourcePostId": "1855517884581044557",
           "postedAt": "2024-11-10T07:48:32.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "sp_x2137785799152377860",
+          "text": "When I say \"I don't like you\" I mean you as a species, but also the specific individual reading this (i.e. you).",
+          "pattern": "When I say \"I don't like you\" I mean you as a [A], but also the [B] reading this (i.e. you).",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "species",
+                "crowd",
+                "generation",
+                "audience",
+                "public"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "specific individual",
+                "particular person",
+                "exact reader",
+                "one person",
+                "actual reader"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 51,
+          "intent": {
+            "laughing": 3,
+            "unbothered": 2,
+            "judgmental": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2137785799152377860",
+          "postedAt": "2026-12-29T05:40:27.000Z",
+          "evergreen": false
+        },
+        {
+          "id": "sp_x1851713674680906214",
+          "text": "i only love my bed and my bed",
+          "pattern": "i only love my [A] and my [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "bed",
+                "pillow",
+                "blanket",
+                "couch",
+                "mattress"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "bed",
+                "duvet",
+                "nap",
+                "quilt",
+                "comforter"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 62,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 3,
+            "wholesomeChaos": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "1851713674680906214",
+          "postedAt": "2024-10-30T19:51:57.000Z",
           "evergreen": true
         }
       ],
@@ -4100,106 +4101,6 @@
           "evergreen": true
         },
         {
-          "id": "ds_x1677617761030397952",
-          "text": "ordered a beanbag, now i'll procrastinate but on a different level.",
-          "pattern": "ordered [A], now i'll [B] but on a different level.",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "a beanbag",
-                "a hammock",
-                "a recliner",
-                "a floor cushion",
-                "a charpai"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "procrastinate",
-                "nap",
-                "overthink",
-                "scroll",
-                "sulk"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 55,
-          "intent": {
-            "laughing": 2,
-            "unbothered": 2
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "1677617761030397952",
-          "postedAt": "2023-07-08T09:56:57.000Z",
-          "evergreen": true
-        },
-        {
-          "id": "ds_x2136920786900500817",
-          "text": "why do i feel so thirsty after a shower",
-          "pattern": "why do i feel so [A] after [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "thirsty",
-                "hungry",
-                "sleepy",
-                "philosophical",
-                "dramatic"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "a shower",
-                "a nap",
-                "chai",
-                "a long call",
-                "an exam"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 55,
-          "intent": {
-            "laughing": 2,
-            "unbothered": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2136920786900500817",
-          "postedAt": "2026-12-26T20:23:12.000Z",
-          "evergreen": true
-        },
-        {
           "id": "ds_x2020059913519825219",
           "text": "Once Rana Faheem drew a circle. It is now called a stadium.",
           "pattern": "Once [A] drew a circle. It is now called a [B].",
@@ -4297,6 +4198,108 @@
           "sourceKind": "x_post",
           "sourcePostId": "1658459367790854145",
           "postedAt": "2023-05-16T13:08:20.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "ds_x2130420818501083622",
+          "text": "Deleted instagram to focus on twitter",
+          "pattern": "Deleted [A] to focus on [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "instagram",
+                "snapchat",
+                "facebook",
+                "threads",
+                "tiktok"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "twitter",
+                "posting",
+                "the timeline",
+                "this app",
+                "my drafts"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 91,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 2,
+            "cringe": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2130420818501083622",
+          "postedAt": "2026-12-08T21:54:39.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "ds_x2021233905689334098",
+          "text": "Wa$im bhai starts commentating...first reads the scorecard then starts stating the obvious. The grass is green, the sky is blue, farhan has 2 hands. Ajeeb lol.",
+          "pattern": "Wa$im bhai starts [A]...first reads the [B] then starts stating the obvious. The grass is green, the sky is blue, farhan has 2 hands. Ajeeb lol.",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "commentating",
+                "talking",
+                "speaking",
+                "commentating again",
+                "explaining"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "scorecard",
+                "scoreboard",
+                "scores",
+                "card",
+                "sheet"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 90,
+          "intent": {
+            "laughing": 3,
+            "judgmental": 2,
+            "unbothered": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2021233905689334098",
+          "postedAt": "2026-02-10T14:44:50.000Z",
           "evergreen": true
         }
       ],
