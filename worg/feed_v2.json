@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 32,
-  "generatedAt": "2026-12-30T09:01:39Z",
-  "expiresAt": "2026-12-30T10:01:39Z",
+  "version": 33,
+  "generatedAt": "2026-12-30T10:07:13Z",
+  "expiresAt": "2026-12-30T11:07:13Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-30T09:01:39Z",
-    "postsConsidered": 630,
+    "harvestedAt": "2026-12-30T10:07:13Z",
+    "postsConsidered": 533,
     "postsUsed": 64,
     "pipeline": "v5"
   },
@@ -116,56 +116,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2137002500062400971",
           "postedAt": "2026-12-27T01:47:54.000Z",
-          "evergreen": true
-        },
-        {
-          "id": "sp_x2137020691174273112",
-          "text": "Wine. Jazz. Shakespeare. For a person of sophistication these are like food to a dog",
-          "pattern": "Wine. Jazz. Shakespeare. For a person of [A] these are like food to a [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "sophistication",
-                "culture",
-                "refinement",
-                "class",
-                "taste"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "dog",
-                "cat",
-                "toddler",
-                "pigeon",
-                "goldfish"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 57,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137020691174273112",
-          "postedAt": "2026-12-27T03:00:11.000Z",
           "evergreen": true
         },
         {
@@ -1025,6 +975,57 @@
           "sourceKind": "evergreen",
           "sourcePostId": "2133260257446994091",
           "postedAt": "2026-12-16T17:57:34.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "sp_x2135793536838815806",
+          "text": "Clint Eastwood is up here and man does he intimidate Me.",
+          "pattern": "[A] is up here and man does he intimidate [B].",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "Clint Eastwood",
+                "The Duke",
+                "A cowboy",
+                "The sheriff",
+                "The stranger"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "Me",
+                "myself",
+                "us",
+                "everyone",
+                "the room"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 81,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 2,
+            "unhinged": 1
+          },
+          "sourceKind": "evergreen",
+          "sourcePostId": "2135793536838815806",
+          "postedAt": "2026-12-23T17:43:54.000Z",
           "evergreen": true
         }
       ],
@@ -3087,106 +3088,6 @@
           "evergreen": false
         },
         {
-          "id": "ds_x2133509503081681152",
-          "text": "Sabko shadi ho rahi hai bas twitter walon ki nahi ho rahi",
-          "pattern": "[A] shadi ho rahi hai bas [B] ki nahi ho rahi",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "Sabko",
-                "Sab ki",
-                "Har kisi ki",
-                "Puri dunya ki",
-                "Sab dostoon ki"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "twitter walon",
-                "instagram walon",
-                "hum logon",
-                "mere doston",
-                "online walon"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 54,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2133509503081681152",
-          "postedAt": "2026-12-17T10:27:58.000Z",
-          "evergreen": true
-        },
-        {
-          "id": "ds_x2134982798553514438",
-          "text": "Itne chote chote ghar or itna zada rent lahori pagal hogye hain kia",
-          "pattern": "Itne [A] or itna zada rent [B] pagal hogye hain kia",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "chote chote ghar",
-                "chote kamray",
-                "chote plots",
-                "purane ghar",
-                "chote flats"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "lahori",
-                "karachi walay",
-                "islamabad walay",
-                "multani",
-                "log"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 55,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2134982798553514438",
-          "postedAt": "2026-12-21T12:02:19.000Z",
-          "evergreen": true
-        },
-        {
           "id": "ds_x2132015445624459707",
           "text": "Karachi ppl wearing winter clothes js to feel included",
           "pattern": "[A] wearing [B] js to feel included",
@@ -4307,6 +4208,107 @@
           "sourceKind": "evergreen",
           "sourcePostId": "2135309790847144381",
           "postedAt": "2026-12-22T09:41:40.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "ds_x2138011079523418462",
+          "text": "if u take ur socks off itll make me feel more comfortable",
+          "pattern": "if u take ur [A] off itll make me feel more [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "socks",
+                "shoes",
+                "jacket",
+                "scarf",
+                "hoodie"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "comfortable",
+                "relaxed",
+                "at home",
+                "welcome",
+                "cozy"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 50,
+          "intent": {
+            "laughing": 2,
+            "cringe": 1,
+            "unbothered": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2138011079523418462",
+          "postedAt": "2026-12-29T20:35:38.000Z",
+          "evergreen": false
+        },
+        {
+          "id": "ds_x2130554772541591649",
+          "text": "Gpa is a 2.31 which is 2.50 which is 3.0",
+          "pattern": "[A] is a 2.31 which is [B] which is 3.0",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "Gpa",
+                "My gpa",
+                "The gpa",
+                "Result",
+                "Grade"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "2.50",
+                "2.5",
+                "a 2.50",
+                "basically 2.50",
+                "almost 2.50"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 62,
+          "intent": {
+            "laughing": 3,
+            "unhinged": 1
+          },
+          "sourceKind": "evergreen",
+          "sourcePostId": "2130554772541591649",
+          "postedAt": "2026-12-09T06:46:56.000Z",
           "evergreen": true
         }
       ],
