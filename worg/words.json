@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "version": 45,
-  "generatedAt": "2026-12-30T06:01:36Z",
-  "expiresAt": "2026-12-30T06:21:36Z",
+  "version": 46,
+  "generatedAt": "2026-12-30T07:05:56Z",
+  "expiresAt": "2026-12-30T07:25:56Z",
   "refreshIntervalMinutes": 20,
   "source": {
     "kind": "x_harvest",
-    "harvestedAt": "2026-12-30T06:01:36Z",
+    "harvestedAt": "2026-12-30T07:05:56Z",
     "postsConsidered": 50,
     "postsUsed": 8
   },
@@ -63,19 +63,19 @@
           "cake enthusiasts",
           "pretentious foodies",
           "morning people",
-          "rich people",
-          "broke people",
-          "left-handed people",
-          "short kings",
-          "plant parents",
-          "middle children",
-          "people named Dave",
-          "astrology girls",
-          "fellas",
-          "vegans",
-          "short people",
-          "men",
-          "the cousins"
+          "night nurses",
+          "night owls",
+          "airport dads",
+          "karaoke regulars",
+          "late sleepers",
+          "pickleball dads",
+          "office gossips",
+          "brunch loyalists",
+          "the night shift",
+          "people who skip lunch",
+          "group chat admins",
+          "tax season survivors",
+          "people who meal prep"
         ],
         "B": [
           "cake for breakfast",
@@ -83,19 +83,19 @@
           "dry oats",
           "banana sushi",
           "sushi",
-          "lukewarm soup",
-          "dry toast",
-          "olives",
-          "cottage cheese",
-          "instant ramen",
-          "baby carrots",
-          "sardines",
-          "ketchup on eggs",
-          "leftover fries",
-          "lamb chops",
-          "pasta",
-          "frogs",
-          "breakfast first"
+          "pickles",
+          "plain rice",
+          "cold noodles",
+          "gas station hot dogs",
+          "birthday cake",
+          "dry cereal",
+          "pickled onions",
+          "frozen pizza",
+          "toast with butter",
+          "leftover curry",
+          "raw onions",
+          "bread",
+          "tomato sauce"
         ],
         "C": [
           "absolutely feral",
@@ -103,19 +103,19 @@
           "living the dream",
           "dangerous before noon",
           "quietly chaotic evil",
-          "plotting something",
-          "too strong",
-          "a public menace",
-          "onto something",
-          "cowards",
-          "icons",
-          "emotionally unavailable",
-          "probably right",
-          "a liability",
-          "absolute kings",
-          "still vegans",
-          "the real ones honestly",
-          "weirdly funny"
+          "a real liability",
+          "menaces",
+          "okay somehow",
+          "animals themselves",
+          "secretly legends",
+          "too honest",
+          "deeply unserious",
+          "a warning sign",
+          "not sorry",
+          "built weird",
+          "icons of chaos",
+          "a public problem",
+          "quietly winning"
         ]
       },
       "slotScores": {
@@ -125,18 +125,18 @@
           45,
           45,
           45,
-          87,
-          21,
-          51,
-          35,
-          87,
-          61,
-          36,
-          30,
-          3,
-          100,
-          18,
-          76,
+          45,
+          23,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
           45
         ],
         "B": [
@@ -145,19 +145,19 @@
           45,
           45,
           97,
-          41,
-          76,
-          87,
-          81,
-          50,
-          61,
-          50,
-          37,
-          29,
-          100,
-          11,
-          95,
-          45
+          32,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          21
         ],
         "C": [
           45,
@@ -165,19 +165,19 @@
           45,
           45,
           45,
-          30,
-          59,
-          54,
-          84,
-          89,
-          46,
-          81,
-          21,
-          26,
-          3,
-          100,
-          84,
-          11
+          45,
+          75,
+          45,
+          8,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45
         ]
       },
       "slotShifts": {
@@ -192,19 +192,23 @@
           {},
           {},
           {},
-          {},
-          {},
-          {},
-          {},
+          {
+            "wholesomeChaos": 1
+          },
+          {
+            "unbothered": 1
+          },
           {},
           {
-            "laughing": 1
+            "judgmental": 1
+          },
+          {
+            "wholesomeChaos": 1
           },
           {},
           {},
-          {
-            "cringe": 1
-          },
+          {},
+          {},
           {}
         ],
         "B": [
@@ -213,32 +217,26 @@
           {},
           {},
           {},
-          {
-            "cursed": 2
-          },
           {},
           {},
-          {},
-          {},
-          {
-            "wholesomeChaos": 1
-          },
-          {
-            "cursed": 2
-          },
-          {
-            "cursed": 2
-          },
           {},
           {
             "cursed": 1
           },
           {},
           {
-            "cursed": 2
+            "cursed": 1
           },
+          {},
+          {},
+          {},
+          {},
           {
-            "cringe": 1
+            "cursed": 1
+          },
+          {},
+          {
+            "cursed": 1
           }
         ],
         "C": [
@@ -252,27 +250,30 @@
             "unhinged": 1
           },
           {
-            "judgmental": 1,
-            "shocking": 1
-          },
-          {},
-          {
-            "unhinged": 1,
-            "judgmental": 1,
-            "shocking": 1
-          },
-          {},
-          {
             "judgmental": 1
           },
-          {},
           {
-            "judgmental": 1
+            "unhinged": 1
+          },
+          {
+            "cringe": 1
+          },
+          {
+            "judgmental": 2
+          },
+          {
+            "laughing": 1
           },
           {},
+          {},
           {
-            "judgmental": 1,
             "shocking": 1
+          },
+          {
+            "unbothered": 1
+          },
+          {
+            "unhinged": 1
           },
           {
             "laughing": 1
@@ -280,8 +281,9 @@
           {
             "judgmental": 1
           },
-          {},
-          {}
+          {
+            "unbothered": 1
+          }
         ]
       },
       "sources": [
@@ -320,19 +322,19 @@
           "the pizza delivery guy",
           "a random pigeon",
           "customer service",
-          "the barista",
-          "my roommate",
-          "the dentist",
-          "my grandma",
-          "a bouncer",
-          "the internet",
-          "the family",
-          "my followers",
-          "my grandkids",
-          "my immune system",
-          "my cousins",
-          "the neighbors",
-          "my aunt"
+          "the uber driver",
+          "my old teacher",
+          "the comment section",
+          "my future self",
+          "the new hire",
+          "my brother",
+          "the wedding table",
+          "my roommate's cat",
+          "the night nurse",
+          "the group project",
+          "my parents",
+          "the whole group chat",
+          "my dentist"
         ],
         "B": [
           "saving souvenir tickets",
@@ -340,19 +342,19 @@
           "remaking my duvet",
           "naming my houseplant",
           "eating cake for breakfast",
-          "a pillow fort",
-          "buying more candles",
-          "my playlist",
-          "ghosting plans",
-          "a snack drawer",
-          "reorganizing at 2am",
-          "a gambling problem",
-          "losing 12k on a slot",
-          "bitcoin going red",
-          "oklahoma",
-          "the dceu era",
-          "their missing car",
-          "the patriarchy"
+          "a cursed playlist",
+          "buying another plant",
+          "group chat drama",
+          "sleeping through alarms",
+          "a 2am impulse buy",
+          "naming the wifi",
+          "my unread emails",
+          "a third coffee",
+          "reheating fish",
+          "a secret snack drawer",
+          "arguing with gps",
+          "my screen time",
+          "another subscription"
         ],
         "C": [
           "basic self defense",
@@ -360,19 +362,19 @@
           "my retirement plan",
           "an investment",
           "pure strategy",
-          "my villain origin story",
-          "a coping mechanism",
-          "my business model",
-          "a personality",
-          "necessary",
-          "not a problem",
-          "totally fine",
-          "a smart move",
-          "character development",
-          "research",
-          "a long story",
-          "necessary chaos",
-          "fine actually"
+          "a lifestyle choice",
+          "completely normal",
+          "self care",
+          "strategy",
+          "worth it",
+          "technically healthy",
+          "my business",
+          "not a red flag",
+          "financially responsible",
+          "a feature not a bug",
+          "basically savings",
+          "vital research",
+          "completely justified"
         ]
       },
       "slotScores": {
@@ -382,16 +384,16 @@
           45,
           45,
           52,
-          20,
-          87,
-          65,
-          50,
-          76,
-          24,
-          78,
-          81,
-          65,
-          19,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
           45,
           45,
           45
@@ -402,19 +404,19 @@
           45,
           45,
           45,
-          86,
-          73,
-          52,
-          76,
-          35,
-          48,
-          78,
           45,
           45,
-          81,
-          65,
           45,
-          19
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45
         ],
         "C": [
           45,
@@ -422,11 +424,11 @@
           45,
           45,
           45,
-          55,
-          40,
-          90,
-          82,
-          80,
+          45,
+          45,
+          45,
+          45,
+          45,
           45,
           45,
           45,
@@ -448,24 +450,24 @@
             "laughing": 1
           },
           {},
+          {
+            "laughing": 1
+          },
+          {},
+          {},
           {},
           {},
           {},
           {},
           {
-            "judgmental": 1
+            "wholesomeChaos": 1
           },
+          {},
+          {},
           {},
           {
             "cringe": 1
           },
-          {},
-          {},
-          {
-            "unhinged": 1
-          },
-          {},
-          {},
           {}
         ],
         "B": [
@@ -475,30 +477,38 @@
           {},
           {},
           {
-            "unbothered": 1
-          },
-          {},
-          {},
-          {
-            "cringe": 1
-          },
-          {},
-          {},
-          {
-            "cringe": 1
-          },
-          {
-            "shocking": 1
-          },
-          {
-            "cringe": 1
-          },
-          {},
-          {},
-          {
             "unhinged": 1
           },
-          {}
+          {},
+          {
+            "cringe": 1
+          },
+          {},
+          {
+            "cursed": 1
+          },
+          {
+            "wholesomeChaos": 1
+          },
+          {
+            "cringe": 1
+          },
+          {},
+          {
+            "cursed": 2
+          },
+          {
+            "wholesomeChaos": 1
+          },
+          {
+            "cringe": 1
+          },
+          {
+            "cringe": 1
+          },
+          {
+            "cringe": 1
+          }
         ],
         "C": [
           {},
@@ -514,15 +524,25 @@
           {
             "unbothered": 1
           },
+          {},
+          {
+            "judgmental": 1
+          },
+          {
+            "unhinged": 1
+          },
           {
             "unbothered": 1
           },
-          {},
-          {},
-          {},
-          {},
-          {},
-          {}
+          {
+            "cringe": 1
+          },
+          {
+            "laughing": 1
+          },
+          {
+            "unbothered": 1
+          }
         ]
       },
       "sources": [
@@ -561,19 +581,19 @@
           "friday evening",
           "group therapy",
           "a team meeting",
-          "a zoom call",
-          "grocery shopping",
-          "a first date",
-          "the dentist",
-          "rent",
-          "a hangover",
-          "new year's resolutions",
-          "traffic",
-          "a wedding speech",
-          "karma",
-          "ego",
-          "perfectionism",
-          "most advice"
+          "sunday night",
+          "waiting to feel ready",
+          "jet lag",
+          "inbox zero",
+          "a plot twist",
+          "the commute",
+          "rent week",
+          "a group photo",
+          "a software bug",
+          "tax day",
+          "networking",
+          "most hustle culture",
+          "nostalgia"
         ],
         "B": [
           "a grumpy raccoon",
@@ -581,19 +601,19 @@
           "a nervous pancake",
           "an overdressed egg",
           "a confused duck",
-          "a goblin",
-          "a cactus",
-          "a rubber duck",
-          "a ninja",
-          "a pancake",
-          "a ghost",
-          "a squirrel",
-          "cause and effect",
-          "fear",
-          "procrastination",
-          "someone's trauma",
-          "monday",
-          "ego"
+          "a tired ghost",
+          "a bored raccoon",
+          "a sleepy intern",
+          "a drama club",
+          "a soggy napkin",
+          "an unpaid intern",
+          "a nervous pigeon",
+          "a tired wizard",
+          "a quiet goblin",
+          "a bored cat",
+          "a tired toddler",
+          "a raccoon in a trenchcoat",
+          "someone's mom"
         ],
         "C": [
           "oversized sunglasses",
@@ -601,19 +621,19 @@
           "boxing gloves",
           "oversized glasses",
           "a batman mask",
-          "roller skates",
-          "a monocle",
-          "a bathrobe",
-          "bunny slippers",
-          "a detective coat",
-          "a sombrero",
-          "a backpack",
-          "a spiritual name",
-          "tiny rain boots",
-          "a paper crown",
-          "expensive clothes",
-          "a nicer coat",
-          "a slightly nicer shirt"
+          "a borrowed suit",
+          "a belt",
+          "a disguise",
+          "a fake smile",
+          "a visitor badge",
+          "a foil crown",
+          "a clean shirt",
+          "a polite nod",
+          "a leather jacket",
+          "a nicer font",
+          "better lighting",
+          "expensive sneakers",
+          "a lanyard badge"
         ]
       },
       "slotScores": {
@@ -623,19 +643,19 @@
           45,
           45,
           45,
-          54,
-          86,
-          82,
           45,
-          64,
-          47,
-          80,
-          85,
-          64,
           45,
-          50,
-          16,
-          73
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45
         ],
         "B": [
           45,
@@ -643,19 +663,19 @@
           45,
           45,
           45,
-          69,
-          74,
-          50,
-          72,
-          58,
-          80,
-          77,
           45,
-          68,
-          23,
           45,
-          27,
-          50
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45
         ],
         "C": [
           45,
@@ -663,19 +683,19 @@
           45,
           45,
           45,
-          23,
+          73,
+          43,
           29,
-          78,
-          42,
-          35,
-          26,
-          65,
           45,
-          5,
-          68,
-          32,
-          30,
-          16
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45
         ]
       },
       "slotShifts": {
@@ -689,21 +709,21 @@
           {},
           {},
           {},
-          {},
-          {},
-          {},
-          {},
-          {},
           {
-            "wholesomeChaos": 1
+            "shocking": 1
           },
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
           {
             "judgmental": 1
           },
           {
-            "cringe": 1
-          },
-          {}
+            "wholesomeChaos": 1
+          }
         ],
         "B": [
           {
@@ -715,28 +735,22 @@
           {
             "laughing": 1
           },
-          {
-            "unhinged": 1
-          },
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
           {},
           {},
           {},
           {
             "wholesomeChaos": 1
           },
-          {},
-          {},
-          {},
           {
-            "judgmental": 1
+            "unhinged": 1
           },
-          {
-            "cringe": 1
-          },
-          {
-            "cursed": 1
-          },
-          {},
           {}
         ],
         "C": [
@@ -749,15 +763,21 @@
           {},
           {},
           {
-            "wholesomeChaos": 1
+            "cringe": 1
+          },
+          {},
+          {
+            "laughing": 1
+          },
+          {},
+          {
+            "unbothered": 1
           },
           {},
           {},
-          {},
-          {},
-          {},
-          {},
-          {},
+          {
+            "laughing": 1
+          },
           {},
           {}
         ]
@@ -798,19 +818,19 @@
           "complete nothingness",
           "confetti in my hair",
           "cold samosa",
-          "a pillow fort",
-          "spite",
-          "a tiny hat",
-          "confetti",
-          "naps again",
-          "socks",
-          "a potato",
-          "bad decisions",
-          "iced coffee",
-          "obedience",
-          "fawn",
-          "static",
-          "a blank stare"
+          "soup steam",
+          "one sock",
+          "the void",
+          "a loading screen",
+          "leftover cake",
+          "a tiny spoon",
+          "white noise",
+          "a closed tab",
+          "elevator music",
+          "a warm towel",
+          "plain toast",
+          "a quiet room",
+          "head empty"
         ],
         "B": [
           "pure delusion",
@@ -818,19 +838,19 @@
           "the sound of rain",
           "zero ambition",
           "a second dessert",
-          "a secret",
-          "whimsy",
-          "a trampoline",
-          "cocoa",
-          "a treasure map",
-          "a goose",
-          "silence",
-          "a soft no",
-          "the ceiling fan",
-          "a warm drink",
-          "static hum",
-          "a locked phone",
-          "leftover fries smell"
+          "a dim lamp",
+          "nothing else",
+          "a slow blink",
+          "the hum of a fridge",
+          "an empty inbox",
+          "a folded blanket",
+          "rain on glass",
+          "a blank page",
+          "the off switch",
+          "a quiet nod",
+          "zero plans",
+          "a long nap",
+          "mild dread"
         ]
       },
       "slotScores": {
@@ -840,19 +860,19 @@
           45,
           45,
           45,
-          31,
-          23,
-          27,
-          82,
-          63,
-          75,
-          54,
-          87,
-          54,
-          51,
-          41,
           45,
-          45
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          21
         ],
         "B": [
           45,
@@ -860,12 +880,12 @@
           45,
           45,
           45,
-          51,
-          53,
-          29,
-          89,
-          22,
-          39,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
           45,
           45,
           45,
@@ -882,30 +902,22 @@
           {},
           {},
           {},
-          {
-            "unbothered": 1
-          },
+          {},
           {},
           {
-            "wholesomeChaos": 1
-          },
-          {
-            "wholesomeChaos": 1
-          },
-          {
-            "unbothered": 1
+            "cursed": 1
           },
           {},
           {},
           {},
           {},
-          {
-            "unbothered": 1
-          },
           {},
           {},
+          {},
+          {},
+          {},
           {
-            "unbothered": 1
+            "unbothered": 2
           }
         ],
         "B": [
@@ -916,27 +928,17 @@
           {},
           {},
           {},
-          {
-            "shocking": 1
-          },
-          {
-            "wholesomeChaos": 1
-          },
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
           {},
           {
             "unbothered": 1
           },
-          {
-            "wholesomeChaos": 1
-          },
-          {
-            "unhinged": 1
-          },
-          {
-            "unbothered": 1
-          },
-          {},
-          {},
           {},
           {},
           {},
@@ -981,19 +983,19 @@
           "a calendar invitation",
           "self improvement",
           "procrastination",
-          "a software patch",
-          "a family brunch",
-          "a calendar block",
-          "monday dread",
-          "a shared playlist",
-          "a calendar reminder",
-          "a group chat ping",
-          "a software update",
-          "a weekend chore",
-          "a shared document",
-          "a lunch invite",
-          "a password reset",
-          "a weather alert"
+          "a meeting invite",
+          "a delivery update",
+          "a quiet sunday",
+          "a monday email",
+          "a status bubble",
+          "a shared note",
+          "a calendar ping",
+          "a follow request",
+          "a voice memo",
+          "a reminder bell",
+          "a group chat",
+          "a late reply",
+          "a monday plan"
         ],
         "B": [
           "an anxious dumpling",
@@ -1001,19 +1003,19 @@
           "an overdressed sock",
           "a dramatic penguin",
           "a bossy teapot",
-          "a bored intern",
-          "a tiny ghost",
-          "a nervous muffin",
-          "a tired croissant",
-          "a dramatic sock",
-          "a sleepy receipt",
-          "a nervous toaster",
-          "a bored pigeon",
-          "a tiny raccoon",
-          "a dramatic spoon",
-          "a confused kettle",
-          "a sleepy muffin",
-          "a quiet potato"
+          "a nervous napkin",
+          "a bored calendar",
+          "a dramatic receipt",
+          "a sleepy spoon",
+          "a tiny comet",
+          "a confused pigeon",
+          "a quiet raccoon",
+          "a nervous kettle",
+          "a bored muffin",
+          "a dramatic potato",
+          "a sleepy rumor",
+          "a nervous memo",
+          "a dramatic inbox"
         ],
         "C": [
           "a fancy monocle",
@@ -1021,19 +1023,19 @@
           "a superhero cape",
           "a glittery tiara",
           "a tiny tuxedo",
-          "a graduation cap",
-          "a life vest",
-          "a neon vest",
-          "a party hat",
-          "a bathrobe",
-          "a tiny scarf",
-          "a borrowed tie",
-          "a soft helmet",
-          "a paper cape",
-          "a tiny vest",
-          "a borrowed coat",
-          "a soft hood",
-          "a paper mask"
+          "a tiny jacket",
+          "a borrowed scarf",
+          "a soft cape",
+          "a paper hood",
+          "a tiny coat",
+          "a borrowed vest",
+          "a soft tie",
+          "a paper vest",
+          "a tiny mask",
+          "a borrowed hood",
+          "a nice jacket",
+          "a soft scarf",
+          "a tiny cape"
         ]
       },
       "slotScores": {
@@ -1106,19 +1108,15 @@
           {},
           {},
           {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
           {
             "cringe": 1
           },
-          {},
-          {
-            "cringe": 1
-          },
-          {
-            "wholesomeChaos": 1
-          },
-          {},
-          {},
-          {},
           {},
           {},
           {},
@@ -1138,36 +1136,26 @@
           {
             "cringe": 1
           },
+          {},
+          {},
           {
-            "cursed": 1
+            "unbothered": 1
           },
-          {
-            "wholesomeChaos": 1
-          },
-          {
-            "wholesomeChaos": 1
-          },
-          {
-            "laughing": 1
-          },
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
           {
             "unbothered": 1
           },
           {
             "cringe": 1
           },
-          {},
-          {
-            "unhinged": 1
-          },
           {
             "laughing": 1
-          },
-          {},
-          {
-            "unbothered": 1
-          },
-          {}
+          }
         ],
         "C": [
           {},
@@ -1177,15 +1165,9 @@
           {},
           {},
           {},
-          {
-            "cringe": 1
-          },
-          {
-            "laughing": 1
-          },
-          {
-            "unbothered": 1
-          },
+          {},
+          {},
+          {},
           {},
           {},
           {},
@@ -1233,19 +1215,19 @@
           "forgives",
           "analyses",
           "craves",
-          "gets",
-          "cherishes",
-          "vibes with",
-          "fears",
-          "hates",
-          "quotes",
-          "romanticizes",
-          "forgets",
-          "adores",
-          "hypes",
-          "treasures",
-          "clings to",
-          "guards"
+          "organizes",
+          "microwaves",
+          "ranks",
+          "collects",
+          "replays",
+          "alphabetizes",
+          "rescues",
+          "folds",
+          "names",
+          "hides",
+          "rates",
+          "sorts",
+          "rewatches"
         ],
         "B": [
           "awkward memories",
@@ -1253,19 +1235,19 @@
           "my secret playlist",
           "expired resolutions",
           "weekend plans",
-          "lo-fi beats",
-          "plain bagels",
-          "3am snacks",
-          "this song",
-          "lukewarm tea",
-          "airport snacks",
-          "old voice notes",
-          "the last fry",
-          "cold fries",
-          "dollar pizza",
-          "old cartoons",
-          "rainy windows",
-          "gas station snacks"
+          "old receipts",
+          "rainy playlists",
+          "my spare charger",
+          "microwave soup",
+          "quiet tuesdays",
+          "burnt popcorn",
+          "my desk drawer",
+          "cheap tea",
+          "lukewarm coffee",
+          "airport pretzels",
+          "old screenshots",
+          "the last cookie",
+          "dollar noodles"
         ]
       },
       "slotScores": {
@@ -1278,11 +1260,11 @@
           45,
           45,
           45,
+          15,
           45,
           45,
           45,
-          45,
-          45,
+          58,
           45,
           45,
           45,
@@ -1318,39 +1300,17 @@
           {},
           {},
           {},
-          {
-            "wholesomeChaos": 1
-          },
-          {
-            "unbothered": 1
-          },
-          {
-            "shocking": 1
-          },
-          {
-            "judgmental": 1
-          },
-          {
-            "cringe": 1
-          },
-          {
-            "wholesomeChaos": 1
-          },
-          {
-            "unbothered": 1
-          },
-          {
-            "wholesomeChaos": 1
-          },
-          {
-            "laughing": 1
-          },
-          {
-            "wholesomeChaos": 1
-          },
-          {
-            "cringe": 1
-          },
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
           {}
         ],
         "B": [
@@ -1365,30 +1325,16 @@
           {},
           {},
           {},
-          {
-            "unhinged": 1
-          },
           {},
           {},
-          {
-            "cursed": 1
-          },
-          {
-            "cringe": 1
-          },
-          {
-            "wholesomeChaos": 1
-          },
-          {
-            "cursed": 1
-          },
-          {
-            "cursed": 1
-          },
           {},
-          {
-            "wholesomeChaos": 1
-          },
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
           {}
         ]
       },
@@ -1429,19 +1375,19 @@
           "independence",
           "creativity",
           "friendship",
-          "romance",
-          "faith",
-          "vision",
-          "optimism",
-          "teamwork",
-          "a routine",
-          "self care sunday",
-          "inner peace",
-          "main character energy",
-          "quiet luxury",
-          "soft launching",
-          "a morning routine",
-          "a side hustle"
+          "team spirit",
+          "a five year plan",
+          "quiet confidence",
+          "a meal plan",
+          "office optimism",
+          "a study plan",
+          "a budget meeting",
+          "soft ambition",
+          "polite confidence",
+          "a chore chart",
+          "a group plan",
+          "a fresh start",
+          "a tidy desk"
         ],
         "B": [
           "free food",
@@ -1449,19 +1395,19 @@
           "warm clothes",
           "a sense of humor",
           "an exit strategy",
-          "humility",
-          "humor",
-          "patience",
-          "a backup plan",
-          "repairability",
-          "follow through",
-          "a deadline",
-          "receipts",
-          "a second opinion",
-          "common sense",
-          "a snack break",
-          "a backup charger",
-          "a second coffee"
+          "a clear list",
+          "a quiet hour",
+          "a real deadline",
+          "a spare key",
+          "a second draft",
+          "a lunch break",
+          "a warm meal",
+          "a second chance",
+          "a quiet room",
+          "a checklist",
+          "a tiny win",
+          "a glass of water",
+          "a slow morning"
         ],
         "C": [
           "a dramatic duck",
@@ -1469,19 +1415,19 @@
           "a nervous raccoon",
           "an overdressed dumpling",
           "a smug goblin",
-          "insecurity",
-          "a raccoon",
-          "cosplay",
-          "fear of missing out",
-          "laziness",
-          "a group project",
-          "wishful thinking",
-          "a calendar invite",
-          "polite avoidance",
-          "a raccoon in a tie",
-          "pure chaos",
-          "a sad trombone",
-          "main character syndrome"
+          "unpaid overtime",
+          "a nervous intern",
+          "a sleepy spreadsheet",
+          "a dramatic inbox",
+          "a bored calendar",
+          "a confused toaster",
+          "a bored receipt",
+          "a confused spoon",
+          "a sleepy intern",
+          "a dramatic kettle",
+          "a nervous spreadsheet",
+          "a confused calendar",
+          "a tired intern"
         ],
         "D": [
           "a three piece suit",
@@ -1489,19 +1435,19 @@
           "an expensive scarf",
           "fancy pajamas",
           "a very serious hat",
-          "a halo",
-          "a tuxedo",
-          "a leather vest",
-          "reading glasses",
-          "a lanyard",
-          "a sticky note",
-          "a headset",
-          "clean sneakers",
-          "a name tag",
-          "a cape",
-          "a party hat",
-          "a bathrobe",
-          "bunny slippers"
+          "a nicer hoodie",
+          "a fresh badge",
+          "a clean shirt",
+          "a borrowed cape",
+          "a polite vest",
+          "a shiny pin",
+          "a soft blazer",
+          "a neat tie",
+          "a paper halo",
+          "a quiet suit",
+          "a pressed collar",
+          "a silver badge",
+          "a small cape"
         ]
       },
       "slotScores": {
@@ -1535,7 +1481,7 @@
           45,
           45,
           45,
-          29,
+          45,
           45,
           45,
           45,
@@ -1593,31 +1539,17 @@
           {},
           {},
           {},
-          {
-            "cringe": 1
-          },
           {},
           {},
-          {
-            "wholesomeChaos": 1
-          },
           {},
           {},
-          {
-            "cringe": 1
-          },
-          {
-            "unbothered": 1
-          },
-          {
-            "cringe": 2
-          },
-          {
-            "cringe": 1
-          },
-          {
-            "cringe": 1
-          },
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
           {},
           {}
         ],
@@ -1627,24 +1559,16 @@
           {},
           {},
           {},
-          {
-            "judgmental": 1
-          },
           {},
           {},
           {},
           {},
-          {
-            "judgmental": 1
-          },
           {},
-          {
-            "judgmental": 1
-          },
           {},
-          {
-            "judgmental": 1
-          },
+          {},
+          {},
+          {},
+          {},
           {},
           {},
           {}
@@ -1662,19 +1586,6 @@
             "unhinged": 1
           },
           {
-            "judgmental": 1
-          },
-          {
-            "unhinged": 1
-          },
-          {
-            "laughing": 1
-          },
-          {},
-          {
-            "unbothered": 1
-          },
-          {
             "cringe": 1
           },
           {
@@ -1682,20 +1593,19 @@
           },
           {},
           {
-            "unbothered": 1
-          },
-          {
-            "wholesomeChaos": 1
-          },
-          {
-            "unhinged": 1
-          },
-          {
             "laughing": 1
           },
+          {},
           {
-            "cringe": 2
-          }
+            "cringe": 1
+          },
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {}
         ],
         "D": [
           {},
@@ -1703,33 +1613,19 @@
           {},
           {},
           {},
-          {
-            "judgmental": 1
-          },
           {},
           {},
           {},
           {},
-          {
-            "laughing": 1
-          },
           {},
           {},
-          {
-            "cringe": 1
-          },
-          {
-            "wholesomeChaos": 1
-          },
-          {
-            "laughing": 1
-          },
-          {
-            "unbothered": 1
-          },
-          {
-            "wholesomeChaos": 1
-          }
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {}
         ]
       },
       "sources": [
@@ -1769,19 +1665,19 @@
           "dancing with a raccoon",
           "ordering another dessert",
           "playing dead",
-          "on a snack break",
-          "pretending to load",
-          "gone fishing",
-          "asking for backup",
-          "already asleep",
-          "in witness protection",
-          "on a gap year",
-          "hiding under a desk",
-          "waiting in the car",
-          "writing a resignation",
-          "getting fried",
-          "leaving the chat",
-          "holding a vigil"
+          "buffering slowly",
+          "on a snack quest",
+          "hiding in the fridge",
+          "sending a tiny postcard",
+          "on low power",
+          "lost behind the couch",
+          "out for soup",
+          "on a quiet strike",
+          "gone to find snacks",
+          "in a blanket fort",
+          "on silent mode",
+          "filing a tiny complaint",
+          "taking the scenic route"
         ],
         "B": [
           "a grocery run",
@@ -1789,19 +1685,19 @@
           "an awkward silence",
           "the morning commute",
           "holiday traffic",
-          "the grocery list",
-          "a password reset",
-          "a team standup",
-          "a bill",
-          "a group project",
-          "a job interview",
-          "a first date",
-          "a wedding toast",
-          "the family group chat",
-          "a dentist visit",
-          "an exam tomorrow",
-          "a quiz night",
-          "a long commute"
+          "a surprise meeting",
+          "a monday inbox",
+          "a tax form",
+          "the family chat",
+          "an early alarm",
+          "a dinner invite",
+          "a long voicemail",
+          "a calendar ping",
+          "a surprise bill",
+          "a surprise quiz",
+          "a tax reminder",
+          "a family call",
+          "a password prompt"
         ]
       },
       "slotScores": {
@@ -1837,7 +1733,7 @@
           45,
           45,
           45,
-          15,
+          45,
           45,
           45,
           45,
@@ -1860,38 +1756,22 @@
           {},
           {},
           {
-            "wholesomeChaos": 1
-          },
-          {},
-          {
             "laughing": 1
           },
           {},
           {},
-          {
-            "unhinged": 1
-          },
-          {
-            "unbothered": 1
-          },
-          {
-            "cringe": 1
-          },
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
           {
             "unbothered": 1
           },
-          {
-            "unhinged": 1
-          },
-          {
-            "unhinged": 1
-          },
-          {
-            "unbothered": 1
-          },
-          {
-            "cringe": 1
-          }
+          {},
+          {}
         ],
         "B": [
           {},
@@ -1902,34 +1782,24 @@
           },
           {},
           {},
-          {},
-          {},
-          {
-            "cringe": 1
-          },
-          {},
-          {},
-          {
-            "cringe": 1
-          },
-          {
-            "cringe": 1
-          },
-          {
-            "cringe": 1
-          },
-          {
-            "cringe": 1
-          },
           {
             "shocking": 1
           },
+          {},
           {
-            "cringe": 1
+            "shocking": 1
           },
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
           {
-            "cringe": 1
+            "shocking": 1
           },
+          {},
           {}
         ]
       },
@@ -1958,7 +1828,7 @@
   "reactionsMeta": {
     "kind": "carried_over",
     "harvestedAt": "2026-12-29T18:53:52Z",
-    "verifiedAt": "2026-12-30T06:01:36Z"
+    "verifiedAt": "2026-12-30T07:05:56Z"
   },
   "reactions": [
     {
