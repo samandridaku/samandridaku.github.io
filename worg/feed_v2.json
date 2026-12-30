@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 31,
-  "generatedAt": "2026-12-30T08:01:23Z",
-  "expiresAt": "2026-12-30T09:01:23Z",
+  "version": 32,
+  "generatedAt": "2026-12-30T09:01:39Z",
+  "expiresAt": "2026-12-30T10:01:39Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-30T08:01:23Z",
-    "postsConsidered": 552,
+    "harvestedAt": "2026-12-30T09:01:39Z",
+    "postsConsidered": 630,
     "postsUsed": 64,
     "pipeline": "v5"
   },
@@ -773,57 +773,6 @@
           "evergreen": true
         },
         {
-          "id": "sp_x2129621953031880965",
-          "text": "calories don’t count during this month btw",
-          "pattern": "[A] don’t count during [B] btw",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "calories",
-                "snacks",
-                "desserts",
-                "biscuits",
-                "treats"
-              ],
-              "scores": [
-                78,
-                72,
-                66,
-                60,
-                54
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "this month",
-                "the holidays",
-                "December",
-                "the weekend",
-                "exam week"
-              ],
-              "scores": [
-                78,
-                72,
-                66,
-                60,
-                54
-              ]
-            }
-          ],
-          "score": 63,
-          "intent": {
-            "laughing": 3,
-            "unbothered": 2,
-            "wholesomeChaos": 1
-          },
-          "sourceKind": "evergreen",
-          "sourcePostId": "2129621953031880965",
-          "postedAt": "2026-12-06T17:00:14.000Z",
-          "evergreen": true
-        },
-        {
           "id": "sp_x1855271537001074888",
           "text": "am i acting out? yes. does it ever end well? no. does it lead me into a spiral of obsession? definitely. is it beautiful? so beautiful.",
           "pattern": "am i [A]? yes. does it ever end well? no. does it lead me into a spiral of [B]? definitely. is it beautiful? so beautiful.",
@@ -873,57 +822,6 @@
           "sourcePostId": "1855271537001074888",
           "postedAt": "2024-11-09T15:29:38.000Z",
           "evergreen": true
-        },
-        {
-          "id": "sp_x2137664513684185381",
-          "text": "The reason I don't like you is you're stupid.",
-          "pattern": "The reason I don't [A] you is you're [B].",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "like",
-                "trust",
-                "miss",
-                "believe",
-                "forgive"
-              ],
-              "scores": [
-                78,
-                70,
-                66,
-                62,
-                58
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "stupid",
-                "ridiculous",
-                "impossible",
-                "exhausting",
-                "confusing"
-              ],
-              "scores": [
-                78,
-                72,
-                68,
-                64,
-                60
-              ]
-            }
-          ],
-          "score": 59,
-          "intent": {
-            "judgmental": 3,
-            "laughing": 2,
-            "unbothered": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137664513684185381",
-          "postedAt": "2026-12-28T21:38:30.000Z",
-          "evergreen": false
         },
         {
           "id": "sp_x1841328796521423118",
@@ -1025,6 +923,108 @@
           "sourceKind": "evergreen",
           "sourcePostId": "2135537042251817275",
           "postedAt": "2026-12-23T00:44:41.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "sp_x1850996481190506853",
+          "text": "being tired is goth",
+          "pattern": "being [A] is [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "tired",
+                "exhausted",
+                "sleepy",
+                "drained",
+                "wiped"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "goth",
+                "punk",
+                "chic",
+                "metal",
+                "art"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            }
+          ],
+          "score": 57,
+          "intent": {
+            "unbothered": 2,
+            "laughing": 2,
+            "unhinged": 1
+          },
+          "sourceKind": "evergreen",
+          "sourcePostId": "1850996481190506853",
+          "postedAt": "2024-10-28T20:22:05.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "sp_x2133260257446994091",
+          "text": "There’s no reason to play fair if you’re not playing",
+          "pattern": "There’s no reason to play [A] if you’re not [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "fair",
+                "nice",
+                "clean",
+                "by the rules",
+                "along"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "playing",
+                "competing",
+                "trying",
+                "in the game",
+                "even there"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            }
+          ],
+          "score": 67,
+          "intent": {
+            "unbothered": 2,
+            "laughing": 2,
+            "judgmental": 1
+          },
+          "sourceKind": "evergreen",
+          "sourcePostId": "2133260257446994091",
+          "postedAt": "2026-12-16T17:57:34.000Z",
           "evergreen": true
         }
       ],
@@ -3137,56 +3137,6 @@
           "evergreen": true
         },
         {
-          "id": "ds_x2132358009032695938",
-          "text": "Vicks na hoti to mein kia karta love you Vicks",
-          "pattern": "[A] na hoti to mein kia karta [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "Vicks",
-                "Panadol",
-                "chai",
-                "Joshanda",
-                "inhaler"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "love you Vicks",
-                "thank you Vicks",
-                "Vicks zindabad",
-                "Vicks best hai",
-                "shukriya Vicks"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 50,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2132358009032695938",
-          "postedAt": "2026-12-14T06:12:21.000Z",
-          "evergreen": true
-        },
-        {
           "id": "ds_x2134982798553514438",
           "text": "Itne chote chote ghar or itna zada rent lahori pagal hogye hain kia",
           "pattern": "Itne [A] or itna zada rent [B] pagal hogye hain kia",
@@ -3284,56 +3234,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2132015445624459707",
           "postedAt": "2026-12-13T07:31:07.000Z",
-          "evergreen": true
-        },
-        {
-          "id": "ds_x2132800941925822606",
-          "text": "office main mithayi bant rhy thy and one colleague picked cham cham over barfi and gulab jamun??????? i have never been more offended like who tf prefers cham cham ffs",
-          "pattern": "office main mithayi bant rhy thy and one colleague picked [A] over [B]??????? i have never been more offended like who tf prefers cham cham ffs",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "cham cham",
-                "rasgulla",
-                "jalebi",
-                "soan papdi",
-                "kheer"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "barfi and gulab jamun",
-                "gulab jamun and jalebi",
-                "barfi and rasmalai",
-                "gulab jamun and kheer",
-                "barfi and rasgulla"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 50,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2132800941925822606",
-          "postedAt": "2026-12-15T11:32:24.000Z",
           "evergreen": true
         },
         {
@@ -4305,6 +4205,108 @@
           "sourceKind": "evergreen",
           "sourcePostId": "2136152662869684396",
           "postedAt": "2026-12-24T17:30:57.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "ds_x2126312763609985148",
+          "text": "Pakistan is the only place where \"road closure because of unavailability of diesel\" can mean two different things",
+          "pattern": "Pakistan is the only place where \"[A] because of unavailability of diesel\" can mean [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "road closure",
+                "a road closure",
+                "the road closure",
+                "street closure",
+                "a street closure"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "two different things",
+                "two things",
+                "several things",
+                "more than one thing",
+                "two meanings"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            }
+          ],
+          "score": 81,
+          "intent": {
+            "laughing": 3,
+            "unhinged": 1,
+            "cringe": 1
+          },
+          "sourceKind": "evergreen",
+          "sourcePostId": "2126312763609985148",
+          "postedAt": "2026-11-27T13:50:42.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "ds_x2135309790847144381",
+          "text": "He only wants me because I wear a nose ring",
+          "pattern": "He only wants me because I wear a [A] [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "nose",
+                "tiny",
+                "gold",
+                "silver",
+                "little"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "ring",
+                "stud",
+                "hoop",
+                "pin",
+                "jewel"
+              ],
+              "scores": [
+                78,
+                72,
+                66,
+                60,
+                54
+              ]
+            }
+          ],
+          "score": 56,
+          "intent": {
+            "laughing": 2,
+            "judgmental": 1,
+            "cringe": 1
+          },
+          "sourceKind": "evergreen",
+          "sourcePostId": "2135309790847144381",
+          "postedAt": "2026-12-22T09:41:40.000Z",
           "evergreen": true
         }
       ],
