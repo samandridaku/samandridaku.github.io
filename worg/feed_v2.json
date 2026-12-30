@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 39,
-  "generatedAt": "2026-12-30T16:04:59Z",
-  "expiresAt": "2026-12-30T17:04:59Z",
+  "version": 40,
+  "generatedAt": "2026-12-30T17:02:21Z",
+  "expiresAt": "2026-12-30T18:02:21Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-30T16:04:59Z",
-    "postsConsidered": 602,
+    "harvestedAt": "2026-12-30T17:02:21Z",
+    "postsConsidered": 631,
     "postsUsed": 64,
     "pipeline": "v5"
   },
