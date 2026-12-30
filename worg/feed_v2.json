@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 23,
-  "generatedAt": "2026-12-30T00:08:15Z",
-  "expiresAt": "2026-12-30T01:08:15Z",
+  "version": 24,
+  "generatedAt": "2026-12-30T01:08:28Z",
+  "expiresAt": "2026-12-30T02:08:28Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-30T00:08:15Z",
-    "postsConsidered": 509,
+    "harvestedAt": "2026-12-30T01:08:28Z",
+    "postsConsidered": 547,
     "postsUsed": 64,
     "pipeline": "v5"
   },
@@ -116,56 +116,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2135408871157923921",
           "postedAt": "2026-12-22T16:15:23.000Z",
-          "evergreen": true
-        },
-        {
-          "id": "sp_x2082867533577670888",
-          "text": "This is Fenrir. He has not yet been successful in cuddling with the cat. But thinks if he goes slow enough she might not notice. 13/10",
-          "pattern": "This is Fenrir. He has not yet been successful in [A]. But thinks if he goes [B] she might not notice. 13/10",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "cuddling with the cat",
-                "befriending the cat",
-                "sharing the sofa",
-                "winning over the cat",
-                "napping with the cat"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "slow enough",
-                "quiet enough",
-                "sneaky enough",
-                "polite enough",
-                "small enough"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 85,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2082867533577670888",
-          "postedAt": "2026-07-30T16:34:52.000Z",
           "evergreen": true
         },
         {
@@ -466,56 +416,6 @@
           "sourceKind": "x_post",
           "sourcePostId": "2121684417957777632",
           "postedAt": "2026-11-14T19:19:18.000Z",
-          "evergreen": true
-        },
-        {
-          "id": "sp_x1845430880891961479",
-          "text": "literally everyone on earth is ok with calling frankenstein's monster just \"frankenstein\" except for the guy from jamiroquai who does not want to be known as jamiroquai. its literally one guy stopping it",
-          "pattern": "literally everyone on earth is ok with calling [A]'s monster just \"frankenstein\" except for the guy from [B] who does not want to be known as jamiroquai. its literally one guy stopping it",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "frankenstein",
-                "the monster",
-                "the creature",
-                "frankenstein's monster",
-                "the guy"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "jamiroquai",
-                "the band",
-                "that one guy",
-                "the singer",
-                "the frontman"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 46,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "1845430880891961479",
-          "postedAt": "2024-10-13T11:46:23.000Z",
           "evergreen": true
         },
         {
@@ -1019,6 +919,107 @@
           "sourceKind": "x_post",
           "sourcePostId": "2132867621049565429",
           "postedAt": "2026-12-15T15:57:22.000Z",
+          "evergreen": false
+        },
+        {
+          "id": "sp_x2134331888060027031",
+          "text": "My enlightenment is real and true while yours is just a burst blood vessel in your brain",
+          "pattern": "My [A] is real and true while yours is just a [B] in your brain",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "enlightenment",
+                "wisdom",
+                "genius",
+                "clarity",
+                "insight"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "burst blood vessel",
+                "small misunderstanding",
+                "loose screw",
+                "passing mood",
+                "tiny glitch"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 87,
+          "intent": {
+            "laughing": 2,
+            "unhinged": 2,
+            "judgmental": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2134331888060027031",
+          "postedAt": "2026-12-19T16:55:50.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "sp_x2137741682921926680",
+          "text": "I know who you are but I don’t know what you were originally",
+          "pattern": "I know [A] but I don’t know what you were [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "who you are",
+                "your name",
+                "your face",
+                "your voice",
+                "your story"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "originally",
+                "before",
+                "meant to be",
+                "back then",
+                "at first"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 60,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2137741682921926680",
+          "postedAt": "2026-12-29T02:45:09.000Z",
           "evergreen": false
         }
       ],
@@ -1734,114 +1735,6 @@
           }
         },
         {
-          "id": "mv_x2137444370466943303",
-          "text": "I don't think the opening scene of Saving Private Ryan is as hard to watch as everyone says. It's just an old man walking through a cemetery?? Not that scary to me...",
-          "pattern": "I don't think the opening scene of [A] is as hard to watch as everyone says. It's just an [B]?? Not that scary to me...",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "Saving Private Ryan",
-                "the movie",
-                "that war movie",
-                "the film",
-                "that scene"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "old man walking through a cemetery",
-                "old man looking at graves",
-                "quiet walk",
-                "man reading headstones",
-                "slow walk"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 50,
-          "intent": {
-            "laughing": 2,
-            "wholesomeChaos": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137444370466943303",
-          "postedAt": "2026-12-28T07:03:44.000Z",
-          "evergreen": false,
-          "credit": {
-            "title": "Saving Private Ryan",
-            "year": 1998
-          }
-        },
-        {
-          "id": "mv_x2031823747171168417",
-          "text": "I am not a number! I am a man! And don't you ever — oh, wait. I'm Number Five.",
-          "pattern": "I am not a [A]! I am a [B]! And don't you ever — oh, wait. I'm Number Five.",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "number",
-                "statistic",
-                "digit",
-                "serial number",
-                "barcode"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "man",
-                "person",
-                "human being",
-                "free man",
-                "legend"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 42,
-          "intent": {
-            "laughing": 2,
-            "wholesomeChaos": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2031823747171168417",
-          "postedAt": "2026-03-11T20:05:05.000Z",
-          "evergreen": true,
-          "credit": {
-            "title": "The Simpsons",
-            "year": 1989
-          }
-        },
-        {
           "id": "mv_x1803852123106324976",
           "text": "You're banned from this historical society - you and your children and your children's children. For three months.",
           "pattern": "You're banned from this [A] - you and your children and your children's children. For [B].",
@@ -2430,6 +2323,114 @@
           "sourceKind": "x_post",
           "sourcePostId": "1787849291777679416",
           "postedAt": "2024-05-07T14:17:42.000Z",
+          "evergreen": true,
+          "credit": {
+            "title": "The Simpsons",
+            "year": 1989
+          }
+        },
+        {
+          "id": "mv_x2116622679235346791",
+          "text": "You give me fever.",
+          "pattern": "You [A] me [B].",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "give",
+                "bring",
+                "send",
+                "offer",
+                "cause"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "fever",
+                "chills",
+                "joy",
+                "trouble",
+                "dread"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 62,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2116622679235346791",
+          "postedAt": "2026-10-31T20:05:46.000Z",
+          "evergreen": true,
+          "credit": {
+            "title": "The Simpsons",
+            "year": 1989
+          }
+        },
+        {
+          "id": "mv_x2071652986258878622",
+          "text": "He thought that trip to the guillotine factory was just for fun, but it was the perfect place to shoot him.",
+          "pattern": "He thought that trip to the [A] was just for fun, but it was the perfect place to [B].",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "guillotine factory",
+                "museum",
+                "bakery",
+                "library",
+                "pet shop"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "shoot him",
+                "surprise him",
+                "lose him",
+                "scare him",
+                "confuse him"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 64,
+          "intent": {
+            "laughing": 2,
+            "shocking": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2071652986258878622",
+          "postedAt": "2026-06-29T17:52:16.000Z",
           "evergreen": true,
           "credit": {
             "title": "The Simpsons",
@@ -3582,56 +3583,6 @@
           "evergreen": true
         },
         {
-          "id": "ds_x2132537445916778818",
-          "text": "Not to sound like a lying lahori man but I do have a lot going on",
-          "pattern": "Not to sound like a [A] but I do have [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "lying lahori man",
-                "dramatic lahori man",
-                "busy karachi man",
-                "lahori uncle",
-                "very busy man"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "a lot going on",
-                "so much going on",
-                "three weddings",
-                "many plans",
-                "a full calendar"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 48,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2132537445916778818",
-          "postedAt": "2026-12-14T18:05:22.000Z",
-          "evergreen": true
-        },
-        {
           "id": "ds_x2137614443240686070",
           "text": "hate it when you like an underrated song and then some punkass instagramer posts a video on it and everybody starts spamming it",
           "pattern": "hate it when you like an [A] and then some punkass [B] posts a video on it and everybody starts spamming it",
@@ -3680,56 +3631,6 @@
           "sourcePostId": "2137614443240686070",
           "postedAt": "2026-12-28T18:19:32.000Z",
           "evergreen": false
-        },
-        {
-          "id": "ds_x2136547007166927000",
-          "text": "wnvr i wash my face i apply face wash on the lower half of my face first and that kinda makes me look like santa claus",
-          "pattern": "wnvr i wash my face i apply [A] on the lower half of my face first and that kinda makes me look like [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "face wash",
-                "soap",
-                "cleanser",
-                "face cream",
-                "scrub"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "santa claus",
-                "a snowman",
-                "a grandpa",
-                "father christmas",
-                "a wizard"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 47,
-          "intent": {
-            "laughing": 3,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2136547007166927000",
-          "postedAt": "2026-12-25T19:37:56.000Z",
-          "evergreen": true
         },
         {
           "id": "ds_x2132800941925822606",
@@ -4294,6 +4195,106 @@
           "sourceKind": "x_post",
           "sourcePostId": "2137550666302116132",
           "postedAt": "2026-12-28T14:06:07.000Z",
+          "evergreen": false
+        },
+        {
+          "id": "ds_x2137851111872909710",
+          "text": "When your family asks if you want to eat but you say no and then they all be feasting",
+          "pattern": "When your family asks if you want to [A] but you say no and then they all be [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "eat",
+                "have chai",
+                "come along",
+                "join",
+                "stay"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "feasting",
+                "eating",
+                "snacking",
+                "starting",
+                "serving"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 56,
+          "intent": {
+            "laughing": 2,
+            "judgmental": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2137851111872909710",
+          "postedAt": "2026-12-29T09:59:59.000Z",
+          "evergreen": false
+        },
+        {
+          "id": "ds_x2137488650845683836",
+          "text": "Alu wali biryani from karachi icl beats everything",
+          "pattern": "[A] from [B] icl beats everything",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "Alu wali biryani",
+                "Chicken biryani",
+                "Nihari",
+                "Haleem",
+                "Karahi"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "karachi",
+                "lahore",
+                "islamabad",
+                "peshawar",
+                "multan"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 69,
+          "intent": {
+            "laughing": 2,
+            "unbothered": 1
+          },
+          "sourceKind": "x_post",
+          "sourcePostId": "2137488650845683836",
+          "postedAt": "2026-12-28T09:59:41.000Z",
           "evergreen": false
         }
       ],
