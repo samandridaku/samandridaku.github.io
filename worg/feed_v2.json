@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
   "feedVersion": 2,
-  "version": 30,
-  "generatedAt": "2026-12-30T07:05:56Z",
-  "expiresAt": "2026-12-30T08:05:56Z",
+  "version": 31,
+  "generatedAt": "2026-12-30T08:01:23Z",
+  "expiresAt": "2026-12-30T09:01:23Z",
   "refreshIntervalMinutes": 60,
   "source": {
     "kind": "x_curated",
-    "harvestedAt": "2026-12-30T07:05:56Z",
-    "postsConsidered": 594,
+    "harvestedAt": "2026-12-30T08:01:23Z",
+    "postsConsidered": 552,
     "postsUsed": 64,
     "pipeline": "v5"
   },
@@ -773,57 +773,6 @@
           "evergreen": true
         },
         {
-          "id": "sp_x2137785799152377860",
-          "text": "When I say \"I don't like you\" I mean you as a species, but also the specific individual reading this (i.e. you).",
-          "pattern": "When I say \"I don't like you\" I mean you as a [A], but also the [B] reading this (i.e. you).",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "species",
-                "crowd",
-                "generation",
-                "audience",
-                "public"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "specific individual",
-                "particular person",
-                "exact reader",
-                "one person",
-                "actual reader"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 51,
-          "intent": {
-            "laughing": 3,
-            "unbothered": 2,
-            "judgmental": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137785799152377860",
-          "postedAt": "2026-12-29T05:40:27.000Z",
-          "evergreen": false
-        },
-        {
           "id": "sp_x2129621953031880965",
           "text": "calories don’t count during this month btw",
           "pattern": "[A] don’t count during [B] btw",
@@ -873,57 +822,6 @@
           "sourcePostId": "2129621953031880965",
           "postedAt": "2026-12-06T17:00:14.000Z",
           "evergreen": true
-        },
-        {
-          "id": "sp_x2137956941800378674",
-          "text": "what day is it? what time is it? why am i hungry again?",
-          "pattern": "what [A] is it? what [B] is it? why am i hungry again?",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "day",
-                "date",
-                "month",
-                "year",
-                "weekday"
-              ],
-              "scores": [
-                78,
-                72,
-                66,
-                60,
-                54
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "time",
-                "hour",
-                "minute",
-                "moment",
-                "date"
-              ],
-              "scores": [
-                78,
-                72,
-                66,
-                60,
-                54
-              ]
-            }
-          ],
-          "score": 52,
-          "intent": {
-            "laughing": 2,
-            "unbothered": 2,
-            "cringe": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137956941800378674",
-          "postedAt": "2026-12-29T17:00:30.000Z",
-          "evergreen": false
         },
         {
           "id": "sp_x1855271537001074888",
@@ -1026,6 +924,108 @@
           "sourcePostId": "2137664513684185381",
           "postedAt": "2026-12-28T21:38:30.000Z",
           "evergreen": false
+        },
+        {
+          "id": "sp_x1841328796521423118",
+          "text": "doig an online iq test on the screen of my tesla while it auto drives 99mph through a petting zoo",
+          "pattern": "doig an [A] on the screen of my tesla while it auto drives 99mph through a [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "online iq test",
+                "online personality quiz",
+                "online eye exam",
+                "online typing test",
+                "online driving test"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "petting zoo",
+                "petting farm",
+                "goat farm",
+                "pony ride",
+                "pet shop"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 59,
+          "intent": {
+            "unhinged": 3,
+            "laughing": 2,
+            "cursed": 1
+          },
+          "sourceKind": "evergreen",
+          "sourcePostId": "1841328796521423118",
+          "postedAt": "2024-10-02T04:06:09.000Z",
+          "evergreen": true
+        },
+        {
+          "id": "sp_x2135537042251817275",
+          "text": "Nothing is as solid as you think it is",
+          "pattern": "Nothing is as [A] as you [B] it is",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "solid",
+                "stable",
+                "permanent",
+                "certain",
+                "sturdy"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "think",
+                "assume",
+                "imagine",
+                "believe",
+                "hope"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 76,
+          "intent": {
+            "unbothered": 2,
+            "laughing": 2,
+            "unhinged": 1
+          },
+          "sourceKind": "evergreen",
+          "sourcePostId": "2135537042251817275",
+          "postedAt": "2026-12-23T00:44:41.000Z",
+          "evergreen": true
         }
       ],
       "reactions": [
@@ -3553,55 +3553,6 @@
           "evergreen": false
         },
         {
-          "id": "ds_x2137651444652421148",
-          "text": "thought me and this girl were playing eye tag but she was just cross-eyed",
-          "pattern": "thought me and this girl were playing [A] but she was just [B]",
-          "swaps": [
-            {
-              "key": "A",
-              "alternatives": [
-                "eye tag",
-                "footsie",
-                "peekaboo",
-                "catch"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62
-              ]
-            },
-            {
-              "key": "B",
-              "alternatives": [
-                "cross-eyed",
-                "sleepy",
-                "distracted",
-                "looking away",
-                "bored"
-              ],
-              "scores": [
-                80,
-                74,
-                68,
-                62,
-                56
-              ]
-            }
-          ],
-          "score": 52,
-          "intent": {
-            "laughing": 3,
-            "cringe": 1,
-            "unhinged": 1
-          },
-          "sourceKind": "x_post",
-          "sourcePostId": "2137651444652421148",
-          "postedAt": "2026-12-28T20:46:34.000Z",
-          "evergreen": false
-        },
-        {
           "id": "ds_x2135067064574615711",
           "text": "Do u ever just see a man in SHALWAR KAMEEZ and go wow",
           "pattern": "Do u ever just see a man in [A] and go [B]",
@@ -4255,55 +4206,106 @@
           "evergreen": false
         },
         {
-          "id": "ds_x2137901874976280732",
-          "text": "the shi i find slow even at 1.5x makes me wonder how ppl sit thru the same shi at 1x",
-          "pattern": "the [A] i find slow even at 1.5x makes me wonder how ppl sit thru the same [B] at 1x",
+          "id": "ds_x2137639820126192014",
+          "text": "thru thick n more thick",
+          "pattern": "thru [A] n more [B]",
           "swaps": [
             {
               "key": "A",
               "alternatives": [
-                "shi",
-                "stuff",
-                "videos",
-                "lectures",
-                "shows"
+                "thick",
+                "thin",
+                "deep",
+                "loud",
+                "heavy"
               ],
               "scores": [
-                76,
-                72,
+                80,
+                74,
                 68,
-                64,
-                60
+                62,
+                56
               ]
             },
             {
               "key": "B",
               "alternatives": [
-                "shi",
-                "stuff",
-                "videos",
-                "lectures",
-                "shows"
+                "thick",
+                "thin",
+                "deep",
+                "loud",
+                "heavy"
               ],
               "scores": [
-                76,
-                72,
+                80,
+                74,
                 68,
-                64,
-                60
+                62,
+                56
               ]
             }
           ],
-          "score": 53,
+          "score": 64,
           "intent": {
             "laughing": 2,
             "unbothered": 2,
-            "cringe": 1
+            "unhinged": 1
           },
           "sourceKind": "x_post",
-          "sourcePostId": "2137901874976280732",
-          "postedAt": "2026-12-29T13:21:41.000Z",
+          "sourcePostId": "2137639820126192014",
+          "postedAt": "2026-12-28T20:00:23.000Z",
           "evergreen": false
+        },
+        {
+          "id": "ds_x2136152662869684396",
+          "text": "do not dm me i do not like being dmed",
+          "pattern": "do not [A] me i do not like being [B]",
+          "swaps": [
+            {
+              "key": "A",
+              "alternatives": [
+                "dm",
+                "text",
+                "call",
+                "message",
+                "nudge"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            },
+            {
+              "key": "B",
+              "alternatives": [
+                "dmed",
+                "texted",
+                "called",
+                "messaged",
+                "nudged"
+              ],
+              "scores": [
+                80,
+                74,
+                68,
+                62,
+                56
+              ]
+            }
+          ],
+          "score": 55,
+          "intent": {
+            "unbothered": 3,
+            "laughing": 1,
+            "judgmental": 1
+          },
+          "sourceKind": "evergreen",
+          "sourcePostId": "2136152662869684396",
+          "postedAt": "2026-12-24T17:30:57.000Z",
+          "evergreen": true
         }
       ],
       "reactions": [
